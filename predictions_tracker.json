@@ -93467,59 +93467,72 @@
                 "id": "401873109",
                 "matchup_label": "Minnesota Vikings at New England Patriots",
                 "utc_date": "2026-12-11T01:15Z",
-                "last_updated": "2026-12-10T21:06:50.416019+00:00",
-                "market_line": "MIN -4.5 | O/U: 40.5",
-                "ou_line": "O/U 40.5",
+                "last_updated": "2026-12-10T23:09:02.012124+00:00",
+                "market_line": "MIN -5.5 | O/U: 39.5",
+                "ou_line": "O/U 39.5",
                 "est_away_pts": 22.5,
-                "est_home_pts": 18.0,
+                "est_home_pts": 17.0,
                 "fpi_away": 69.4,
                 "fpi_home": 30.3,
-                "vegas_away": 66.6,
-                "vegas_home": 33.400000000000006,
+                "vegas_away": 69.9,
+                "vegas_home": 30.099999999999994,
                 "nfelo_away": 61.6,
                 "nfelo_home": 38.4,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
-                    "predicted_winner": "New England Patriots",
+                    "away_off": 60,
+                    "away_def": 75,
+                    "away_st": 50,
+                    "home_off": 55,
+                    "home_def": 85,
+                    "home_st": 45,
+                    "predicted_winner": "Minnesota Vikings",
                     "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "analysis": "The Vikings have the edge on offense with Kirk Cousins and Justin Jefferson, who\u2019s a beast. The Patriots\u2019 defense is solid, but their offense is a dumpster fire without Drake Maye. Tommy DeVito is a rookie QB who\u2019s gonna get shredded by Jefferson and the Vikings\u2019 O-line. The Patriots\u2019 secondary is decent, but they\u2019re missing key players like Isaiah Rodgers and Myles Price, which opens up space for the Vikings\u2019 WRs. The Patriots\u2019 defense might keep it close, but the Vikings\u2019 offense will outscore them. The Vikings need to protect Cousins and let Jefferson go nuts. The Patriots need to stop the run and force turnovers, but DeVito\u2019s gonna make mistakes. Final score: Vikings 27, Patriots 20.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Protect Kirk Cousins from pressure and let Justin Jefferson eat",
+                            "Exploit the Patriots\u2019 weak special teams and missing cornerbacks",
+                            "Control the clock with Jordan Mason and the run game"
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Sack Tommy DeVito repeatedly and force turnovers",
+                            "Limit Justin Jefferson\u2019s yards after the catch",
+                            "Stuff Jordan Mason and keep the Vikings\u2019 offense off the field"
                         ]
+                    },
+                    "injury_impact": {
+                        "Isaiah Rodgers": {
+                            "score": 8.0,
+                            "analysis": "His absence leaves a huge hole in the Vikings\u2019 secondary, making them vulnerable to the Patriots\u2019 WRs."
+                        },
+                        "Drake Maye": {
+                            "score": 10.0,
+                            "analysis": "His injury cripples the Patriots\u2019 offense, forcing Tommy DeVito into a high-pressure situation he\u2019s not ready for."
+                        },
+                        "Myles Price": {
+                            "score": 7.0,
+                            "analysis": "His absence weakens the Vikings\u2019 special teams, giving the Patriots more opportunities to capitalize on returns."
+                        }
                     }
                 },
-                "winner_side": "home",
-                "loser_side": "away",
+                "winner_side": "away",
+                "loser_side": "home",
                 "confidence": 6,
-                "is_upset": true,
-                "weather_summary": "36\u00b0F, Partly Cloudy (Wind: 6 mph)",
+                "is_upset": false,
+                "weather_summary": "36\u00b0F, Partly Cloudy (Wind: 5 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-11T01:15:00+00:00",
                         "temp": 36,
-                        "wind": 6,
+                        "wind": 5,
                         "condition": "Partly Cloudy",
                         "icon": "partly_cloudy"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-11T01:53:00+00:00",
-                        "temp": 35,
+                        "temp": 36,
                         "wind": 6,
                         "condition": "Clear Sky",
                         "icon": "clear"
@@ -93527,16 +93540,16 @@
                     {
                         "quarter": "Q3",
                         "utc_time": "2026-12-11T02:46:00+00:00",
-                        "temp": 34,
-                        "wind": 5,
+                        "temp": 35,
+                        "wind": 6,
                         "condition": "Clear Sky",
                         "icon": "clear"
                     },
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-11T03:21:00+00:00",
-                        "temp": 34,
-                        "wind": 5,
+                        "temp": 35,
+                        "wind": 6,
                         "condition": "Clear Sky",
                         "icon": "clear"
                     }
@@ -93556,14 +93569,14 @@
                         {
                             "text": "Isaiah Rodgers \u2014 Out",
                             "name": "Isaiah Rodgers",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 8.0,
+                            "analysis": "His absence leaves a huge hole in the Vikings\u2019 secondary, making them vulnerable to the Patriots\u2019 WRs."
                         },
                         {
                             "text": "Myles Price \u2014 Out",
                             "name": "Myles Price",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.0,
+                            "analysis": "His absence weakens the Vikings\u2019 special teams, giving the Patriots more opportunities to capitalize on returns."
                         },
                         {
                             "text": "Andrew Van Ginkel \u2014 Out",
@@ -93675,6 +93688,10 @@
                                     },
                                     {
                                         "name": "Chaz Chambliss",
+                                        "badge": ""
+                                    },
+                                    {
+                                        "name": "Jihad Ward",
                                         "badge": ""
                                     },
                                     {
@@ -94024,7 +94041,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 85.0,
                     "color": "#4f2683"
                 },
                 "home": {
@@ -94036,8 +94053,8 @@
                         {
                             "text": "Drake Maye \u2014 Out",
                             "name": "Drake Maye",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 10.0,
+                            "analysis": "His injury cripples the Patriots\u2019 offense, forcing Tommy DeVito into a high-pressure situation he\u2019s not ready for."
                         },
                         {
                             "text": "A.J. Brown \u2014 Injured Reserve",
@@ -94088,6 +94105,10 @@
                                 "players": [
                                     {
                                         "name": "Cory Durden",
+                                        "badge": ""
+                                    },
+                                    {
+                                        "name": "Eric Gregory",
                                         "badge": ""
                                     }
                                 ]
@@ -94510,7 +94531,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 90.0,
                     "color": "#002a5c"
                 },
                 "is_live": false,
@@ -94524,7 +94545,7 @@
                 "id": "401873119",
                 "matchup_label": "Kansas City Chiefs at Cincinnati Bengals",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:13:40.015034+00:00",
+                "last_updated": "2026-12-10T23:11:50.109028+00:00",
                 "market_line": "KC -2.5 | O/U: 47.5",
                 "ou_line": "O/U 47.5",
                 "est_away_pts": 25.0,
@@ -94536,32 +94557,45 @@
                 "nfelo_away": 54.1,
                 "nfelo_home": 45.9,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 85,
+                    "away_def": 70,
+                    "away_st": 75,
+                    "home_off": 88,
+                    "home_def": 72,
+                    "home_st": 78,
                     "predicted_winner": "Cincinnati Bengals",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 8,
+                    "analysis": "The Bengals have the edge with Joe Burrow and Ja'Marr Chase, who can shred the Chiefs' secondary, especially with L'Jarius Sneed on IR. The Chiefs' defense is missing key pieces like Sneed and VanSumeren, which hurts their coverage and run-stopping ability. Mahomes is elite, but without Sneed, the Bengals' WRs will have a field day. The Bengals' offensive line is solid, and their RBs (even with injuries) can control the clock. The Chiefs' only hope is forcing turnovers and relying on special teams, but the Bengals' kicking game (McPherson) is elite. This is a shootout, and the Bengals' depth on offense will win it. Bengals 27, Chiefs 24.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Joe Burrow avoids turnovers and targets Ja'Marr Chase repeatedly.",
+                            "The Bengals' offensive line controls the line of scrimmage to sustain drives.",
+                            "Special teams (McPherson) pin Chiefs deep and limit field position."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Patrick Mahomes forces turnovers to counter the Bengals' explosive offense.",
+                            "Nick Bolton and Chris Jones stuff the run to limit Chase Brown and the Bengals' RBs.",
+                            "The Chiefs' secondary limits big plays by forcing Burrow into quick throws."
                         ]
+                    },
+                    "injury_impact": {
+                        "L'Jarius Sneed": {
+                            "score": 9.0,
+                            "analysis": "His absence leaves a huge hole in the Chiefs' secondary, making them vulnerable to Chase and Higgins."
+                        },
+                        "Ja'Marr Chase": {
+                            "score": 8.5,
+                            "analysis": "Despite being healthy, the Bengals' WR depth (Higgins, Iosivas) compensates for any missed plays."
+                        },
+                        "Ben VanSumeren": {
+                            "score": 6.0,
+                            "analysis": "His IR status weakens the Chiefs' special teams, but Matt Araiza is reliable enough to mitigate damage."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 8,
                 "is_upset": true,
                 "weather_summary": "48\u00b0F, Overcast (Wind: 2 mph)",
                 "quarters_weather": [
@@ -94607,14 +94641,8 @@
                         {
                             "text": "L'Jarius Sneed \u2014 Injured Reserve",
                             "name": "L'Jarius Sneed",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Jaylon Moore \u2014 Questionable",
-                            "name": "Jaylon Moore",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 9.0,
+                            "analysis": "His absence leaves a huge hole in the Chiefs' secondary, making them vulnerable to Chase and Higgins."
                         },
                         {
                             "text": "Omarr Norman-Lott \u2014 Questionable",
@@ -94623,16 +94651,22 @@
                             "analysis": ""
                         },
                         {
-                            "text": "Joshua Ezeudu \u2014 Questionable",
-                            "name": "Joshua Ezeudu",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
                             "text": "Tyquan Thornton \u2014 Injured Reserve",
                             "name": "Tyquan Thornton",
                             "score": 0.0,
                             "analysis": ""
+                        },
+                        {
+                            "text": "Jalen Royals \u2014 Injured Reserve",
+                            "name": "Jalen Royals",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Ben VanSumeren \u2014 Injured Reserve",
+                            "name": "Ben VanSumeren",
+                            "score": 6.0,
+                            "analysis": "His IR status weakens the Chiefs' special teams, but Matt Araiza is reliable enough to mitigate damage."
                         }
                     ],
                     "depth_chart": {
@@ -94864,7 +94898,7 @@
                                     },
                                     {
                                         "name": "Jalen Royals",
-                                        "badge": ""
+                                        "badge": "IR"
                                     },
                                     {
                                         "name": "Brashard Smith",
@@ -94926,7 +94960,7 @@
                                     },
                                     {
                                         "name": "Jalen Royals",
-                                        "badge": ""
+                                        "badge": "IR"
                                     },
                                     {
                                         "name": "Jimmy Holiday",
@@ -94943,7 +94977,7 @@
                                     },
                                     {
                                         "name": "Jaylon Moore",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Fred Johnson",
@@ -94994,7 +95028,7 @@
                                     },
                                     {
                                         "name": "Joshua Ezeudu",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Matt Waletzko",
@@ -95007,11 +95041,11 @@
                                 "players": [
                                     {
                                         "name": "Jaylon Moore",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Joshua Ezeudu",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Fred Johnson",
@@ -95083,13 +95117,13 @@
                                 "players": [
                                     {
                                         "name": "Ben VanSumeren",
-                                        "badge": ""
+                                        "badge": "IR"
                                     }
                                 ]
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 85.0,
                     "color": "#ffb612"
                 },
                 "home": {
@@ -95099,24 +95133,6 @@
                     "record": "8-4",
                     "injuries": [
                         {
-                            "text": "Tee Higgins \u2014 Questionable",
-                            "name": "Tee Higgins",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Joe Burrow \u2014 Questionable",
-                            "name": "Joe Burrow",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Demetrius Knight Jr. \u2014 Questionable",
-                            "name": "Demetrius Knight Jr.",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
                             "text": "Oren Burks \u2014 Injured Reserve",
                             "name": "Oren Burks",
                             "score": 0.0,
@@ -95125,6 +95141,24 @@
                         {
                             "text": "Cashius Howell \u2014 Injured Reserve",
                             "name": "Cashius Howell",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Erick All Jr. \u2014 Injured Reserve",
+                            "name": "Erick All Jr.",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Tanner Hudson \u2014 Injured Reserve",
+                            "name": "Tanner Hudson",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Ja'Sir Taylor \u2014 Injured Reserve",
+                            "name": "Ja'Sir Taylor",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -95200,7 +95234,7 @@
                                 "players": [
                                     {
                                         "name": "Demetrius Knight Jr.",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Jack Kiser",
@@ -95299,7 +95333,7 @@
                                     },
                                     {
                                         "name": "Ja'Sir Taylor",
-                                        "badge": ""
+                                        "badge": "IR"
                                     }
                                 ]
                             }
@@ -95387,7 +95421,7 @@
                                 "players": [
                                     {
                                         "name": "Tee Higgins",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Dohnte Meyers",
@@ -95494,7 +95528,7 @@
                                 "players": [
                                     {
                                         "name": "Joe Burrow",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Joe Flacco",
@@ -95556,7 +95590,7 @@
                 "id": "401873110",
                 "matchup_label": "Atlanta Falcons at Cleveland Browns",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:20:29.614950+00:00",
+                "last_updated": "2026-12-10T23:14:42.027155+00:00",
                 "market_line": "CLE -3 | O/U: 35.5",
                 "ou_line": "O/U 35.5",
                 "est_away_pts": 16.2,
@@ -95568,32 +95602,53 @@
                 "nfelo_away": 44.1,
                 "nfelo_home": 55.9,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 50,
+                    "away_def": 60,
+                    "away_st": 55,
+                    "home_off": 55,
+                    "home_def": 65,
+                    "home_st": 50,
                     "predicted_winner": "Cleveland Browns",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 7,
+                    "analysis": "The Falcons are a disaster on offense with Dalton at QB and key WRs like Dotson, Branch, and Pitts all questionable. Their O-line is decent but can't protect Dalton in the wind. The Browns have a better defense with Collins, Verse, and a solid front 7. Even with injuries, Cleveland's D can clog the run and pressure Dalton. The Browns' offense is shaky but can rely on Jeudy and Concepcion if they stay healthy. The Falcons' special teams are average, but the Browns' are worse. Cleveland's defense will dominate, and their offense will scratch out just enough. The Falcons might score a TD or two but won't keep up. Final score: Browns 20, Falcons 13.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Run the ball effectively with Bijan Robinson to keep Dalton upright",
+                            "Limit Cleveland's explosive plays by pressuring Shedeur Sanders",
+                            "Avoid turnovers in the wet conditions"
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Clog the run with the front 7 to neutralize Bijan Robinson",
+                            "Force Dalton into quick passes to exploit his limitations",
+                            "Take advantage of Falcons' shaky WR depth"
                         ]
+                    },
+                    "injury_impact": {
+                        "Kyle Pitts Sr.": {
+                            "score": 9.0,
+                            "analysis": "His absence removes a key red-zone threat for Atlanta's offense"
+                        },
+                        "Quincy Williams": {
+                            "score": 8.5,
+                            "analysis": "His injury weakens Cleveland's linebackers and run support"
+                        },
+                        "Jahan Dotson": {
+                            "score": 8.0,
+                            "analysis": "His absence hurts Atlanta's WR depth and big-play potential"
+                        },
+                        "Harold Fannin Jr.": {
+                            "score": 7.5,
+                            "analysis": "His injury limits Cleveland's TE options and blocking versatility"
+                        },
+                        "Gervon Dexter Sr.": {
+                            "score": 7.0,
+                            "analysis": "His absence weakens Atlanta's interior pass rush and run stop"
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 7,
                 "is_upset": false,
                 "weather_summary": "46\u00b0F, Drizzle (Wind: 15 mph)",
                 "quarters_weather": [
@@ -95645,8 +95700,8 @@
                         {
                             "text": "Gervon Dexter Sr. \u2014 Questionable",
                             "name": "Gervon Dexter Sr.",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.0,
+                            "analysis": "His absence weakens Atlanta's interior pass rush and run stop"
                         },
                         {
                             "text": "Zachariah Branch \u2014 Questionable",
@@ -95657,14 +95712,14 @@
                         {
                             "text": "Jahan Dotson \u2014 Questionable",
                             "name": "Jahan Dotson",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 8.0,
+                            "analysis": "His absence hurts Atlanta's WR depth and big-play potential"
                         },
                         {
                             "text": "Kyle Pitts Sr. \u2014 Questionable",
                             "name": "Kyle Pitts Sr.",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 9.0,
+                            "analysis": "His absence removes a key red-zone threat for Atlanta's offense"
                         }
                     ],
                     "depth_chart": {
@@ -96112,7 +96167,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 76.0,
                     "color": "#a71930"
                 },
                 "home": {
@@ -96124,8 +96179,8 @@
                         {
                             "text": "Harold Fannin Jr. \u2014 Questionable",
                             "name": "Harold Fannin Jr.",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.5,
+                            "analysis": "His injury limits Cleveland's TE options and blocking versatility"
                         },
                         {
                             "text": "Quinshon Judkins \u2014 Questionable",
@@ -96142,8 +96197,8 @@
                         {
                             "text": "Quincy Williams \u2014 Questionable",
                             "name": "Quincy Williams",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 8.5,
+                            "analysis": "His injury weakens Cleveland's linebackers and run support"
                         },
                         {
                             "text": "Mason Graham \u2014 Questionable",
@@ -96610,7 +96665,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 84.0,
                     "color": "#472a08"
                 },
                 "is_live": false,
@@ -96624,7 +96679,7 @@
                 "id": "401873117",
                 "matchup_label": "Tennessee Titans at Detroit Lions",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:27:19.215030+00:00",
+                "last_updated": "2026-12-10T23:17:41.413620+00:00",
                 "market_line": "DET -9.5 | O/U: 53.5",
                 "ou_line": "O/U 53.5",
                 "est_away_pts": 22.0,
@@ -96636,32 +96691,53 @@
                 "nfelo_away": 28.4,
                 "nfelo_home": 71.6,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 60,
+                    "away_def": 55,
+                    "away_st": 65,
+                    "home_off": 75,
+                    "home_def": 80,
+                    "home_st": 70,
                     "predicted_winner": "Detroit Lions",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 9,
+                    "analysis": "The Titans are a disaster waiting to happen. Their offensive line is a mess with Dan Moore Jr., Chandler Zavala, and the tackles all questionable. Cam Ward is gonna get absolutely destroyed by the Lions' front four\u2014Derrick Moore, Alim McNeill, Tyleik Williams, and DJ Wonnum are a nightmare. The Titans' defense is also shaky with John Franklin-Myers and Cor'Dale Flott questionable. The Lions' defense is legit, with Devin White, Brian Branch, and Rock Ya-Sin covering everything. Jared Goff has Amon-Ra St. Brown, Jameson Williams, and Isaac TeSlaa to pick apart the Titans' secondary. The Lions' offense can move the ball even without Jahmyr Gibbs, and their defense will shut down the Titans' offense. The Titans have no chance unless their line magically holds up, which ain't happening. Detroit's gonna dominate this game.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Offensive line must hold up to protect Cam Ward and open lanes for Tony Pollard.",
+                            "Defensive secondary must cover Lions' WRs without John Franklin-Myers and Cor'Dale Flott.",
+                            "Special teams must avoid turnovers and pin Lions deep."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Front four must pressure Cam Ward and disrupt Titans' offense.",
+                            "Secondary must limit big plays from Titans' WRs (Carnell Tate, Elic Ayomanor).",
+                            "Special teams must execute consistently to keep Titans' offense off the field."
                         ]
+                    },
+                    "injury_impact": {
+                        "Dan Moore Jr.": {
+                            "score": 9.0,
+                            "analysis": "His absence weakens Titans' offensive line, making Cam Ward vulnerable to pressure."
+                        },
+                        "Chandler Zavala": {
+                            "score": 8.5,
+                            "analysis": "His injury further destabilizes Titans' offensive line, hurting both pass protection and run blocking."
+                        },
+                        "John Franklin-Myers": {
+                            "score": 8.0,
+                            "analysis": "His absence leaves a huge hole in Titans' defense against Lions' passing attack."
+                        },
+                        "Cor'Dale Flott": {
+                            "score": 7.5,
+                            "analysis": "His injury weakens Titans' secondary, making them susceptible to Lions' WRs."
+                        },
+                        "Jahmyr Gibbs": {
+                            "score": 7.0,
+                            "analysis": "His injury limits Lions' running game, but Goff can still carry the offense through the air."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 9,
                 "is_upset": false,
                 "weather_summary": "\ud83c\udfdf\ufe0f Dome (Controlled Climate)",
                 "quarters_weather": [
@@ -96705,28 +96781,28 @@
                     "record": "2-10",
                     "injuries": [
                         {
+                            "text": "Cor'Dale Flott \u2014 Questionable",
+                            "name": "Cor'Dale Flott",
+                            "score": 7.5,
+                            "analysis": "His injury weakens Titans' secondary, making them susceptible to Lions' WRs."
+                        },
+                        {
                             "text": "John Franklin-Myers \u2014 Questionable",
                             "name": "John Franklin-Myers",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 8.0,
+                            "analysis": "His absence leaves a huge hole in Titans' defense against Lions' passing attack."
                         },
                         {
                             "text": "Chandler Zavala \u2014 Questionable",
                             "name": "Chandler Zavala",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 8.5,
+                            "analysis": "His injury further destabilizes Titans' offensive line, hurting both pass protection and run blocking."
                         },
                         {
                             "text": "Dan Moore Jr. \u2014 Questionable",
                             "name": "Dan Moore Jr.",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Terrell Burgess \u2014 Questionable",
-                            "name": "Terrell Burgess",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 9.0,
+                            "analysis": "His absence weakens Titans' offensive line, making Cam Ward vulnerable to pressure."
                         },
                         {
                             "text": "Truman Jones \u2014 Questionable",
@@ -96862,7 +96938,7 @@
                                     },
                                     {
                                         "name": "Terrell Burgess",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Erick Hallett II",
@@ -96892,7 +96968,7 @@
                                 "players": [
                                     {
                                         "name": "Cor'Dale Flott",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Micah Robinson",
@@ -97180,7 +97256,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 67.0,
                     "color": "#4495d2"
                 },
                 "home": {
@@ -97190,6 +97266,12 @@
                     "record": "9-3",
                     "injuries": [
                         {
+                            "text": "Isiah Pacheco \u2014 Injured Reserve",
+                            "name": "Isiah Pacheco",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
                             "text": "Joe Bachie \u2014 Questionable",
                             "name": "Joe Bachie",
                             "score": 0.0,
@@ -97198,18 +97280,12 @@
                         {
                             "text": "Jahmyr Gibbs \u2014 Questionable",
                             "name": "Jahmyr Gibbs",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.0,
+                            "analysis": "His injury limits Lions' running game, but Goff can still carry the offense through the air."
                         },
                         {
                             "text": "Tyler Lacy \u2014 Questionable",
                             "name": "Tyler Lacy",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Isiah Pacheco \u2014 Injured Reserve",
-                            "name": "Isiah Pacheco",
                             "score": 0.0,
                             "analysis": ""
                         },
@@ -97685,7 +97761,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 93.0,
                     "color": "#0076b6"
                 },
                 "is_live": false,
@@ -97699,7 +97775,7 @@
                 "id": "401873111",
                 "matchup_label": "Chicago Bears at Miami Dolphins",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:29:42.602534+00:00",
+                "last_updated": "2026-12-10T23:21:27.905973+00:00",
                 "market_line": "CHI -15.5 | O/U: 40.5",
                 "ou_line": "O/U 40.5",
                 "est_away_pts": 28.0,
@@ -97711,32 +97787,49 @@
                 "nfelo_away": 73.2,
                 "nfelo_home": 26.8,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 40,
+                    "away_def": 75,
+                    "away_st": 50,
+                    "home_off": 35,
+                    "home_def": 85,
+                    "home_st": 45,
                     "predicted_winner": "Miami Dolphins",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 8,
+                    "analysis": "The Bears are a goddamn joke on offense. Caleb Williams is a rookie with no experience, and they\u2019re missing their starting TE and RB. Their defense is solid, but the Dolphins\u2019 offense, while missing some pieces, has a better shot at moving the ball. Miami\u2019s defense is a nightmare with Uche, Grant, and Brooks. They\u2019ll suffocate Chicago\u2019s offense and force Williams into mistakes. The Bears\u2019 only hope is to stop McCord and force turnovers, but with their offensive line in shambles, they\u2019ll struggle. Dolphins win by a comfortable margin. Miami 24, Chicago 10.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Stop Miami\u2019s run game and force McCord into third-and-long.",
+                            "Limit big plays in the passing game by pressuring McCord.",
+                            "Force turnovers to flip field position."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Protect Caleb Williams and avoid sacks at all costs.",
+                            "Exploit Miami\u2019s injury-depleted secondary with deep passes.",
+                            "Control the clock with short, methodical drives."
                         ]
+                    },
+                    "injury_impact": {
+                        "Colston Loveland": {
+                            "score": 8.0,
+                            "analysis": "His absence hurts Chicago\u2019s TE depth and red-zone efficiency."
+                        },
+                        "D'Andre Swift": {
+                            "score": 9.0,
+                            "analysis": "Losing their best RB cripples Chicago\u2019s run game and time of possession."
+                        },
+                        "JuJu Brents": {
+                            "score": 7.5,
+                            "analysis": "Miami\u2019s CB injury weakens their pass defense against Chicago\u2019s WRs."
+                        },
+                        "Ollie Gordon II": {
+                            "score": 8.5,
+                            "analysis": "Miami\u2019s RB injury limits their ability to control the run and eat clock."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 8,
                 "is_upset": true,
                 "weather_summary": "81\u00b0F, Drizzle (Wind: 20 mph)",
                 "quarters_weather": [
@@ -97782,8 +97875,8 @@
                         {
                             "text": "D'Andre Swift \u2014 Questionable",
                             "name": "D'Andre Swift",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 9.0,
+                            "analysis": "Losing their best RB cripples Chicago\u2019s run game and time of possession."
                         },
                         {
                             "text": "Josh Blackwell \u2014 Out",
@@ -97794,8 +97887,8 @@
                         {
                             "text": "Colston Loveland \u2014 Out",
                             "name": "Colston Loveland",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 8.0,
+                            "analysis": "His absence hurts Chicago\u2019s TE depth and red-zone efficiency."
                         },
                         {
                             "text": "Hayden Large \u2014 Injured Reserve",
@@ -98243,7 +98336,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 83.0,
                     "color": "#0b1c3a"
                 },
                 "home": {
@@ -98253,10 +98346,16 @@
                     "record": "1-11",
                     "injuries": [
                         {
-                            "text": "Ollie Gordon II \u2014 Questionable",
-                            "name": "Ollie Gordon II",
+                            "text": "Malik Willis \u2014 Injured Reserve",
+                            "name": "Malik Willis",
                             "score": 0.0,
                             "analysis": ""
+                        },
+                        {
+                            "text": "Ollie Gordon II \u2014 Questionable",
+                            "name": "Ollie Gordon II",
+                            "score": 8.5,
+                            "analysis": "Miami\u2019s RB injury limits their ability to control the run and eat clock."
                         },
                         {
                             "text": "Trey Moore \u2014 Injured Reserve",
@@ -98267,14 +98366,8 @@
                         {
                             "text": "JuJu Brents \u2014 Questionable",
                             "name": "JuJu Brents",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Malik Willis \u2014 Injured Reserve",
-                            "name": "Malik Willis",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.5,
+                            "analysis": "Miami\u2019s CB injury weakens their pass defense against Chicago\u2019s WRs."
                         },
                         {
                             "text": "Jackson Woodard \u2014 Questionable",
@@ -98749,7 +98842,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 84.0,
                     "color": "#008e97"
                 },
                 "is_live": false,
@@ -98763,7 +98856,7 @@
                 "id": "401873112",
                 "matchup_label": "Denver Broncos at New York Jets",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:29:50.277205+00:00",
+                "last_updated": "2026-12-10T23:24:21.166976+00:00",
                 "market_line": "DEN -3 | O/U: 42.5",
                 "ou_line": "O/U 42.5",
                 "est_away_pts": 22.8,
@@ -98775,32 +98868,45 @@
                 "nfelo_away": 62.2,
                 "nfelo_home": 37.8,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 30,
+                    "away_def": 75,
+                    "away_st": 60,
+                    "home_off": 20,
+                    "home_def": 80,
+                    "home_st": 55,
                     "predicted_winner": "New York Jets",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 9,
+                    "analysis": "The Jets are a damn sight better on both sides of the ball. Their offensive efficiency is 1.0, which is a goddamn joke compared to the Broncos' 0.0. Geno Smith has weapons all over the field\u2014Garrett Wilson, Adonai Mitchell, and Omar Cooper Jr. can shred Denver's secondary, which is missing Nick Gargiulo on the O-line. The Broncos' defense has some juice with Zach Allen and D.J. Jones, but they can't stop the run or cover the deep ball. The Jets' front seven will dominate, and if Smith stays upright, Denver's offense will be a joke. The Jets' special teams are solid, and their defense will make the Broncos look like crap. The Broncos need a miracle to win this one, and even then, it'll be a close game. Jets 27, Broncos 17.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Geno Smith must avoid pressure and target Garrett Wilson downfield.",
+                            "The Jets' offensive line must protect Smith and open running lanes for Breece Hall.",
+                            "The defense needs to force turnovers and limit Denver's explosive plays."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Bo Nix must make quick decisions and avoid sacks.",
+                            "The offensive line needs to protect Nix and create running room for Jonah Coleman.",
+                            "The defense must stop the run and force Geno Smith into mistakes."
                         ]
+                    },
+                    "injury_impact": {
+                        "Nick Gargiulo": {
+                            "score": 8.0,
+                            "analysis": "His absence weakens Denver's offensive line, making it easier for the Jets' pass rush to pressure Bo Nix."
+                        },
+                        "Jamien Sherwood": {
+                            "score": 7.0,
+                            "analysis": "His questionable status could hurt the Jets' linebacker corps, giving Denver's running game a chance."
+                        },
+                        "Malachi Moore": {
+                            "score": 6.0,
+                            "analysis": "His absence reduces the Jets' pass rush depth, slightly helping Denver's offensive line."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 9,
                 "is_upset": true,
                 "weather_summary": "52\u00b0F, Clear Sky (Wind: 8 mph)",
                 "quarters_weather": [
@@ -98870,8 +98976,8 @@
                         {
                             "text": "Nick Gargiulo \u2014 Out",
                             "name": "Nick Gargiulo",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 8.0,
+                            "analysis": "His absence weakens Denver's offensive line, making it easier for the Jets' pass rush to pressure Bo Nix."
                         }
                     ],
                     "depth_chart": {
@@ -99158,10 +99264,6 @@
                                     {
                                         "name": "Courtland Sutton",
                                         "badge": ""
-                                    },
-                                    {
-                                        "name": "Lil'Jordan Humphrey",
-                                        "badge": ""
                                     }
                                 ]
                             },
@@ -99312,7 +99414,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 92.0,
                     "color": "#fc4c02"
                 },
                 "home": {
@@ -99324,14 +99426,14 @@
                         {
                             "text": "Jamien Sherwood \u2014 Questionable",
                             "name": "Jamien Sherwood",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.0,
+                            "analysis": "His questionable status could hurt the Jets' linebacker corps, giving Denver's running game a chance."
                         },
                         {
                             "text": "Malachi Moore \u2014 Questionable",
                             "name": "Malachi Moore",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 6.0,
+                            "analysis": "His absence reduces the Jets' pass rush depth, slightly helping Denver's offensive line."
                         },
                         {
                             "text": "Harrison Phillips \u2014 Questionable",
@@ -99785,7 +99887,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 87.0,
                     "color": "#115740"
                 },
                 "is_live": false,
@@ -99799,7 +99901,7 @@
                 "id": "401873114",
                 "matchup_label": "Indianapolis Colts at Philadelphia Eagles",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:29:57.753253+00:00",
+                "last_updated": "2026-12-10T23:27:19.455432+00:00",
                 "market_line": "PHI -3 | O/U: 42.5",
                 "ou_line": "O/U 42.5",
                 "est_away_pts": 19.8,
@@ -99811,32 +99913,45 @@
                 "nfelo_away": 51.4,
                 "nfelo_home": 48.6,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 65,
+                    "away_def": 75,
+                    "away_st": 60,
+                    "home_off": 70,
+                    "home_def": 80,
+                    "home_st": 70,
                     "predicted_winner": "Philadelphia Eagles",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 8,
+                    "analysis": "The Eagles have the superior defense with a dominant front seven, including Jalen Carter and Byron Young (even if Young is questionable). Their linebackers like Jonathan Greenard and Jihaad Campbell can pressure the rookie QB Anthony Richardson Sr., who\u2019s unproven in the NFL. The Colts\u2019 offensive line is shaky, and their QB is a rookie with no experience. The Eagles\u2019 special teams are solid with Jake Elliott and Braden Mann, while the Colts\u2019 returners are hurt. The Eagles\u2019 defense will suffocate the Colts\u2019 offense, and their run game with Saquon Barkley will exploit the Colts\u2019 weak secondary. The Colts\u2019 only hope is if Richardson has a miracle game and the Eagles\u2019 key injuries (Smith, Goedert, Dickerson) all impact the game. But even then, the Eagles\u2019 defense is too strong. Final score: Philadelphia 27, Indianapolis 16.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Anthony Richardson Sr. must avoid turnovers and make smart decisions under pressure.",
+                            "The Colts\u2019 offensive line must protect Richardson and open lanes for Jonathan Taylor.",
+                            "The defense must force the Eagles into 3rd-and-long situations to limit Saquon Barkley\u2019s impact."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "The Eagles\u2019 defense must pressure Richardson and limit big plays downfield.",
+                            "Saquon Barkley must dominate the run game and eat up clock.",
+                            "The offensive line must protect Joe Milton III and create space for the passing game."
                         ]
+                    },
+                    "injury_impact": {
+                        "DeVonta Smith": {
+                            "score": 9.0,
+                            "analysis": "His absence would cripple the Eagles\u2019 passing game and reduce their explosive play potential."
+                        },
+                        "Landon Dickerson": {
+                            "score": 8.5,
+                            "analysis": "His injury weakens the Eagles\u2019 offensive line, making it easier for the Colts to pressure Joe Milton III."
+                        },
+                        "Arden Key": {
+                            "score": 7.5,
+                            "analysis": "His questionable status hurts the Colts\u2019 pass rush, which is already weak without him."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 8,
                 "is_upset": false,
                 "weather_summary": "54\u00b0F, Clear Sky (Wind: 9 mph)",
                 "quarters_weather": [
@@ -99906,8 +100021,8 @@
                         {
                             "text": "Arden Key \u2014 Questionable",
                             "name": "Arden Key",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.5,
+                            "analysis": "His questionable status hurts the Colts\u2019 pass rush, which is already weak without him."
                         }
                     ],
                     "depth_chart": {
@@ -100347,7 +100462,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 92.5,
                     "color": "#1e293b"
                 },
                 "home": {
@@ -100356,6 +100471,18 @@
                     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
                     "record": "4-8",
                     "injuries": [
+                        {
+                            "text": "DeVonta Smith \u2014 Questionable",
+                            "name": "DeVonta Smith",
+                            "score": 9.0,
+                            "analysis": "His absence would cripple the Eagles\u2019 passing game and reduce their explosive play potential."
+                        },
+                        {
+                            "text": "Landon Dickerson \u2014 Questionable",
+                            "name": "Landon Dickerson",
+                            "score": 8.5,
+                            "analysis": "His injury weakens the Eagles\u2019 offensive line, making it easier for the Colts to pressure Joe Milton III."
+                        },
                         {
                             "text": "Dallas Goedert \u2014 Questionable",
                             "name": "Dallas Goedert",
@@ -100371,18 +100498,6 @@
                         {
                             "text": "Quinyon Mitchell \u2014 Questionable",
                             "name": "Quinyon Mitchell",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Jihaad Campbell \u2014 Questionable",
-                            "name": "Jihaad Campbell",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Riq Woolen \u2014 Questionable",
-                            "name": "Riq Woolen",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -100459,7 +100574,7 @@
                                 "players": [
                                     {
                                         "name": "Jihaad Campbell",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Chance Campbell",
@@ -100493,7 +100608,7 @@
                                     },
                                     {
                                         "name": "Riq Woolen",
-                                        "badge": "Q"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -100652,7 +100767,7 @@
                                 "players": [
                                     {
                                         "name": "DeVonta Smith",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Elijah Moore",
@@ -100708,7 +100823,7 @@
                                 "players": [
                                     {
                                         "name": "Landon Dickerson",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Willie Lampkin",
@@ -100725,7 +100840,7 @@
                                     },
                                     {
                                         "name": "Landon Dickerson",
-                                        "badge": ""
+                                        "badge": "Q"
                                     }
                                 ]
                             },
@@ -100824,7 +100939,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 82.5,
                     "color": "#06424d"
                 },
                 "is_live": false,
@@ -100838,7 +100953,7 @@
                 "id": "401873113",
                 "matchup_label": "Houston Texans at Washington Commanders",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:30:05.125307+00:00",
+                "last_updated": "2026-12-10T23:33:39.200104+00:00",
                 "market_line": "HOU -3 | O/U: 44.5",
                 "ou_line": "O/U 44.5",
                 "est_away_pts": 23.8,
@@ -100850,32 +100965,49 @@
                 "nfelo_away": 57.9,
                 "nfelo_home": 42.1,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 60,
+                    "away_def": 85,
+                    "away_st": 70,
+                    "home_off": 75,
+                    "home_def": 80,
+                    "home_st": 75,
                     "predicted_winner": "Washington Commanders",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 7,
+                    "analysis": "The Texans have a better offensive efficiency, but their injury report is a disaster\u2014missing key WRs like Dell, Boutte, and McDonald, plus both tackles (Brown, Ersery). Their O-line is shaky, and without their top pass-catchers, Stroud\u2019s effectiveness plummets. The Commanders\u2019 offense is a dumpster fire (0.0 efficiency), but their defense is elite with Oweh, Armstrong, and Douglas. If the Commanders\u2019 D can stifle Stroud and force turnovers, they\u2019ll win. The Texans\u2019 D is solid but can\u2019t compensate for their broken offense. The Commanders\u2019 special teams are average, but their defense is the X-factor. This is a low-scoring grind, but the Commanders\u2019 D will win it. 20-17 Commanders.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Stop Stroud\u2019s short passes to keep the game low-scoring.",
+                            "Force turnovers to negate the Texans\u2019 D-line dominance.",
+                            "Limit big plays by covering Marvin Harrison Jr. and Nico Collins."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Protect Daniels\u2019 blind side with the O-line to avoid sacks.",
+                            "Exploit the Texans\u2019 injury-riddled WR corps with zone coverage.",
+                            "Use special teams to flip field position and create short fields."
                         ]
+                    },
+                    "injury_impact": {
+                        "Tank Dell": {
+                            "score": 8.0,
+                            "analysis": "His absence removes a key deep threat, limiting Stroud\u2019s vertical options."
+                        },
+                        "Trent Brown": {
+                            "score": 9.0,
+                            "analysis": "His injury cripples the O-line, making Daniels a sitting duck for Commanders\u2019 pass rush."
+                        },
+                        "Charles Omenihu": {
+                            "score": 7.5,
+                            "analysis": "His absence weakens the Commanders\u2019 D-line, giving Stroud more time to throw."
+                        },
+                        "Stefon Diggs": {
+                            "score": 6.0,
+                            "analysis": "His health is critical for the Commanders\u2019 offense to avoid being shut down completely."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 7,
                 "is_upset": true,
                 "weather_summary": "53\u00b0F, Overcast (Wind: 10 mph)",
                 "quarters_weather": [
@@ -100891,7 +101023,7 @@
                         "quarter": "Q2",
                         "utc_time": "2026-12-13T18:38:00+00:00",
                         "temp": 54,
-                        "wind": 9,
+                        "wind": 10,
                         "condition": "Overcast",
                         "icon": "overcast"
                     },
@@ -100899,7 +101031,7 @@
                         "quarter": "Q3",
                         "utc_time": "2026-12-13T19:31:00+00:00",
                         "temp": 53,
-                        "wind": 8,
+                        "wind": 9,
                         "condition": "Overcast",
                         "icon": "overcast"
                     },
@@ -100907,7 +101039,7 @@
                         "quarter": "Q4",
                         "utc_time": "2026-12-13T20:06:00+00:00",
                         "temp": 53,
-                        "wind": 8,
+                        "wind": 9,
                         "condition": "Overcast",
                         "icon": "overcast"
                     }
@@ -100919,32 +101051,32 @@
                     "record": "5-7",
                     "injuries": [
                         {
-                            "text": "Trent Brown \u2014 Doubtful",
-                            "name": "Trent Brown",
+                            "text": "Tank Dell \u2014 Questionable",
+                            "name": "Tank Dell",
+                            "score": 8.0,
+                            "analysis": "His absence removes a key deep threat, limiting Stroud\u2019s vertical options."
+                        },
+                        {
+                            "text": "Kayshon Boutte \u2014 Questionable",
+                            "name": "Kayshon Boutte",
                             "score": 0.0,
                             "analysis": ""
+                        },
+                        {
+                            "text": "Kayden McDonald \u2014 Questionable",
+                            "name": "Kayden McDonald",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Trent Brown \u2014 Doubtful",
+                            "name": "Trent Brown",
+                            "score": 9.0,
+                            "analysis": "His injury cripples the O-line, making Daniels a sitting duck for Commanders\u2019 pass rush."
                         },
                         {
                             "text": "Aireontae Ersery \u2014 Doubtful",
                             "name": "Aireontae Ersery",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Nikko Remigio \u2014 Questionable",
-                            "name": "Nikko Remigio",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Danielle Hunter \u2014 Questionable",
-                            "name": "Danielle Hunter",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Tank Dell \u2014 Questionable",
-                            "name": "Tank Dell",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -100977,7 +101109,7 @@
                                     },
                                     {
                                         "name": "Kayden McDonald",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Naquan Jones",
@@ -101007,7 +101139,7 @@
                                 "players": [
                                     {
                                         "name": "Danielle Hunter",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Jadeveon Clowney",
@@ -101173,7 +101305,7 @@
                                 "players": [
                                     {
                                         "name": "Nikko Remigio",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Tank Dell",
@@ -101194,7 +101326,7 @@
                                 "players": [
                                     {
                                         "name": "Nikko Remigio",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Tremon Smith",
@@ -101230,7 +101362,7 @@
                                     },
                                     {
                                         "name": "Kayshon Boutte",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Jayden Higgins",
@@ -101264,7 +101396,7 @@
                                     },
                                     {
                                         "name": "Nikko Remigio",
-                                        "badge": "Q"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -101426,7 +101558,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 83.0,
                     "color": "#021018"
                 },
                 "home": {
@@ -101436,10 +101568,10 @@
                     "record": "5-6-1",
                     "injuries": [
                         {
-                            "text": "Jayden Daniels \u2014 Questionable",
-                            "name": "Jayden Daniels",
-                            "score": 0.0,
-                            "analysis": ""
+                            "text": "Charles Omenihu \u2014 Questionable",
+                            "name": "Charles Omenihu",
+                            "score": 7.5,
+                            "analysis": "His absence weakens the Commanders\u2019 D-line, giving Stroud more time to throw."
                         },
                         {
                             "text": "Amik Robertson \u2014 Questionable",
@@ -101460,8 +101592,8 @@
                             "analysis": ""
                         },
                         {
-                            "text": "Lucas Patrick \u2014 Questionable",
-                            "name": "Lucas Patrick",
+                            "text": "Jordan Magee \u2014 Questionable",
+                            "name": "Jordan Magee",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -101473,7 +101605,7 @@
                                 "players": [
                                     {
                                         "name": "Charles Omenihu",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Jer'Zhan Newton",
@@ -101533,7 +101665,7 @@
                                     },
                                     {
                                         "name": "Jordan Magee",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Leo Chenal",
@@ -101799,7 +101931,7 @@
                                     },
                                     {
                                         "name": "Lucas Patrick",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Tanoa Togiai",
@@ -101812,7 +101944,7 @@
                                 "players": [
                                     {
                                         "name": "Lucas Patrick",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Nick Allegretti",
@@ -101863,7 +101995,7 @@
                                 "players": [
                                     {
                                         "name": "Jayden Daniels",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Marcus Mariota",
@@ -101919,7 +102051,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 92.5,
                     "color": "#5a1414"
                 },
                 "is_live": false,
@@ -101933,7 +102065,7 @@
                 "id": "401873115",
                 "matchup_label": "New Orleans Saints at Carolina Panthers",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:30:12.599052+00:00",
+                "last_updated": "2026-12-10T23:34:57.332596+00:00",
                 "market_line": "CAR -5.5 | O/U: 45.5",
                 "ou_line": "O/U 45.5",
                 "est_away_pts": 20.0,
@@ -101945,55 +102077,76 @@
                 "nfelo_away": 37.0,
                 "nfelo_home": 63.0,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 30,
+                    "away_def": 75,
+                    "away_st": 40,
+                    "home_off": 20,
+                    "home_def": 85,
+                    "home_st": 30,
                     "predicted_winner": "Carolina Panthers",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 7,
+                    "analysis": "The Saints are a disaster on offense with Tyler Shough out and no viable replacement. Their offensive line is shaky, and without a QB, they can't move the ball. The Panthers have Bryce Young, who's healthy, but their offensive efficiency is 0.0\u2014meaning they can't score either. However, the Saints' defense is elite, with Colby Wooden, Nathan Shepherd, and Chase Young terrorizing the Panthers' O-line. The Panthers' defense is decent but not great. Special teams are a mess for both teams, but the Saints are worse. The Panthers' only chance is to avoid turnovers and capitalize on Saints' mistakes. The Saints need to stop the Panthers' run game and force Young into mistakes. This game will be low-scoring, but the Panthers' better QB gives them the edge. Final score: 20-17 Panthers.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Stop the Panthers' run game to limit Chuba Hubbard and prevent big plays.",
+                            "Force Bryce Young into turnovers to negate his talent.",
+                            "Avoid special teams disasters, especially with Charlie Smyth and Barion Brown out."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Protect Bryce Young and avoid sacks to keep the offense moving.",
+                            "Exploit the Saints' weak offensive line with the run game.",
+                            "Limit the Saints' explosive plays by covering Chris Olave and Jordyn Tyson."
                         ]
+                    },
+                    "injury_impact": {
+                        "Tyler Shough": {
+                            "score": 10.0,
+                            "analysis": "The Saints' QB is out, leaving them with no viable replacement and crippling their offense."
+                        },
+                        "Barion Brown": {
+                            "score": 8.0,
+                            "analysis": "His absence hurts the Saints' special teams, especially return game."
+                        },
+                        "Tommy Tremble": {
+                            "score": 7.0,
+                            "analysis": "The Panthers lose a key TE, reducing their pass-catching options."
+                        },
+                        "Devin Lloyd": {
+                            "score": 6.0,
+                            "analysis": "The Panthers' LB is out, weakening their run defense."
+                        },
+                        "Ikem Ekwonu": {
+                            "score": 10.0,
+                            "analysis": "The Panthers' starting RT is out, giving the Saints' pass rush a huge advantage."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 7,
                 "is_upset": false,
-                "weather_summary": "55\u00b0F, Drizzle (Wind: 5 mph)",
+                "weather_summary": "56\u00b0F, Overcast (Wind: 6 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-13T18:00:00+00:00",
-                        "temp": 55,
-                        "wind": 5,
-                        "condition": "Drizzle",
-                        "icon": "drizzle"
+                        "temp": 56,
+                        "wind": 6,
+                        "condition": "Overcast",
+                        "icon": "overcast"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-13T18:38:00+00:00",
-                        "temp": 55,
-                        "wind": 4,
+                        "temp": 56,
+                        "wind": 5,
                         "condition": "Drizzle",
                         "icon": "drizzle"
                     },
                     {
                         "quarter": "Q3",
                         "utc_time": "2026-12-13T19:31:00+00:00",
-                        "temp": 55,
+                        "temp": 56,
                         "wind": 5,
                         "condition": "Drizzle",
                         "icon": "drizzle"
@@ -102001,7 +102154,7 @@
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-13T20:06:00+00:00",
-                        "temp": 55,
+                        "temp": 56,
                         "wind": 5,
                         "condition": "Drizzle",
                         "icon": "drizzle"
@@ -102014,34 +102167,34 @@
                     "record": "3-9",
                     "injuries": [
                         {
-                            "text": "Barion Brown \u2014 Out",
-                            "name": "Barion Brown",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
                             "text": "Charlie Smyth \u2014 Questionable",
                             "name": "Charlie Smyth",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "David Edwards \u2014 Questionable",
-                            "name": "David Edwards",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Quincy Riley \u2014 Questionable",
-                            "name": "Quincy Riley",
-                            "score": 0.0,
-                            "analysis": ""
+                            "text": "Barion Brown \u2014 Out",
+                            "name": "Barion Brown",
+                            "score": 8.0,
+                            "analysis": "His absence hurts the Saints' special teams, especially return game."
                         },
                         {
                             "text": "Martin Emerson Jr. \u2014 Questionable",
                             "name": "Martin Emerson Jr.",
                             "score": 0.0,
                             "analysis": ""
+                        },
+                        {
+                            "text": "CJ Donaldson \u2014 Questionable",
+                            "name": "CJ Donaldson",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Tyler Shough \u2014 Out",
+                            "name": "Tyler Shough",
+                            "score": 10.0,
+                            "analysis": "The Saints' QB is out, leaving them with no viable replacement and crippling their offense."
                         }
                     ],
                     "depth_chart": {
@@ -102201,7 +102354,7 @@
                                     },
                                     {
                                         "name": "Quincy Riley",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Mike Reid",
@@ -102361,7 +102514,7 @@
                                 "players": [
                                     {
                                         "name": "David Edwards",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Jeremiah Wright",
@@ -102429,7 +102582,7 @@
                                 "players": [
                                     {
                                         "name": "Tyler Shough",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Spencer Rattler",
@@ -102479,13 +102632,13 @@
                                     },
                                     {
                                         "name": "CJ Donaldson",
-                                        "badge": ""
+                                        "badge": "Q"
                                     }
                                 ]
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 82.0,
                     "color": "#d3bc8d"
                 },
                 "home": {
@@ -102503,8 +102656,8 @@
                         {
                             "text": "Ikem Ekwonu \u2014 Out",
                             "name": "Ikem Ekwonu",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 10.0,
+                            "analysis": "The Panthers' starting RT is out, giving the Saints' pass rush a huge advantage."
                         },
                         {
                             "text": "Darren Waller \u2014 Questionable",
@@ -102515,14 +102668,14 @@
                         {
                             "text": "Tommy Tremble \u2014 Questionable",
                             "name": "Tommy Tremble",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.0,
+                            "analysis": "The Panthers lose a key TE, reducing their pass-catching options."
                         },
                         {
                             "text": "Devin Lloyd \u2014 Questionable",
                             "name": "Devin Lloyd",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 6.0,
+                            "analysis": "The Panthers' LB is out, weakening their run defense."
                         }
                     ],
                     "depth_chart": {
@@ -102974,7 +103127,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 77.0,
                     "color": "#0085ca"
                 },
                 "is_live": false,
@@ -102988,7 +103141,7 @@
                 "id": "401873116",
                 "matchup_label": "Tampa Bay Buccaneers at Baltimore Ravens",
                 "utc_date": "2026-12-13T18:00Z",
-                "last_updated": "2026-12-10T21:30:20.178643+00:00",
+                "last_updated": "2026-12-10T23:35:58.062924+00:00",
                 "market_line": "BAL -2.5 | O/U: 43.5",
                 "ou_line": "O/U 43.5",
                 "est_away_pts": 20.5,
@@ -103000,47 +103153,68 @@
                 "nfelo_away": 56.8,
                 "nfelo_home": 43.2,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
-                    "predicted_winner": "Baltimore Ravens",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "away_off": 65,
+                    "away_def": 70,
+                    "away_st": 60,
+                    "home_off": 70,
+                    "home_def": 75,
+                    "home_st": 65,
+                    "predicted_winner": "Tampa Bay Buccaneers",
+                    "confidence": 7,
+                    "analysis": "The Bucs have the edge in this matchup because the Ravens' offensive line is a mess with Madubuike and Hendrickson questionable. Brissett can't run, and the Bucs' front seven will clog the run game. If Mayfield stays upright and the WRs (Otton, Egbuka) make plays, Tampa can win. The Ravens' defense is good, but their secondary is shaky without Bateman. If the Bucs' O-line holds, they'll keep Brissett in check. Keys: Bucs need to protect Mayfield and get explosive plays. Ravens must stop the run and force turnovers. Final score: Tampa Bay 24, Baltimore 20.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Protect Baker Mayfield from the Ravens' pass rush.",
+                            "Exploit the Ravens' weak secondary with Cade Otton and Emeka Egbuka.",
+                            "Contain Derrick Henry to limit Baltimore's explosive plays."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Clog the run game with Vita Vea and A'Shawn Robinson.",
+                            "Force Jacoby Brissett into mistakes with pressure.",
+                            "Limit Tampa's WRs with Tykee Smith and Zyon McCollum."
                         ]
+                    },
+                    "injury_impact": {
+                        "Chris Godwin Jr.": {
+                            "score": 8.0,
+                            "analysis": "His absence hurts Tampa's WR depth, but Egbuka and Otton can step up."
+                        },
+                        "Rashod Bateman": {
+                            "score": 7.5,
+                            "analysis": "His injury weakens Baltimore's WR corps, but Flowers and Lane can fill the void."
+                        },
+                        "Nnamdi Madubuike": {
+                            "score": 9.0,
+                            "analysis": "His absence opens the door for Tampa's run game to dominate."
+                        },
+                        "Trey Hendrickson": {
+                            "score": 8.5,
+                            "analysis": "His injury weakens Baltimore's pass rush, giving Mayfield more time to throw."
+                        },
+                        "Cody Mauch": {
+                            "score": 7.0,
+                            "analysis": "His injury disrupts Tampa's offensive line, but Bredeson and Wirfs can compensate."
+                        }
                     }
                 },
-                "winner_side": "home",
-                "loser_side": "away",
-                "confidence": 6,
-                "is_upset": false,
-                "weather_summary": "54\u00b0F, Overcast (Wind: 10 mph)",
+                "winner_side": "away",
+                "loser_side": "home",
+                "confidence": 7,
+                "is_upset": true,
+                "weather_summary": "54\u00b0F, Overcast (Wind: 9 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-13T18:00:00+00:00",
                         "temp": 54,
-                        "wind": 10,
+                        "wind": 9,
                         "condition": "Overcast",
                         "icon": "overcast"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-13T18:38:00+00:00",
-                        "temp": 54,
+                        "temp": 55,
                         "wind": 9,
                         "condition": "Overcast",
                         "icon": "overcast"
@@ -103069,22 +103243,22 @@
                     "record": "4-8",
                     "injuries": [
                         {
-                            "text": "Chris Godwin Jr. \u2014 Questionable",
-                            "name": "Chris Godwin Jr.",
+                            "text": "Justin Skule \u2014 Questionable",
+                            "name": "Justin Skule",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Calijah Kancey \u2014 Questionable",
-                            "name": "Calijah Kancey",
-                            "score": 0.0,
-                            "analysis": ""
+                            "text": "Chris Godwin Jr. \u2014 Questionable",
+                            "name": "Chris Godwin Jr.",
+                            "score": 8.0,
+                            "analysis": "His absence hurts Tampa's WR depth, but Egbuka and Otton can step up."
                         },
                         {
                             "text": "Cody Mauch \u2014 Questionable",
                             "name": "Cody Mauch",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.0,
+                            "analysis": "His injury disrupts Tampa's offensive line, but Bredeson and Wirfs can compensate."
                         },
                         {
                             "text": "Antoine Winfield Jr. \u2014 Questionable",
@@ -103106,7 +103280,7 @@
                                 "players": [
                                     {
                                         "name": "Calijah Kancey",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Elijah Roberts",
@@ -103447,7 +103621,7 @@
                                     },
                                     {
                                         "name": "Justin Skule",
-                                        "badge": ""
+                                        "badge": "Q"
                                     }
                                 ]
                             },
@@ -103512,7 +103686,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 85.0,
                     "color": "#bd1c36"
                 },
                 "home": {
@@ -103524,8 +103698,8 @@
                         {
                             "text": "Rashod Bateman \u2014 Questionable",
                             "name": "Rashod Bateman",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.5,
+                            "analysis": "His injury weakens Baltimore's WR corps, but Flowers and Lane can fill the void."
                         },
                         {
                             "text": "Bilhal Kone \u2014 Injured Reserve",
@@ -103536,18 +103710,18 @@
                         {
                             "text": "Nnamdi Madubuike \u2014 Questionable",
                             "name": "Nnamdi Madubuike",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Jaylinn Hawkins \u2014 Questionable",
-                            "name": "Jaylinn Hawkins",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 9.0,
+                            "analysis": "His absence opens the door for Tampa's run game to dominate."
                         },
                         {
                             "text": "Trey Hendrickson \u2014 Questionable",
                             "name": "Trey Hendrickson",
+                            "score": 8.5,
+                            "analysis": "His injury weakens Baltimore's pass rush, giving Mayfield more time to throw."
+                        },
+                        {
+                            "text": "Tyler Loop \u2014 Injured Reserve",
+                            "name": "Tyler Loop",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -103671,7 +103845,7 @@
                                 "players": [
                                     {
                                         "name": "Jaylinn Hawkins",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "K'Von Wallace",
@@ -103737,7 +103911,7 @@
                                     },
                                     {
                                         "name": "Tyler Loop",
-                                        "badge": ""
+                                        "badge": "IR"
                                     }
                                 ]
                             },
@@ -104001,7 +104175,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 75.0,
                     "color": "#29126f"
                 },
                 "is_live": false,
@@ -104015,7 +104189,7 @@
                 "id": "401873118",
                 "matchup_label": "Los Angeles Chargers at Las Vegas Raiders",
                 "utc_date": "2026-12-13T21:05Z",
-                "last_updated": "2026-12-10T21:30:27.447252+00:00",
+                "last_updated": "2026-12-10T23:37:34.554562+00:00",
                 "market_line": "LV -3 | O/U: 43.5",
                 "ou_line": "O/U 43.5",
                 "est_away_pts": 20.2,
@@ -104027,33 +104201,50 @@
                 "nfelo_away": 57.3,
                 "nfelo_home": 42.7,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
-                    "predicted_winner": "Las Vegas Raiders",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "away_off": 85,
+                    "away_def": 60,
+                    "away_st": 65,
+                    "home_off": 65,
+                    "home_def": 75,
+                    "home_st": 60,
+                    "predicted_winner": "Los Angeles Chargers",
+                    "confidence": 8,
+                    "analysis": "The Chargers have the superior offense with Justin Herbert, McConkey, and Njoku, but their defense is a mess with 5 starters questionable. The Raiders have a weak QB in Mendoza and a shaky TE situation with Bowers out. If the Chargers can protect Herbert and avoid turnovers, they\u2019ll win. The Raiders need Crosby and Bowers to play, but even then, their offense can\u2019t move the ball. Chargers\u2019 special teams are a liability, but their offense is too good. Final score: Chargers 27, Raiders 24.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Justin Herbert avoids turnovers and connects with McConkey/Johnston",
+                            "Khalil Mack pressures Mendoza all game",
+                            "Special teams don\u2019t blow a lead"
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Fernando Mendoza avoids sacks and throws short passes",
+                            "Maxx Crosby (if healthy) pressures Herbert",
+                            "Secondary limits McConkey\u2019s yards after catch"
                         ]
+                    },
+                    "injury_impact": {
+                        "Teair Tart": {
+                            "score": 8.0,
+                            "analysis": "Chargers\u2019 LDE is questionable, hurting pass rush and run defense"
+                        },
+                        "Daiyan Henley": {
+                            "score": 9.0,
+                            "analysis": "Chargers\u2019 LILB is questionable, weakening linebacker coverage"
+                        },
+                        "Maxx Crosby": {
+                            "score": 9.5,
+                            "analysis": "Raiders\u2019 WLB is questionable, crippling pass rush"
+                        },
+                        "Brock Bowers": {
+                            "score": 8.5,
+                            "analysis": "Raiders\u2019 TE is questionable, hurting red zone efficiency"
+                        }
                     }
                 },
-                "winner_side": "home",
-                "loser_side": "away",
-                "confidence": 6,
-                "is_upset": false,
+                "winner_side": "away",
+                "loser_side": "home",
+                "confidence": 8,
+                "is_upset": true,
                 "weather_summary": "\ud83c\udfdf\ufe0f Dome (Controlled Climate)",
                 "quarters_weather": [
                     {
@@ -104096,6 +104287,12 @@
                     "record": "1-11",
                     "injuries": [
                         {
+                            "text": "Teair Tart \u2014 Questionable",
+                            "name": "Teair Tart",
+                            "score": 8.0,
+                            "analysis": "Chargers\u2019 LDE is questionable, hurting pass rush and run defense"
+                        },
+                        {
                             "text": "Theo Wease Jr. \u2014 Questionable",
                             "name": "Theo Wease Jr.",
                             "score": 0.0,
@@ -104110,18 +104307,12 @@
                         {
                             "text": "Daiyan Henley \u2014 Questionable",
                             "name": "Daiyan Henley",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 9.0,
+                            "analysis": "Chargers\u2019 LILB is questionable, weakening linebacker coverage"
                         },
                         {
                             "text": "Travis Burke \u2014 Questionable",
                             "name": "Travis Burke",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Tre' Harris \u2014 Questionable",
-                            "name": "Tre' Harris",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -104133,7 +104324,7 @@
                                 "players": [
                                     {
                                         "name": "Teair Tart",
-                                        "badge": ""
+                                        "badge": "Q"
                                     }
                                 ]
                             },
@@ -104417,7 +104608,7 @@
                                 "players": [
                                     {
                                         "name": "Tre' Harris",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Theo Wease Jr.",
@@ -104600,7 +104791,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 83.0,
                     "color": "#0080c6"
                 },
                 "home": {
@@ -104612,14 +104803,20 @@
                         {
                             "text": "Brock Bowers \u2014 Questionable",
                             "name": "Brock Bowers",
+                            "score": 8.5,
+                            "analysis": "Raiders\u2019 TE is questionable, hurting red zone efficiency"
+                        },
+                        {
+                            "text": "JJ Pegues \u2014 Questionable",
+                            "name": "JJ Pegues",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
                             "text": "Maxx Crosby \u2014 Questionable",
                             "name": "Maxx Crosby",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 9.5,
+                            "analysis": "Raiders\u2019 WLB is questionable, crippling pass rush"
                         },
                         {
                             "text": "Darrell Luter Jr. \u2014 Questionable",
@@ -104630,12 +104827,6 @@
                         {
                             "text": "Jackson Powers-Johnson \u2014 Injured Reserve",
                             "name": "Jackson Powers-Johnson",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Jermod McCoy \u2014 Questionable",
-                            "name": "Jermod McCoy",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -104664,7 +104855,7 @@
                                     },
                                     {
                                         "name": "JJ Pegues",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Tim Keenan III",
@@ -104801,7 +104992,7 @@
                                 "players": [
                                     {
                                         "name": "Jermod McCoy",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Hezekiah Masses",
@@ -105070,7 +105261,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 82.0,
                     "color": "#000000"
                 },
                 "is_live": false,
@@ -105084,7 +105275,7 @@
                 "id": "401873120",
                 "matchup_label": "Los Angeles Rams at San Francisco 49ers",
                 "utc_date": "2026-12-13T21:25Z",
-                "last_updated": "2026-12-10T21:30:35.025270+00:00",
+                "last_updated": "2026-12-10T23:39:36.833346+00:00",
                 "market_line": "SF -5.5 | O/U: 46.5",
                 "ou_line": "O/U 46.5",
                 "est_away_pts": 20.5,
@@ -105096,40 +105287,57 @@
                 "nfelo_away": 41.1,
                 "nfelo_home": 58.9,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 75,
+                    "away_def": 60,
+                    "away_st": 65,
+                    "home_off": 85,
+                    "home_def": 90,
+                    "home_st": 70,
                     "predicted_winner": "San Francisco 49ers",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 9,
+                    "analysis": "The 49ers are a goddamn fortress with their defense, especially with Nick Bosa and DeForest Buckner up front. They\u2019re gonna stuff the Rams\u2019 run game and make Stafford look like a rookie. The Rams\u2019 offensive line is a joke\u2014Alaric Jackson and Warren McClendon Jr. can\u2019t protect Stafford from the 49ers\u2019 pass rush. And don\u2019t even get me started on the Rams\u2019 linebackers: Omar Speights, Myles Garrett, and Nate Landman are all questionable. That\u2019s a disaster waiting to happen. The 49ers\u2019 offense? They\u2019ve got Christian McCaffrey, George Kittle, and Keenan Allen. Even without Deebo Samuel Sr. and Mike Evans, they\u2019ll still move the ball. Brock Purdy\u2019s got time to find open guys. The Rams\u2019 only hope is if Aaron Donald absolutely destroys the 49ers\u2019 offensive line, but even then, the 49ers\u2019 defense is too good. This is a 49ers blowout. 34-20 SF.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Stop Christian McCaffrey and George Kittle at all costs",
+                            "Protect Matthew Stafford from Nick Bosa and DeForest Buckner",
+                            "Get Kyren Williams and Blake Corum going on the ground"
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Exploit the Rams\u2019 injured linebackers and secondary",
+                            "Use the run game to control the clock",
+                            "Make Matthew Stafford look like a rookie with consistent pressure"
                         ]
+                    },
+                    "injury_impact": {
+                        "Deebo Samuel Sr.": {
+                            "score": 8.0,
+                            "analysis": "His absence hurts the 49ers\u2019 deep threat, but Keenan Allen and George Kittle can still stretch the field."
+                        },
+                        "Aaron Donald": {
+                            "score": 10.0,
+                            "analysis": "The Rams\u2019 best pass rusher is healthy, which is their only chance to pressure Brock Purdy."
+                        },
+                        "Myles Garrett": {
+                            "score": 7.0,
+                            "analysis": "His injury weakens the Rams\u2019 pass rush, making it easier for Purdy to operate."
+                        },
+                        "Mike Evans": {
+                            "score": 6.0,
+                            "analysis": "His absence reduces the 49ers\u2019 red zone threat, but the offense still has enough weapons to win."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 9,
                 "is_upset": false,
-                "weather_summary": "57\u00b0F, Clear Sky (Wind: 3 mph)",
+                "weather_summary": "56\u00b0F, Clear Sky (Wind: 4 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-13T21:25:00+00:00",
-                        "temp": 57,
-                        "wind": 3,
+                        "temp": 56,
+                        "wind": 4,
                         "condition": "Clear Sky",
                         "icon": "clear"
                     },
@@ -105137,7 +105345,7 @@
                         "quarter": "Q2",
                         "utc_time": "2026-12-13T22:03:00+00:00",
                         "temp": 58,
-                        "wind": 2,
+                        "wind": 3,
                         "condition": "Clear Sky",
                         "icon": "clear"
                     },
@@ -105152,7 +105360,7 @@
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-13T23:31:00+00:00",
-                        "temp": 58,
+                        "temp": 57,
                         "wind": 2,
                         "condition": "Clear Sky",
                         "icon": "clear"
@@ -105165,14 +105373,14 @@
                     "record": "7-5",
                     "injuries": [
                         {
-                            "text": "Kam Curl \u2014 Questionable",
-                            "name": "Kam Curl",
+                            "text": "Omar Speights \u2014 Questionable",
+                            "name": "Omar Speights",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Tutu Atwell \u2014 Questionable",
-                            "name": "Tutu Atwell",
+                            "text": "Emmanuel Forbes Jr. \u2014 Questionable",
+                            "name": "Emmanuel Forbes Jr.",
                             "score": 0.0,
                             "analysis": ""
                         },
@@ -105183,16 +105391,16 @@
                             "analysis": ""
                         },
                         {
-                            "text": "Myles Garrett \u2014 Questionable",
-                            "name": "Myles Garrett",
+                            "text": "Tutu Atwell \u2014 Questionable",
+                            "name": "Tutu Atwell",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Ethan Evans \u2014 Injured Reserve",
-                            "name": "Ethan Evans",
-                            "score": 0.0,
-                            "analysis": ""
+                            "text": "Myles Garrett \u2014 Questionable",
+                            "name": "Myles Garrett",
+                            "score": 7.0,
+                            "analysis": "His injury weakens the Rams\u2019 pass rush, making it easier for Purdy to operate."
                         }
                     ],
                     "depth_chart": {
@@ -105279,7 +105487,7 @@
                                 "players": [
                                     {
                                         "name": "Omar Speights",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Shaun Dolac",
@@ -105330,7 +105538,7 @@
                                 "players": [
                                     {
                                         "name": "Kam Curl",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Jaylen McCollough",
@@ -105360,7 +105568,7 @@
                                     },
                                     {
                                         "name": "Emmanuel Forbes Jr.",
-                                        "badge": ""
+                                        "badge": "Q"
                                     }
                                 ]
                             },
@@ -105405,7 +105613,7 @@
                                     },
                                     {
                                         "name": "Ethan Evans",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -105418,7 +105626,7 @@
                                     },
                                     {
                                         "name": "Ethan Evans",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -105664,7 +105872,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 93.0,
                     "color": "#003594"
                 },
                 "home": {
@@ -105674,10 +105882,16 @@
                     "record": "11-1",
                     "injuries": [
                         {
+                            "text": "Mike Evans \u2014 Questionable",
+                            "name": "Mike Evans",
+                            "score": 6.0,
+                            "analysis": "His absence reduces the 49ers\u2019 red zone threat, but the offense still has enough weapons to win."
+                        },
+                        {
                             "text": "Deebo Samuel Sr. \u2014 Questionable",
                             "name": "Deebo Samuel Sr.",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 8.0,
+                            "analysis": "His absence hurts the 49ers\u2019 deep threat, but Keenan Allen and George Kittle can still stretch the field."
                         },
                         {
                             "text": "De'Zhaun Stribling \u2014 Injured Reserve",
@@ -105694,12 +105908,6 @@
                         {
                             "text": "Siran Neal \u2014 Questionable",
                             "name": "Siran Neal",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "C.J. West \u2014 Injured Reserve",
-                            "name": "C.J. West",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -105744,7 +105952,7 @@
                                     },
                                     {
                                         "name": "C.J. West",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -105989,7 +106197,7 @@
                                 "players": [
                                     {
                                         "name": "Mike Evans",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Jordan Watkins",
@@ -106186,7 +106394,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 86.0,
                     "color": "#aa0000"
                 },
                 "is_live": false,
@@ -106200,11 +106408,11 @@
                 "id": "401873121",
                 "matchup_label": "New York Giants at Seattle Seahawks",
                 "utc_date": "2026-12-13T21:25Z",
-                "last_updated": "2026-12-10T21:32:55.086953+00:00",
-                "market_line": "SEA -7.5 | O/U: 40.5",
-                "ou_line": "O/U 40.5",
-                "est_away_pts": 16.5,
-                "est_home_pts": 24.0,
+                "last_updated": "2026-12-10T23:41:23.921822+00:00",
+                "market_line": "SEA -7.5 | O/U: 39.5",
+                "ou_line": "O/U 39.5",
+                "est_away_pts": 16.0,
+                "est_home_pts": 23.5,
                 "fpi_away": 21.7,
                 "fpi_home": 78.1,
                 "vegas_away": 24.0,
@@ -106212,64 +106420,77 @@
                 "nfelo_away": 33.0,
                 "nfelo_home": 67.0,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 20,
+                    "away_def": 40,
+                    "away_st": 30,
+                    "home_off": 80,
+                    "home_def": 70,
+                    "home_st": 60,
                     "predicted_winner": "Seattle Seahawks",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 10,
+                    "analysis": "The Giants are a dumpster fire. Their offensive line is a disaster with Eluemunor and Nabers questionable, and their QB is a rookie with zero efficiency. The Seahawks have a legit QB in Darnold, a lethal WR trio (Kupp, Smith-Njigba, Shaheed), and a defense that can actually stop shit. The Giants' defense is a joke\u2014no pass rush, no coverage. Seahawks will dominate time of possession, tear up the Giants' secondary, and win comfortably. The Giants might score a TD if they get lucky, but that's it. Seahawks will stomp them.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Stop Darnold early to prevent a blowout",
+                            "Force turnovers to keep Seahawks' offense off the field",
+                            "Limit big plays through the air by covering Kupp and Smith-Njigba"
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Protect Darnold with the O-line and avoid sacks",
+                            "Exploit Giants' weak secondary with deep passes",
+                            "Control the clock to keep the Giants' offense on the sideline"
                         ]
+                    },
+                    "injury_impact": {
+                        "Malik Nabers": {
+                            "score": 8.0,
+                            "analysis": "His absence severely limits the Giants' passing game, removing their most dangerous receiver."
+                        },
+                        "Jermaine Eluemunor": {
+                            "score": 9.0,
+                            "analysis": "His injury cripples the Giants' offensive line, leading to constant pressure on McCarthy."
+                        },
+                        "Ernest Jones IV": {
+                            "score": 6.0,
+                            "analysis": "His absence weakens the Seahawks' linebacking corps but doesn't derail their dominant defense."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 10,
                 "is_upset": false,
-                "weather_summary": "44\u00b0F, Drizzle (Wind: 10 mph)",
+                "weather_summary": "45\u00b0F, Overcast (Wind: 12 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-13T21:25:00+00:00",
-                        "temp": 44,
-                        "wind": 10,
-                        "condition": "Drizzle",
-                        "icon": "drizzle"
+                        "temp": 45,
+                        "wind": 12,
+                        "condition": "Overcast",
+                        "icon": "overcast"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-13T22:03:00+00:00",
-                        "temp": 44,
-                        "wind": 10,
-                        "condition": "Drizzle",
-                        "icon": "drizzle"
-                    },
-                    {
-                        "quarter": "Q3",
-                        "utc_time": "2026-12-13T22:56:00+00:00",
                         "temp": 45,
                         "wind": 10,
                         "condition": "Overcast",
                         "icon": "overcast"
                     },
                     {
-                        "quarter": "Q4",
-                        "utc_time": "2026-12-13T23:31:00+00:00",
+                        "quarter": "Q3",
+                        "utc_time": "2026-12-13T22:56:00+00:00",
                         "temp": 45,
                         "wind": 9,
+                        "condition": "Overcast",
+                        "icon": "overcast"
+                    },
+                    {
+                        "quarter": "Q4",
+                        "utc_time": "2026-12-13T23:31:00+00:00",
+                        "temp": 46,
+                        "wind": 8,
                         "condition": "Overcast",
                         "icon": "overcast"
                     }
@@ -106283,12 +106504,18 @@
                         {
                             "text": "Jermaine Eluemunor \u2014 Questionable",
                             "name": "Jermaine Eluemunor",
+                            "score": 9.0,
+                            "analysis": "His injury cripples the Giants' offensive line, leading to constant pressure on McCarthy."
+                        },
+                        {
+                            "text": "Tyrone Tracy Jr. \u2014 Injured Reserve",
+                            "name": "Tyrone Tracy Jr.",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Malik Nabers \u2014 Questionable",
-                            "name": "Malik Nabers",
+                            "text": "Tyler Nubin \u2014 Questionable",
+                            "name": "Tyler Nubin",
                             "score": 0.0,
                             "analysis": ""
                         },
@@ -106299,16 +106526,10 @@
                             "analysis": ""
                         },
                         {
-                            "text": "Abdul Carter \u2014 Questionable",
-                            "name": "Abdul Carter",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Tyrone Tracy Jr. \u2014 Injured Reserve",
-                            "name": "Tyrone Tracy Jr.",
-                            "score": 0.0,
-                            "analysis": ""
+                            "text": "Malik Nabers \u2014 Questionable",
+                            "name": "Malik Nabers",
+                            "score": 8.0,
+                            "analysis": "His absence severely limits the Giants' passing game, removing their most dangerous receiver."
                         }
                     ],
                     "depth_chart": {
@@ -106412,7 +106633,7 @@
                                 "players": [
                                     {
                                         "name": "Abdul Carter",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Dawuane Smoot",
@@ -106467,7 +106688,7 @@
                                     },
                                     {
                                         "name": "Tyler Nubin",
-                                        "badge": ""
+                                        "badge": "Q"
                                     }
                                 ]
                             },
@@ -106781,7 +107002,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 83.0,
                     "color": "#c9243f"
                 },
                 "home": {
@@ -106793,8 +107014,8 @@
                         {
                             "text": "Ernest Jones IV \u2014 Questionable",
                             "name": "Ernest Jones IV",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 6.0,
+                            "analysis": "His absence weakens the Seahawks' linebacking corps but doesn't derail their dominant defense."
                         },
                         {
                             "text": "Irv Charles \u2014 Questionable",
@@ -107267,7 +107488,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 94.0,
                     "color": "#002a5c"
                 },
                 "is_live": false,
@@ -107281,11 +107502,11 @@
                 "id": "401873122",
                 "matchup_label": "Buffalo Bills at Green Bay Packers",
                 "utc_date": "2026-12-14T01:20Z",
-                "last_updated": "2026-12-10T21:39:44.687023+00:00",
-                "market_line": "BUF -2.5 | O/U: 49.5",
-                "ou_line": "O/U 49.5",
-                "est_away_pts": 26.0,
-                "est_home_pts": 23.5,
+                "last_updated": "2026-12-10T23:42:23.675958+00:00",
+                "market_line": "BUF -2.5 | O/U: 50.5",
+                "ou_line": "O/U 50.5",
+                "est_away_pts": 26.5,
+                "est_home_pts": 24.0,
                 "fpi_away": 59.4,
                 "fpi_home": 40.3,
                 "vegas_away": 59.5,
@@ -107293,32 +107514,49 @@
                 "nfelo_away": 55.6,
                 "nfelo_home": 44.4,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 70,
+                    "away_def": 65,
+                    "away_st": 60,
+                    "home_off": 75,
+                    "home_def": 70,
+                    "home_st": 65,
                     "predicted_winner": "Green Bay Packers",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 8,
+                    "analysis": "The Bills are gonna get their ass handed to them by the Packers. Josh Allen\u2019s got a decent WR corps, but the Packers\u2019 defense is gonna shut them down. Without Greg Rousseau, the Bills\u2019 pass rush is a joke. Ed Oliver and T.J. Sanders can\u2019t carry the load alone. The Packers\u2019 offensive line is solid, and even with Watson and Jacobs questionable, Savion Williams and the run game can keep Jordan Love upright. The Bills\u2019 WRs are healthy, but the Packers\u2019 defense is better. The cold weather? Doesn\u2019t matter\u2014Packers\u2019 defense is too good. The Bills\u2019 special teams are a disaster, and the Packers\u2019 kicking game is solid. This is gonna be a blowout. Packers win 28-17.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Stop the Packers\u2019 run game with the front 7, even without Rousseau.",
+                            "Force Jordan Love into mistakes by pressuring him with Ed Oliver and T.J. Sanders.",
+                            "Make the Packers\u2019 special teams look bad to flip field position."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Protect Jordan Love with the offensive line and limit the Bills\u2019 pass rush.",
+                            "Use Savion Williams as a weapon to keep the offense moving.",
+                            "Let the defense dominate, especially with Micah Parsons and Lukas Van Ness (if healthy)."
                         ]
+                    },
+                    "injury_impact": {
+                        "Greg Rousseau": {
+                            "score": 9.0,
+                            "analysis": "His absence cripples the Bills\u2019 pass rush, making it easier for Jordan Love to operate."
+                        },
+                        "Christian Watson": {
+                            "score": 8.5,
+                            "analysis": "His injury removes a key WR threat, reducing the Packers\u2019 offensive firepower."
+                        },
+                        "Josh Jacobs": {
+                            "score": 8.0,
+                            "analysis": "His absence hurts the Packers\u2019 run game, but the line can compensate."
+                        },
+                        "Lukas Van Ness": {
+                            "score": 7.5,
+                            "analysis": "His injury weakens the Packers\u2019 pass rush, but Micah Parsons can step up."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 8,
                 "is_upset": true,
                 "weather_summary": "28\u00b0F, Overcast (Wind: 7 mph)",
                 "quarters_weather": [
@@ -107364,8 +107602,8 @@
                         {
                             "text": "Greg Rousseau \u2014 Questionable",
                             "name": "Greg Rousseau",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 9.0,
+                            "analysis": "His absence cripples the Bills\u2019 pass rush, making it easier for Jordan Love to operate."
                         },
                         {
                             "text": "Joshua Palmer \u2014 Injured Reserve",
@@ -107817,7 +108055,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 91.0,
                     "color": "#00338d"
                 },
                 "home": {
@@ -107827,10 +108065,16 @@
                     "record": "7-5",
                     "injuries": [
                         {
-                            "text": "Skyy Moore \u2014 Questionable",
-                            "name": "Skyy Moore",
-                            "score": 0.0,
-                            "analysis": ""
+                            "text": "Christian Watson \u2014 Questionable",
+                            "name": "Christian Watson",
+                            "score": 8.5,
+                            "analysis": "His injury removes a key WR threat, reducing the Packers\u2019 offensive firepower."
+                        },
+                        {
+                            "text": "Josh Jacobs \u2014 Questionable",
+                            "name": "Josh Jacobs",
+                            "score": 8.0,
+                            "analysis": "His absence hurts the Packers\u2019 run game, but the line can compensate."
                         },
                         {
                             "text": "Matthew Golden \u2014 Questionable",
@@ -107839,22 +108083,16 @@
                             "analysis": ""
                         },
                         {
-                            "text": "Christian Watson \u2014 Questionable",
-                            "name": "Christian Watson",
+                            "text": "Skyy Moore \u2014 Questionable",
+                            "name": "Skyy Moore",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
                             "text": "Lukas Van Ness \u2014 Questionable",
                             "name": "Lukas Van Ness",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Collin Oliver \u2014 Injured Reserve",
-                            "name": "Collin Oliver",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.5,
+                            "analysis": "His injury weakens the Packers\u2019 pass rush, but Micah Parsons can step up."
                         }
                     ],
                     "depth_chart": {
@@ -107919,7 +108157,7 @@
                                     },
                                     {
                                         "name": "Collin Oliver",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -108284,7 +108522,7 @@
                                 "players": [
                                     {
                                         "name": "Josh Jacobs",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Kaleb Johnson",
@@ -108302,7 +108540,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 76.0,
                     "color": "#204e32"
                 },
                 "is_live": false,
@@ -108316,7 +108554,7 @@
                 "id": "401873123",
                 "matchup_label": "Pittsburgh Steelers at Jacksonville Jaguars",
                 "utc_date": "2026-12-15T01:15Z",
-                "last_updated": "2026-12-10T21:46:34.287003+00:00",
+                "last_updated": "2026-12-10T23:43:09.421215+00:00",
                 "market_line": "JAX -6.5 | O/U: 38.5",
                 "ou_line": "O/U 38.5",
                 "est_away_pts": 16.0,
@@ -108328,55 +108566,68 @@
                 "nfelo_away": 39.9,
                 "nfelo_home": 60.1,
                 "ai_insights": {
-                    "away_off": 0,
-                    "away_def": 0,
-                    "away_st": 0,
-                    "home_off": 0,
-                    "home_def": 0,
-                    "home_st": 0,
+                    "away_off": 60,
+                    "away_def": 85,
+                    "away_st": 65,
+                    "home_off": 75,
+                    "home_def": 90,
+                    "home_st": 70,
                     "predicted_winner": "Jacksonville Jaguars",
-                    "confidence": 6,
-                    "analysis": "AI Analysis error.",
-                    "injury_impact": {},
+                    "confidence": 8,
+                    "analysis": "The Jaguars have the superior QB in Trevor Lawrence, who's a game-changer if healthy. The Steelers' defense, led by T.J. Watt and Cam Heyward, can pressure him, but the Jaguars' front seven (Travon Walker, Arik Armstead) will dominate the Steelers' offensive line. The Steelers' WRs (Metcalf, Pittman) are decent, but the Jaguars' secondary (Jourdan Lewis, Jessie Bates III) is elite. If the Jaguars' WRs (Washington, Meyers) are out, their passing game takes a hit, but their RBs (Tuten) and Lawrence's mobility can still win games. The Steelers' only hope is forcing turnovers and limiting big plays. JAX -6.5 is a solid line, but the Steelers might keep it close. Final score: Jaguars 24, Steelers 20.",
                     "keys_to_win": {
                         "away": [
-                            "Establish rhythm.",
-                            "Minimize turnovers.",
-                            "Control the clock."
+                            "Force turnovers on Lawrence to negate his upside.",
+                            "Limit big plays in the passing game via tight coverage.",
+                            "Control the line of scrimmage to stop the Jaguars' run game."
                         ],
                         "home": [
-                            "Dictate pace.",
-                            "Win the line of scrimmage.",
-                            "Limit explosive plays."
+                            "Protect Trevor Lawrence from pressure and keep him upright.",
+                            "Get the WRs (Cameron, Meyers) involved early to open up the field.",
+                            "Exploit the Steelers' weak offensive line with edge pressure."
                         ]
+                    },
+                    "injury_impact": {
+                        "Parker Washington": {
+                            "score": 8.0,
+                            "analysis": "His absence hurts the Jaguars' WR depth, reducing Lawrence's options."
+                        },
+                        "T.J. Watt": {
+                            "score": 10.0,
+                            "analysis": "His presence is critical for the Steelers' pass rush and run stoppage."
+                        },
+                        "Jakobi Meyers": {
+                            "score": 7.5,
+                            "analysis": "His injury limits the Jaguars' ability to stretch the field vertically."
+                        }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 6,
+                "confidence": 8,
                 "is_upset": false,
-                "weather_summary": "64\u00b0F, Overcast (Wind: 9 mph)",
+                "weather_summary": "67\u00b0F, Overcast (Wind: 10 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-15T01:15:00+00:00",
-                        "temp": 64,
-                        "wind": 9,
+                        "temp": 67,
+                        "wind": 10,
                         "condition": "Overcast",
                         "icon": "overcast"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-15T01:53:00+00:00",
-                        "temp": 65,
-                        "wind": 8,
+                        "temp": 67,
+                        "wind": 9,
                         "condition": "Overcast",
                         "icon": "overcast"
                     },
                     {
                         "quarter": "Q3",
                         "utc_time": "2026-12-15T02:46:00+00:00",
-                        "temp": 65,
+                        "temp": 67,
                         "wind": 9,
                         "condition": "Overcast",
                         "icon": "overcast"
@@ -108384,7 +108635,7 @@
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-15T03:21:00+00:00",
-                        "temp": 65,
+                        "temp": 67,
                         "wind": 9,
                         "condition": "Overcast",
                         "icon": "overcast"
@@ -108397,8 +108648,20 @@
                     "record": "8-4",
                     "injuries": [
                         {
+                            "text": "Darnell Washington \u2014 Questionable",
+                            "name": "Darnell Washington",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
                             "text": "Rico Dowdle \u2014 Questionable",
                             "name": "Rico Dowdle",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Robert Tonyan \u2014 Questionable",
+                            "name": "Robert Tonyan",
                             "score": 0.0,
                             "analysis": ""
                         },
@@ -108411,18 +108674,6 @@
                         {
                             "text": "Jack Sawyer \u2014 Questionable",
                             "name": "Jack Sawyer",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Brandin Echols \u2014 Questionable",
-                            "name": "Brandin Echols",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "DeShon Elliott \u2014 Injured Reserve",
-                            "name": "DeShon Elliott",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -108558,7 +108809,7 @@
                                     },
                                     {
                                         "name": "DeShon Elliott",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -108601,7 +108852,7 @@
                                     },
                                     {
                                         "name": "Brandin Echols",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Donte Kent",
@@ -108841,11 +109092,11 @@
                                     },
                                     {
                                         "name": "Darnell Washington",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Robert Tonyan",
-                                        "badge": ""
+                                        "badge": "Q"
                                     }
                                 ]
                             },
@@ -108891,32 +109142,32 @@
                     "record": "8-4",
                     "injuries": [
                         {
+                            "text": "Jakobi Meyers \u2014 Questionable",
+                            "name": "Jakobi Meyers",
+                            "score": 7.5,
+                            "analysis": "His injury limits the Jaguars' ability to stretch the field vertically."
+                        },
+                        {
                             "text": "Bhayshul Tuten \u2014 Questionable",
                             "name": "Bhayshul Tuten",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Brenton Strange \u2014 Questionable",
-                            "name": "Brenton Strange",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
                             "text": "Parker Washington \u2014 Questionable",
                             "name": "Parker Washington",
+                            "score": 8.0,
+                            "analysis": "His absence hurts the Jaguars' WR depth, reducing Lawrence's options."
+                        },
+                        {
+                            "text": "Quintin Morris \u2014 Questionable",
+                            "name": "Quintin Morris",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Matt Dickerson \u2014 Injured Reserve",
-                            "name": "Matt Dickerson",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Kaevon Merriweather \u2014 Questionable",
-                            "name": "Kaevon Merriweather",
+                            "text": "Antonio Johnson \u2014 Questionable",
+                            "name": "Antonio Johnson",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -108953,7 +109204,7 @@
                                     },
                                     {
                                         "name": "Matt Dickerson",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -109068,7 +109319,7 @@
                                     },
                                     {
                                         "name": "Kaevon Merriweather",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Caleb Ransaw",
@@ -109085,7 +109336,7 @@
                                 "players": [
                                     {
                                         "name": "Antonio Johnson",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Rayuan Lane III",
@@ -109211,7 +109462,7 @@
                                 "players": [
                                     {
                                         "name": "Jakobi Meyers",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Travis Hunter",
@@ -109339,7 +109590,7 @@
                                 "players": [
                                     {
                                         "name": "Brenton Strange",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Nate Boerkircher",
@@ -109351,7 +109602,7 @@
                                     },
                                     {
                                         "name": "Quintin Morris",
-                                        "badge": ""
+                                        "badge": "Q"
                                     }
                                 ]
                             },
@@ -109378,7 +109629,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 100.0,
+                    "inj_metric": 84.5,
                     "color": "#007487"
                 }
             }
