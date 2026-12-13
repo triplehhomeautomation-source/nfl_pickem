@@ -95607,10 +95607,10 @@
                     "inj_metric": 100.0,
                     "color": "#fb4f14"
                 },
-                "is_live": false,
+                "is_live": true,
                 "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "live_away_score": "20",
+                "live_home_score": "23"
             }
         },
         "401873110": {
@@ -96704,10 +96704,10 @@
                     "inj_metric": 80.0,
                     "color": "#472a08"
                 },
-                "is_live": false,
+                "is_live": true,
                 "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "live_away_score": "13",
+                "live_home_score": "27"
             }
         },
         "401873117": {
@@ -97808,10 +97808,10 @@
                     "inj_metric": 91.0,
                     "color": "#0076b6"
                 },
-                "is_live": false,
+                "is_live": true,
                 "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "live_away_score": "24",
+                "live_home_score": "31"
             }
         },
         "401873111": {
@@ -98893,10 +98893,10 @@
                     "inj_metric": 82.5,
                     "color": "#008e97"
                 },
-                "is_live": false,
+                "is_live": true,
                 "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "live_away_score": "29",
+                "live_home_score": "20"
             }
         },
         "401873112": {
@@ -99942,10 +99942,10 @@
                     "inj_metric": 92.0,
                     "color": "#115740"
                 },
-                "is_live": false,
+                "is_live": true,
                 "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "live_away_score": "13",
+                "live_home_score": "15"
             }
         },
         "401873114": {
@@ -100987,9 +100987,25 @@
                     "color": "#06424d"
                 },
                 "is_live": false,
-                "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "is_final": true,
+                "live_away_score": "27",
+                "live_home_score": "0"
+            },
+            "autopsy": {
+                "actual_away_score": 27,
+                "actual_home_score": 0,
+                "actual_winner": "Indianapolis Colts",
+                "away_yds": "387",
+                "home_yds": "168",
+                "away_to": "1",
+                "home_to": "2",
+                "game_leaders": ": Leader (), : Leader ()",
+                "analysis": {
+                    "grade": "F",
+                    "winner_correct": false,
+                    "autopsy_analysis": "The game script deviated catastrophically from the prediction. The Eagles' QB situation was far worse than anticipated, with Joe Milton III committing two turnovers and failing to generate any offensive production (0 points, 168 total yards). The Colts' defense, despite missing Arden Key, completely dominated, forcing two turnovers and limiting Philly to just 168 yards. The original analysis underestimated the Colts' offensive capabilities (387 total yards) and overestimated the Eagles' defensive resilience. The score prediction of 24-20 was wildly inaccurate, as the Eagles were shut out entirely. The Colts' ability to force turnovers and the Eagles' complete offensive collapse were the decisive factors, not the pre-game concerns about Richardson or the Colts' defense.",
+                    "key_takeaway": "A rookie QB meltdown and a dominant Colts defense turned a predicted low-scoring Eagles win into a 27-0 shutout, exposing fatal flaws in Philly's offensive execution and special teams."
+                }
             }
         },
         "401873113": {
@@ -102114,10 +102130,10 @@
                     "inj_metric": 82.5,
                     "color": "#5a1414"
                 },
-                "is_live": false,
+                "is_live": true,
                 "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "live_away_score": "19",
+                "live_home_score": "19"
             }
         },
         "401873115": {
@@ -103202,10 +103218,10 @@
                     "inj_metric": 82.0,
                     "color": "#0085ca"
                 },
-                "is_live": false,
+                "is_live": true,
                 "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "live_away_score": "35",
+                "live_home_score": "45"
             }
         },
         "401873116": {
@@ -104254,10 +104270,10 @@
                     "inj_metric": 72.0,
                     "color": "#29126f"
                 },
-                "is_live": false,
+                "is_live": true,
                 "is_final": false,
-                "live_away_score": null,
-                "live_home_score": null
+                "live_away_score": "27",
+                "live_home_score": "30"
             }
         },
         "401873118": {
@@ -104265,7 +104281,7 @@
                 "id": "401873118",
                 "matchup_label": "Los Angeles Chargers at Las Vegas Raiders",
                 "utc_date": "2026-12-13T21:05Z",
-                "last_updated": "2026-12-13T10:29:13.122342+00:00",
+                "last_updated": "2026-12-13T21:01:35.062302+00:00",
                 "market_line": "LV -3 | O/U: 43.5",
                 "ou_line": "O/U 43.5",
                 "est_away_pts": 20.2,
@@ -104277,49 +104293,41 @@
                 "nfelo_away": 56.8,
                 "nfelo_home": 43.2,
                 "ai_insights": {
-                    "away_off": 70,
-                    "away_def": 65,
-                    "away_st": 60,
-                    "home_off": 55,
-                    "home_def": 75,
-                    "home_st": 55,
+                    "away_off": 75,
+                    "away_def": 55,
+                    "away_st": 65,
+                    "home_off": 60,
+                    "home_def": 70,
+                    "home_st": 60,
                     "predicted_winner": "Los Angeles Chargers",
-                    "confidence": 8,
-                    "analysis": "The Chargers have the superior QB in Justin Herbert, who\u2019s a goddamn magician with the ball. The Raiders are starting Fernando Mendoza, a rookie who\u2019s gonna get shredded by the Chargers\u2019 defense. Khalil Mack is gonna rip through the Raiders\u2019 offensive line like it\u2019s made of tissue paper. The Chargers\u2019 WRs (McConkey, Johnston) are legit, and David Njoku\u2019s gonna dominate the Raiders\u2019 secondary. The Raiders\u2019 defense is solid, but without Henley and with Bowers questionable, they\u2019re gonna get torched. The Chargers\u2019 special teams are better, and they\u2019ll pin the Raiders deep. The Raiders might score a TD or two, but the Chargers will blow them out. Chargers 27, Raiders 17.",
+                    "confidence": 7,
+                    "analysis": "The Chargers have the superior QB in Justin Herbert, who can carry this offense even with a shaky O-line. The Raiders' QB, Fernando Mendoza, is a rookie with zero NFL experience\u2014this is a death sentence for their offense. The Chargers' defense is a disaster without Bud Dupree, but Khalil Mack is still a beast. The Raiders' defense is better overall, but they can't stop Herbert if he stays upright. The Chargers need to protect Herbert and let him pick apart the Raiders' secondary. The Raiders need Mendoza to avoid turnovers and hope Mack gets stuffed. This should be a low-scoring game, but Herbert's magic will win it. Chargers 24, Raiders 20.",
                     "keys_to_win": {
                         "away": [
-                            "Protect Justin Herbert from the Raiders\u2019 pass rush.",
-                            "Get Ladd McConkey and Quentin Johnston open for big plays.",
-                            "Stop Ashton Jeanty\u2019s run game to limit Raiders\u2019 field position."
+                            "Protect Justin Herbert from pressure to let him exploit the Raiders' weak secondary.",
+                            "Use Khalil Mack to pressure Mendoza and force turnovers.",
+                            "Limit Ashton Jeanty's carries to prevent big gains."
                         ],
                         "home": [
-                            "Pressure Justin Herbert with Maxx Crosby and Kwity Paye.",
-                            "Cover David Njoku and the Chargers\u2019 WRs with zone schemes.",
-                            "Force turnovers to flip field position."
+                            "Force Justin Herbert into mistakes with aggressive pass rush.",
+                            "Contain Khalil Mack with double teams and avoid giving him space.",
+                            "Make sure Mendoza doesn't turn the ball over."
                         ]
                     },
                     "injury_impact": {
-                        "Daiyan Henley": {
-                            "score": 8.0,
-                            "analysis": "His absence leaves a huge hole in the Chargers\u2019 linebacker corps, making them vulnerable to the Raiders\u2019 run game."
+                        "Bud Dupree": {
+                            "score": 9.0,
+                            "analysis": "His absence leaves a huge void on the Chargers' pass rush, making it easier for Herbert to operate."
                         },
-                        "Brock Bowers": {
-                            "score": 7.5,
-                            "analysis": "His injury hurts the Raiders\u2019 TE depth, limiting their red-zone efficiency and pass-protection."
-                        },
-                        "Kimani Vidal": {
-                            "score": 6.0,
-                            "analysis": "His absence weakens the Chargers\u2019 edge rush, giving the Raiders\u2019 QB more time to throw."
-                        },
-                        "JJ Pegues": {
-                            "score": 5.0,
-                            "analysis": "His injury reduces the Raiders\u2019 pass-rush diversity, making it easier for Herbert to escape pressure."
+                        "Fernando Mendoza": {
+                            "score": 8.5,
+                            "analysis": "His inexperience is a death sentence for the Raiders' offense, especially against Herbert."
                         }
                     }
                 },
                 "winner_side": "away",
                 "loser_side": "home",
-                "confidence": 8,
+                "confidence": 7,
                 "is_upset": true,
                 "weather_summary": "\ud83c\udfdf\ufe0f Dome (Controlled Climate)",
                 "quarters_weather": [
@@ -104363,32 +104371,32 @@
                     "record": "1-11",
                     "injuries": [
                         {
-                            "text": "Daiyan Henley \u2014 Out",
-                            "name": "Daiyan Henley",
-                            "score": 8.0,
-                            "analysis": "His absence leaves a huge hole in the Chargers\u2019 linebacker corps, making them vulnerable to the Raiders\u2019 run game."
+                            "text": "Bud Dupree \u2014 Out",
+                            "name": "Bud Dupree",
+                            "score": 9.0,
+                            "analysis": "His absence leaves a huge void on the Chargers' pass rush, making it easier for Herbert to operate."
                         },
                         {
-                            "text": "Kimani Vidal \u2014 Out",
-                            "name": "Kimani Vidal",
-                            "score": 6.0,
-                            "analysis": "His absence weakens the Chargers\u2019 edge rush, giving the Raiders\u2019 QB more time to throw."
+                            "text": "Jaleel McLaughlin \u2014 Out",
+                            "name": "Jaleel McLaughlin",
+                            "score": 0.0,
+                            "analysis": ""
                         },
                         {
-                            "text": "Tre' Harris \u2014 Questionable",
+                            "text": "Jake Browning \u2014 Out",
+                            "name": "Jake Browning",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Tre' Harris \u2014 Out",
                             "name": "Tre' Harris",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Travis Burke \u2014 Questionable",
-                            "name": "Travis Burke",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Brenen Thompson \u2014 Injured Reserve",
-                            "name": "Brenen Thompson",
+                            "text": "Kimani Vidal \u2014 Out",
+                            "name": "Kimani Vidal",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -104443,7 +104451,7 @@
                                     },
                                     {
                                         "name": "Bud Dupree",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -104452,7 +104460,7 @@
                                 "players": [
                                     {
                                         "name": "Daiyan Henley",
-                                        "badge": "O"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Troy Dye",
@@ -104617,7 +104625,7 @@
                                     },
                                     {
                                         "name": "Brenen Thompson",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -104666,7 +104674,7 @@
                                     },
                                     {
                                         "name": "Brenen Thompson",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -104688,7 +104696,7 @@
                                 "players": [
                                     {
                                         "name": "Tre' Harris",
-                                        "badge": "Q"
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Luke Grimm",
@@ -104721,11 +104729,11 @@
                                 "pos": "LG",
                                 "players": [
                                     {
-                                        "name": "Logan Taylor",
+                                        "name": "Cole Strange",
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Cole Strange",
+                                        "name": "Logan Taylor",
                                         "badge": ""
                                     },
                                     {
@@ -104785,7 +104793,7 @@
                                     },
                                     {
                                         "name": "Travis Burke",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Joe Alt",
@@ -104810,7 +104818,7 @@
                                     },
                                     {
                                         "name": "Jake Browning",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Trey Lance",
@@ -104852,7 +104860,7 @@
                                     },
                                     {
                                         "name": "Jaleel McLaughlin",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -104871,7 +104879,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 86.0,
+                    "inj_metric": 91.0,
                     "color": "#0080c6"
                 },
                 "home": {
@@ -104881,10 +104889,22 @@
                     "record": "5-7",
                     "injuries": [
                         {
-                            "text": "JJ Pegues \u2014 Out",
-                            "name": "JJ Pegues",
-                            "score": 5.0,
-                            "analysis": "His injury reduces the Raiders\u2019 pass-rush diversity, making it easier for Herbert to escape pressure."
+                            "text": "Carter Runyon \u2014 Out",
+                            "name": "Carter Runyon",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Dont'e Thornton Jr. \u2014 Out",
+                            "name": "Dont'e Thornton Jr.",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Dalton Johnson \u2014 Out",
+                            "name": "Dalton Johnson",
+                            "score": 0.0,
+                            "analysis": ""
                         },
                         {
                             "text": "Darrell Luter Jr. \u2014 Out",
@@ -104893,20 +104913,8 @@
                             "analysis": ""
                         },
                         {
-                            "text": "Brock Bowers \u2014 Questionable",
-                            "name": "Brock Bowers",
-                            "score": 7.5,
-                            "analysis": "His injury hurts the Raiders\u2019 TE depth, limiting their red-zone efficiency and pass-protection."
-                        },
-                        {
-                            "text": "Jackson Powers-Johnson \u2014 Injured Reserve",
-                            "name": "Jackson Powers-Johnson",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Tim Keenan III \u2014 Injured Reserve",
-                            "name": "Tim Keenan III",
+                            "text": "JJ Pegues \u2014 Out",
+                            "name": "JJ Pegues",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -104943,7 +104951,7 @@
                                     },
                                     {
                                         "name": "Tim Keenan III",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -105050,7 +105058,7 @@
                                     },
                                     {
                                         "name": "Dalton Johnson",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -105134,11 +105142,11 @@
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Dylan Laube",
+                                        "name": "Deven Thompkins",
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Deven Thompkins",
+                                        "name": "Dylan Laube",
                                         "badge": ""
                                     }
                                 ]
@@ -105183,8 +105191,8 @@
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Deven Thompkins",
-                                        "badge": ""
+                                        "name": "Dont'e Thornton Jr.",
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -105196,7 +105204,7 @@
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Malik Benson",
+                                        "name": "Deven Thompkins",
                                         "badge": ""
                                     }
                                 ]
@@ -105209,7 +105217,7 @@
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Dont'e Thornton Jr.",
+                                        "name": "Malik Benson",
                                         "badge": ""
                                     }
                                 ]
@@ -105270,7 +105278,7 @@
                                     },
                                     {
                                         "name": "Jackson Powers-Johnson",
-                                        "badge": "IR"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Justin Pickett",
@@ -105313,7 +105321,7 @@
                                 "players": [
                                     {
                                         "name": "Brock Bowers",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Michael Mayer",
@@ -105325,7 +105333,7 @@
                                     },
                                     {
                                         "name": "Carter Runyon",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -105357,7 +105365,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 87.5,
+                    "inj_metric": 100.0,
                     "color": "#000000"
                 },
                 "is_live": false,
@@ -105371,59 +105379,51 @@
                 "id": "401873120",
                 "matchup_label": "Los Angeles Rams at San Francisco 49ers",
                 "utc_date": "2026-12-13T21:25Z",
-                "last_updated": "2026-12-13T10:32:25.670431+00:00",
-                "market_line": "SF -5.5 | O/U: 46.5",
+                "last_updated": "2026-12-13T21:02:37.785461+00:00",
+                "market_line": "SF -4.5 | O/U: 46.5",
                 "ou_line": "O/U 46.5",
-                "est_away_pts": 20.5,
-                "est_home_pts": 26.0,
+                "est_away_pts": 21.0,
+                "est_home_pts": 25.5,
                 "fpi_away": 35.0,
                 "fpi_home": 64.7,
-                "vegas_away": 30.099999999999994,
-                "vegas_home": 69.9,
+                "vegas_away": 33.400000000000006,
+                "vegas_home": 66.6,
                 "nfelo_away": 41.0,
                 "nfelo_home": 59.0,
                 "ai_insights": {
-                    "away_off": 60,
-                    "away_def": 40,
-                    "away_st": 55,
+                    "away_off": 65,
+                    "away_def": 50,
+                    "away_st": 60,
                     "home_off": 85,
                     "home_def": 90,
-                    "home_st": 70,
+                    "home_st": 75,
                     "predicted_winner": "San Francisco 49ers",
                     "confidence": 9,
-                    "analysis": "The 49ers are a juggernaut with a dominant defense and a lethal offense. Their front seven (Bosa, Buckner, Warner) will absolutely destroy the Rams' offensive line, which is a joke with Alaric Jackson and Steve Avila at tackle. Stafford\u2019s receivers are a bunch of nobodies\u2014Mumpfield, Daniels, and Xavier Smith can\u2019t catch a cold. The 49ers\u2019 offense, even without Deebo and Evans, has McCaffrey, Kittle, and Keenan Allen to tear up the Rams\u2019 secondary. The Rams\u2019 defense is a disaster\u2014missing Garrett, Speights, Wallace, and having a rookie LB in Nate Landman. This is a one-sided beatdown. The 49ers will dominate time of possession, score early, and put the game away before halftime. The Rams might score a TD or two, but it\u2019ll be a long night for LA. 49ers by 21.",
+                    "analysis": "The 49ers are a goddamn juggernaut with Purdy, McCaffrey, and that goddamn Kittle-Tyler line. They\u2019re missing Cooks, but Mike Evans and Keenan Allen are still enough to shred the Rams\u2019 secondary, which is missing Josh Wallace, Omar Speights, and half its damn starters. The Rams\u2019 offense is a joke\u2014Stafford\u2019s got three WRs who can\u2019t catch a cold, and their O-line\u2019s a disaster. The 49ers\u2019 defense will absolutely murder the Rams\u2019 QB, with Bosa, Buckner, and that goddamn Fred Warner. The Rams might score 20 if they\u2019re lucky, but the 49ers will stomp them like a cockroach. Final score: 34-20, 49ers.",
                     "keys_to_win": {
                         "away": [
-                            "Stop the run\u2014force Purdy into passing situations where the 49ers\u2019 WRs can\u2019t exploit the Rams\u2019 secondary.",
-                            "Get pressure on Purdy\u2014Bosa and Buckner need to collapse the pocket.",
-                            "Limit McCaffrey\u2019s touches\u2014keep him contained in the box."
+                            "Stop Purdy from getting time to throw, or you\u2019re dead.",
+                            "Make McCaffrey look like a goddamn rookie, or you\u2019re dead.",
+                            "Don\u2019t let Kittle and the line eat up the Rams\u2019 defense, or you\u2019re dead."
                         ],
                         "home": [
-                            "Protect Stafford\u2014don\u2019t let Bosa and Buckner sack him.",
-                            "Get the run going\u2014Corum and the O-line need to eat clock.",
-                            "Force turnovers\u2014Rams\u2019 defense needs to create chaos in the 49ers\u2019 backfield."
+                            "Make Stafford look like a 4th-string QB, or you\u2019re dead.",
+                            "Let the 49ers\u2019 WRs catch 10 passes, or you\u2019re dead.",
+                            "Don\u2019t let Bosa and Buckner dominate the line, or you\u2019re dead."
                         ]
                     },
                     "injury_impact": {
-                        "Omar Speights": {
-                            "score": 10.0,
-                            "analysis": "His absence leaves the Rams with a rookie LB and a bunch of nobodies in the linebacker corps."
+                        "Brandin Cooks": {
+                            "score": 8.0,
+                            "analysis": "Loses a key WR, but Evans and Allen can still carry the load."
                         },
                         "Josh Wallace": {
-                            "score": 9.5,
-                            "analysis": "His injury leaves the Rams with Trent McDuffie, who\u2019s a rookie and can\u2019t cover the 49ers\u2019 WRs."
+                            "score": 9.0,
+                            "analysis": "Rams\u2019 secondary is a dumpster fire without him."
                         },
-                        "Deebo Samuel Sr.": {
-                            "score": 8.5,
-                            "analysis": "His absence hurts the 49ers\u2019 WR depth, but McCaffrey and Kittle can still carry the load."
-                        },
-                        "Mike Evans": {
+                        "Omar Speights": {
                             "score": 7.0,
-                            "analysis": "His injury is a minor setback\u2014Keenan Allen can step up."
-                        },
-                        "Myles Garrett": {
-                            "score": 10.0,
-                            "analysis": "His absence is a huge blow to the Rams\u2019 pass rush and run defense."
+                            "analysis": "Rams\u2019 defense loses a crucial LB, making them vulnerable to McCaffrey."
                         }
                     }
                 },
@@ -105431,20 +105431,20 @@
                 "loser_side": "away",
                 "confidence": 9,
                 "is_upset": false,
-                "weather_summary": "58\u00b0F, Clear Sky (Wind: 8 mph)",
+                "weather_summary": "57\u00b0F, Clear Sky (Wind: 7 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-13T21:25:00+00:00",
-                        "temp": 58,
-                        "wind": 8,
+                        "temp": 57,
+                        "wind": 7,
                         "condition": "Clear Sky",
                         "icon": "clear"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-13T22:03:00+00:00",
-                        "temp": 59,
+                        "temp": 58,
                         "wind": 8,
                         "condition": "Clear Sky",
                         "icon": "clear"
@@ -105452,7 +105452,7 @@
                     {
                         "quarter": "Q3",
                         "utc_time": "2026-12-13T22:56:00+00:00",
-                        "temp": 59,
+                        "temp": 58,
                         "wind": 8,
                         "condition": "Clear Sky",
                         "icon": "clear"
@@ -105460,7 +105460,7 @@
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-13T23:31:00+00:00",
-                        "temp": 57,
+                        "temp": 56,
                         "wind": 8,
                         "condition": "Clear Sky",
                         "icon": "clear"
@@ -105473,32 +105473,32 @@
                     "record": "7-5",
                     "injuries": [
                         {
-                            "text": "Omar Speights \u2014 Out",
-                            "name": "Omar Speights",
-                            "score": 10.0,
-                            "analysis": "His absence leaves the Rams with a rookie LB and a bunch of nobodies in the linebacker corps."
-                        },
-                        {
-                            "text": "Josh Wallace \u2014 Doubtful",
+                            "text": "Josh Wallace \u2014 Out",
                             "name": "Josh Wallace",
-                            "score": 9.5,
-                            "analysis": "His injury leaves the Rams with Trent McDuffie, who\u2019s a rookie and can\u2019t cover the 49ers\u2019 WRs."
+                            "score": 9.0,
+                            "analysis": "Rams\u2019 secondary is a dumpster fire without him."
                         },
                         {
-                            "text": "Myles Garrett \u2014 Questionable",
-                            "name": "Myles Garrett",
-                            "score": 10.0,
-                            "analysis": "His absence is a huge blow to the Rams\u2019 pass rush and run defense."
-                        },
-                        {
-                            "text": "Ethan Evans \u2014 Injured Reserve",
-                            "name": "Ethan Evans",
+                            "text": "Ty Simpson \u2014 Out",
+                            "name": "Ty Simpson",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Davante Adams \u2014 Injured Reserve",
-                            "name": "Davante Adams",
+                            "text": "Brennan Presley \u2014 Out",
+                            "name": "Brennan Presley",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Omar Speights \u2014 Out",
+                            "name": "Omar Speights",
+                            "score": 7.0,
+                            "analysis": "Rams\u2019 defense loses a crucial LB, making them vulnerable to McCaffrey."
+                        },
+                        {
+                            "text": "Keagen Trost \u2014 Out",
+                            "name": "Keagen Trost",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -105604,7 +105604,7 @@
                                 "players": [
                                     {
                                         "name": "Myles Garrett",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Wesley Bailey",
@@ -105625,7 +105625,7 @@
                                 "players": [
                                     {
                                         "name": "Josh Wallace",
-                                        "badge": "Doubtful"
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Cam Lampkin",
@@ -105689,7 +105689,7 @@
                                     },
                                     {
                                         "name": "Josh Wallace",
-                                        "badge": "Doubtful"
+                                        "badge": "O"
                                     }
                                 ]
                             }
@@ -105721,7 +105721,7 @@
                                     },
                                     {
                                         "name": "Ethan Evans",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -105734,7 +105734,7 @@
                                     },
                                     {
                                         "name": "Ethan Evans",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -105747,7 +105747,7 @@
                                     },
                                     {
                                         "name": "Brennan Presley",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Jordan Whittington",
@@ -105768,7 +105768,7 @@
                                     },
                                     {
                                         "name": "Brennan Presley",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Dean Connors",
@@ -105813,7 +105813,7 @@
                                     },
                                     {
                                         "name": "Brennan Presley",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Puka Nacua",
@@ -105830,7 +105830,7 @@
                                     },
                                     {
                                         "name": "Davante Adams",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -105911,7 +105911,7 @@
                                     },
                                     {
                                         "name": "Keagen Trost",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -105928,7 +105928,7 @@
                                     },
                                     {
                                         "name": "Ty Simpson",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Matthew Caldwell",
@@ -105980,7 +105980,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 70.5,
+                    "inj_metric": 84.0,
                     "color": "#003594"
                 },
                 "home": {
@@ -105990,32 +105990,32 @@
                     "record": "11-1",
                     "injuries": [
                         {
-                            "text": "Deebo Samuel Sr. \u2014 Questionable",
-                            "name": "Deebo Samuel Sr.",
-                            "score": 8.5,
-                            "analysis": "His absence hurts the 49ers\u2019 WR depth, but McCaffrey and Kittle can still carry the load."
-                        },
-                        {
-                            "text": "Mike Evans \u2014 Questionable",
-                            "name": "Mike Evans",
-                            "score": 7.0,
-                            "analysis": "His injury is a minor setback\u2014Keenan Allen can step up."
-                        },
-                        {
-                            "text": "Dominick Puni \u2014 Questionable",
-                            "name": "Dominick Puni",
+                            "text": "Kurtis Rourke \u2014 Out",
+                            "name": "Kurtis Rourke",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Upton Stout \u2014 Questionable",
-                            "name": "Upton Stout",
+                            "text": "Brandin Cooks \u2014 Out",
+                            "name": "Brandin Cooks",
+                            "score": 8.0,
+                            "analysis": "Loses a key WR, but Evans and Allen can still carry the load."
+                        },
+                        {
+                            "text": "Ephesians Prysock \u2014 Out",
+                            "name": "Ephesians Prysock",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "De'Zhaun Stribling \u2014 Injured Reserve",
-                            "name": "De'Zhaun Stribling",
+                            "text": "Khalid Kareem \u2014 Out",
+                            "name": "Khalid Kareem",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "Jacob Cowing \u2014 Out",
+                            "name": "Jacob Cowing",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -106035,7 +106035,7 @@
                                     },
                                     {
                                         "name": "Khalid Kareem",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Sam Okuayinonu",
@@ -106154,7 +106154,7 @@
                                     },
                                     {
                                         "name": "Ephesians Prysock",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -106214,7 +106214,7 @@
                                 "players": [
                                     {
                                         "name": "Upton Stout",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Ashtyn Davis",
@@ -106256,7 +106256,7 @@
                                 "players": [
                                     {
                                         "name": "Jacob Cowing",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Jordan Watkins",
@@ -106277,7 +106277,7 @@
                                 "players": [
                                     {
                                         "name": "Deebo Samuel Sr.",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Jordan James",
@@ -106285,7 +106285,7 @@
                                     },
                                     {
                                         "name": "Jacob Cowing",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Jordan Watkins",
@@ -106309,7 +106309,7 @@
                                 "players": [
                                     {
                                         "name": "Mike Evans",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Jordan Watkins",
@@ -106317,7 +106317,7 @@
                                     },
                                     {
                                         "name": "Jacob Cowing",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Ricky Pearsall",
@@ -106330,7 +106330,7 @@
                                 "players": [
                                     {
                                         "name": "Deebo Samuel Sr.",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Demarcus Robinson",
@@ -106338,7 +106338,7 @@
                                     },
                                     {
                                         "name": "De'Zhaun Stribling",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -106351,7 +106351,7 @@
                                     },
                                     {
                                         "name": "Brandin Cooks",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Christian Kirk",
@@ -106407,7 +106407,7 @@
                                 "players": [
                                     {
                                         "name": "Dominick Puni",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Austen Pleasants",
@@ -106449,7 +106449,7 @@
                                     },
                                     {
                                         "name": "Kurtis Rourke",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -106506,7 +106506,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 84.5,
+                    "inj_metric": 92.0,
                     "color": "#aa0000"
                 },
                 "is_live": false,
@@ -106520,7 +106520,7 @@
                 "id": "401873121",
                 "matchup_label": "New York Giants at Seattle Seahawks",
                 "utc_date": "2026-12-13T21:25Z",
-                "last_updated": "2026-12-13T10:35:30.046366+00:00",
+                "last_updated": "2026-12-13T21:03:28.021712+00:00",
                 "market_line": "SEA -9.5 | O/U: 39.5",
                 "ou_line": "O/U 39.5",
                 "est_away_pts": 15.0,
@@ -106533,38 +106533,46 @@
                 "nfelo_home": 66.8,
                 "ai_insights": {
                     "away_off": 30,
-                    "away_def": 75,
-                    "away_st": 60,
-                    "home_off": 65,
-                    "home_def": 85,
-                    "home_st": 70,
+                    "away_def": 65,
+                    "away_st": 50,
+                    "home_off": 85,
+                    "home_def": 75,
+                    "home_st": 60,
                     "predicted_winner": "Seattle Seahawks",
                     "confidence": 9,
-                    "analysis": "The Seahawks have the superior offensive line (even with Quenton Nelson questionable) and a legit QB in Sam Darnold, who can pick apart the Giants' secondary. The Giants' offense is a dumpster fire without Tyrone Tracy Jr. and with J.J. McCarthy looking like a rookie QB. Seattle's defense, led by Leonard Williams and DeMarcus Lawrence, will dominate the Giants' run game. The Giants' only hope is forcing turnovers and praying Darnold gets sacked, but that's a long shot. Seattle's special teams (Jason Myers) will outperform the Giants' shaky kicking game. This is a rout. Seattle wins by 20+.",
+                    "analysis": "The Seahawks have the superior offensive line, with Quenton Nelson and Charles Cross anchoring the O-line. Sam Darnold has weapons like Cooper Kupp and Jaxon Smith-Njigba, while the Giants' WR corps is crippled by injuries. The Giants' defense is a disaster, with no pass rush and weak coverage. The Seahawks' defense, despite missing Reed and Lucas, still has Leonard Williams and DeMarcus Lawrence to pressure McCarthy. The Giants can't run the ball without CJ Okoye and J.C. Davis, and their QB is a rookie with no help. The Seahawks will dominate time of possession and score early. The Giants might score a TD or two, but they'll collapse in the 4th. SEA 35, NYG 14.",
                     "keys_to_win": {
                         "away": [
-                            "Stop the run game (Zach Charbonnet) to limit Darnold's mobility",
-                            "Force Darnold into quick throws to exploit Giants' secondary",
-                            "Create turnovers to give Giants' offense a chance"
+                            "Stop Darnold's short passes to Kupp and Smith-Njigba",
+                            "Force turnovers to negate Seahawks' offensive efficiency",
+                            "Limit Seahawks' time of possession with aggressive pass rush"
                         ],
                         "home": [
-                            "Protect Darnold at all costs (even with 1 healthy tackle)",
-                            "Use Cooper Kupp and Jaxon Smith-Njigba as deep threats",
-                            "Control time of possession with efficient rushing"
+                            "Protect Darnold with solid O-line play",
+                            "Exploit Giants' weak secondary with deep passes",
+                            "Control the clock with Zach Charbonnet's runs"
                         ]
                     },
                     "injury_impact": {
-                        "Quenton Nelson": {
+                        "Tavierre Thomas": {
                             "score": 8.0,
-                            "analysis": "His absence weakens Seahawks' protection but not enough to stop Darnold"
+                            "analysis": "His absence hurts Giants' WR depth and red zone efficiency"
+                        },
+                        "Jarran Reed": {
+                            "score": 9.0,
+                            "analysis": "His injury weakens Seahawks' pass rush but they still have Lawrence and Williams"
+                        },
+                        "CJ Okoye": {
+                            "score": 7.5,
+                            "analysis": "Giants' RB depth is non-existent without him and Davis"
                         },
                         "Abraham Lucas": {
-                            "score": 9.5,
-                            "analysis": "His injury is a massive blow to Seahawks' right tackle depth"
+                            "score": 8.5,
+                            "analysis": "Seahawks' run blocking suffers but their O-line is still elite"
                         },
-                        "Tyrone Tracy Jr.": {
-                            "score": 7.5,
-                            "analysis": "Giants' RB depth is crippled without their best runner"
+                        "Leonard Williams": {
+                            "score": 2.0,
+                            "analysis": "He's healthy and dominant, making his injury irrelevant"
                         }
                     }
                 },
@@ -106572,37 +106580,37 @@
                 "loser_side": "away",
                 "confidence": 9,
                 "is_upset": false,
-                "weather_summary": "49\u00b0F, Drizzle (Wind: 7 mph)",
+                "weather_summary": "45\u00b0F, Overcast (Wind: 5 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-13T21:25:00+00:00",
-                        "temp": 49,
-                        "wind": 7,
-                        "condition": "Drizzle",
-                        "icon": "drizzle"
+                        "temp": 45,
+                        "wind": 5,
+                        "condition": "Overcast",
+                        "icon": "overcast"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-13T22:03:00+00:00",
-                        "temp": 48,
-                        "wind": 6,
-                        "condition": "Drizzle",
-                        "icon": "drizzle"
+                        "temp": 46,
+                        "wind": 4,
+                        "condition": "Overcast",
+                        "icon": "overcast"
                     },
                     {
                         "quarter": "Q3",
                         "utc_time": "2026-12-13T22:56:00+00:00",
-                        "temp": 48,
-                        "wind": 6,
-                        "condition": "Drizzle",
-                        "icon": "drizzle"
+                        "temp": 46,
+                        "wind": 5,
+                        "condition": "Overcast",
+                        "icon": "overcast"
                     },
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-13T23:31:00+00:00",
-                        "temp": 47,
-                        "wind": 6,
+                        "temp": 46,
+                        "wind": 4,
                         "condition": "Drizzle",
                         "icon": "drizzle"
                     }
@@ -106614,32 +106622,32 @@
                     "record": "7-4-1",
                     "injuries": [
                         {
-                            "text": "Tyrone Tracy Jr. \u2014 Questionable",
-                            "name": "Tyrone Tracy Jr.",
+                            "text": "Theo Johnson \u2014 Out",
+                            "name": "Theo Johnson",
+                            "score": 0.0,
+                            "analysis": ""
+                        },
+                        {
+                            "text": "CJ Okoye \u2014 Out",
+                            "name": "CJ Okoye",
                             "score": 7.5,
-                            "analysis": "Giants' RB depth is crippled without their best runner"
+                            "analysis": "Giants' RB depth is non-existent without him and Davis"
                         },
                         {
-                            "text": "Jaxson Dart \u2014 Injured Reserve",
-                            "name": "Jaxson Dart",
+                            "text": "Aaron Stinnie \u2014 Out",
+                            "name": "Aaron Stinnie",
                             "score": 0.0,
                             "analysis": ""
                         },
                         {
-                            "text": "Korie Black \u2014 Injured Reserve",
-                            "name": "Korie Black",
-                            "score": 0.0,
-                            "analysis": ""
+                            "text": "Tavierre Thomas \u2014 Out",
+                            "name": "Tavierre Thomas",
+                            "score": 8.0,
+                            "analysis": "His absence hurts Giants' WR depth and red zone efficiency"
                         },
                         {
-                            "text": "Greg Newsome II \u2014 Injured Reserve",
-                            "name": "Greg Newsome II",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Tremaine Edmunds \u2014 Injured Reserve",
-                            "name": "Tremaine Edmunds",
+                            "text": "J.C. Davis \u2014 Out",
+                            "name": "J.C. Davis",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -106672,7 +106680,7 @@
                                     },
                                     {
                                         "name": "CJ Okoye",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -106736,7 +106744,7 @@
                                     },
                                     {
                                         "name": "Tremaine Edmunds",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -106766,7 +106774,7 @@
                                     },
                                     {
                                         "name": "Korie Black",
-                                        "badge": "IR"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Thaddeus Dixon",
@@ -106817,7 +106825,7 @@
                                     },
                                     {
                                         "name": "Greg Newsome II",
-                                        "badge": "IR"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Jarrick Bernard-Converse",
@@ -106834,7 +106842,7 @@
                                     },
                                     {
                                         "name": "Tavierre Thomas",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Nic Jones",
@@ -106909,7 +106917,7 @@
                                     },
                                     {
                                         "name": "Tyrone Tracy Jr.",
-                                        "badge": "Q"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -106980,7 +106988,7 @@
                                     },
                                     {
                                         "name": "J.C. Davis",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -106993,7 +107001,7 @@
                                     },
                                     {
                                         "name": "Aaron Stinnie",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Josh Sills",
@@ -107022,12 +107030,12 @@
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Aaron Stinnie",
+                                        "name": "Josh Sills",
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Josh Sills",
-                                        "badge": ""
+                                        "name": "Aaron Stinnie",
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -107057,7 +107065,7 @@
                                     },
                                     {
                                         "name": "Jaxson Dart",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -107078,7 +107086,7 @@
                                     },
                                     {
                                         "name": "Theo Johnson",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -107090,12 +107098,12 @@
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Unknown",
+                                        "name": "Tyrone Tracy Jr.",
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Tyrone Tracy Jr.",
-                                        "badge": "Q"
+                                        "name": "Unknown",
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -107110,7 +107118,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 92.5,
+                    "inj_metric": 84.5,
                     "color": "#c9243f"
                 },
                 "home": {
@@ -107120,16 +107128,16 @@
                     "record": "7-5",
                     "injuries": [
                         {
-                            "text": "Quenton Nelson \u2014 Questionable",
-                            "name": "Quenton Nelson",
-                            "score": 8.0,
-                            "analysis": "His absence weakens Seahawks' protection but not enough to stop Darnold"
+                            "text": "Nick Mullens \u2014 Out",
+                            "name": "Nick Mullens",
+                            "score": 0.0,
+                            "analysis": ""
                         },
                         {
-                            "text": "Abraham Lucas \u2014 Out",
-                            "name": "Abraham Lucas",
-                            "score": 9.5,
-                            "analysis": "His injury is a massive blow to Seahawks' right tackle depth"
+                            "text": "Jarran Reed \u2014 Out",
+                            "name": "Jarran Reed",
+                            "score": 9.0,
+                            "analysis": "His injury weakens Seahawks' pass rush but they still have Lawrence and Williams"
                         },
                         {
                             "text": "Nehemiah Pritchett \u2014 Out",
@@ -107138,14 +107146,14 @@
                             "analysis": ""
                         },
                         {
-                            "text": "Jarran Reed \u2014 Doubtful",
-                            "name": "Jarran Reed",
-                            "score": 0.0,
-                            "analysis": ""
+                            "text": "Abraham Lucas \u2014 Out",
+                            "name": "Abraham Lucas",
+                            "score": 8.5,
+                            "analysis": "Seahawks' run blocking suffers but their O-line is still elite"
                         },
                         {
-                            "text": "Michael Dickson \u2014 Questionable",
-                            "name": "Michael Dickson",
+                            "text": "Chase Lundt \u2014 Out",
+                            "name": "Chase Lundt",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -107187,7 +107195,7 @@
                                 "players": [
                                     {
                                         "name": "Jarran Reed",
-                                        "badge": "Doubtful"
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Rylie Mills",
@@ -107344,7 +107352,7 @@
                                 "players": [
                                     {
                                         "name": "Michael Dickson",
-                                        "badge": "Q"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -107353,7 +107361,7 @@
                                 "players": [
                                     {
                                         "name": "Michael Dickson",
-                                        "badge": "Q"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -107467,7 +107475,7 @@
                                 "players": [
                                     {
                                         "name": "Quenton Nelson",
-                                        "badge": "Q"
+                                        "badge": ""
                                     },
                                     {
                                         "name": "Beau Stephens",
@@ -107522,7 +107530,7 @@
                                     },
                                     {
                                         "name": "Chase Lundt",
-                                        "badge": ""
+                                        "badge": "O"
                                     }
                                 ]
                             },
@@ -107539,7 +107547,7 @@
                                     },
                                     {
                                         "name": "Nick Mullens",
-                                        "badge": ""
+                                        "badge": "O"
                                     },
                                     {
                                         "name": "Drew Lock",
@@ -107618,11 +107626,11 @@
                 "id": "401873122",
                 "matchup_label": "Buffalo Bills at Green Bay Packers",
                 "utc_date": "2026-12-14T01:20Z",
-                "last_updated": "2026-12-13T10:36:24.139126+00:00",
-                "market_line": "BUF -2.5 | O/U: 50.5",
-                "ou_line": "O/U 50.5",
-                "est_away_pts": 26.5,
-                "est_home_pts": 24.0,
+                "last_updated": "2026-12-13T21:04:19.714744+00:00",
+                "market_line": "BUF -2.5 | O/U: 51.5",
+                "ou_line": "O/U 51.5",
+                "est_away_pts": 27.0,
+                "est_home_pts": 24.5,
                 "fpi_away": 59.8,
                 "fpi_home": 39.8,
                 "vegas_away": 59.5,
@@ -107633,49 +107641,49 @@
                     "away_off": 75,
                     "away_def": 60,
                     "away_st": 70,
-                    "home_off": 80,
+                    "home_off": 70,
                     "home_def": 75,
-                    "home_st": 75,
+                    "home_st": 70,
                     "predicted_winner": "Green Bay Packers",
-                    "confidence": 8,
-                    "analysis": "The Bills are f***ed without Greg Rousseau, their best pass rusher. Their defense is a sh*tshow with no pressure, and the Packers' offensive line, even with Rhyan questionable, should handle it. Allen's got weapons, but the Packers' secondary (Nixon, Cisse, McKinney) is tighter than a f***ing vice. The Packers' front seven (Brooks, Wyatt, McClellan) will dominate the Bills' O-line, and Love's got enough time to find Watson, Golden, and Williams. The Bills' only hope is to run the ball on the Packers' weak run defense, but Cook III's not a threat. Packers win by a field goal, 24-20. F*** the Bills' injury report, they're a mess.",
+                    "confidence": 7,
+                    "analysis": "The Bills are f***ed up front without Greg Rousseau, and Ed Oliver can't carry the load alone. Josh Allen's gonna have to throw for 300+ yards and 3 TDs to keep this close, but the Packers' defense, led by Micah Parsons and Lukas Van Ness, will smother Buffalo's O-line. The Packers have the edge in the trenches, and if Jordan Love stays upright, they'll dominate. The Bills' WRs (Moore, Shakir, Coleman) are decent, but without a reliable run game, they'll be one-dimensional. The Packers' injury questions (Jacobs, Rhyan) are a concern, but their depth chart is still stronger. If the Bills can't stop Love and force turnovers, it's over. Packers by 7, but if Allen goes off and the defense collapses, Buffalo might pull it out. Final score: Green Bay 24, Buffalo 20.",
                     "keys_to_win": {
                         "away": [
-                            "Stop the run with the front seven to limit Cook III's impact.",
-                            "Force turnovers to negate the Bills' explosive WRs.",
-                            "Contain Allen's mobility and limit big plays."
+                            "Force Jordan Love into mistakes with aggressive pass rush.",
+                            "Exploit Packers' injury-depleted offensive line for big gains.",
+                            "Keep Josh Allen upright and limit his sacks."
                         ],
                         "home": [
-                            "Protect Love's blind side with Morgan and Zeitler.",
-                            "Use the pass rush to collapse Allen and disrupt the Bills' offense.",
-                            "Exploit the Bills' secondary with Watson's speed."
+                            "Contain Josh Allen's arm and limit big plays.",
+                            "Use Micah Parsons and Lukas Van Ness to pressure Allen.",
+                            "Avoid turnovers and capitalize on Buffalo's shaky O-line."
                         ]
                     },
                     "injury_impact": {
                         "Greg Rousseau": {
-                            "score": 10.0,
-                            "analysis": "His absence cripples the Bills' pass rush, making them vulnerable to Love's pocket presence."
+                            "score": 8.0,
+                            "analysis": "His absence cripples Buffalo's pass rush, making it easier for Love to operate."
+                        },
+                        "Josh Jacobs": {
+                            "score": 7.5,
+                            "analysis": "His questionable status weakens Packers' run game and opens up passing lanes for Allen."
                         },
                         "Sean Rhyan": {
-                            "score": 8.5,
-                            "analysis": "His questionable status weakens the Packers' offensive line, but the depth at guard should mitigate it."
-                        },
-                        "Dorian Strong": {
-                            "score": 6.0,
-                            "analysis": "His absence is a non-factor; the Bills' defense is already a disaster without him."
+                            "score": 6.5,
+                            "analysis": "His injury disrupts Packers' center protection, hurting Love's mobility and accuracy."
                         }
                     }
                 },
                 "winner_side": "home",
                 "loser_side": "away",
-                "confidence": 8,
+                "confidence": 7,
                 "is_upset": true,
-                "weather_summary": "27\u00b0F, Clear Sky (Wind: 6 mph)",
+                "weather_summary": "31\u00b0F, Clear Sky (Wind: 6 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-14T01:20:00+00:00",
-                        "temp": 27,
+                        "temp": 31,
                         "wind": 6,
                         "condition": "Clear Sky",
                         "icon": "clear"
@@ -107683,26 +107691,26 @@
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-14T01:58:00+00:00",
-                        "temp": 25,
-                        "wind": 5,
+                        "temp": 31,
+                        "wind": 6,
                         "condition": "Clear Sky",
                         "icon": "clear"
                     },
                     {
                         "quarter": "Q3",
                         "utc_time": "2026-12-14T02:51:00+00:00",
-                        "temp": 24,
-                        "wind": 4,
-                        "condition": "Overcast",
-                        "icon": "overcast"
+                        "temp": 31,
+                        "wind": 8,
+                        "condition": "Clear Sky",
+                        "icon": "clear"
                     },
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-14T03:26:00+00:00",
-                        "temp": 24,
-                        "wind": 4,
-                        "condition": "Overcast",
-                        "icon": "overcast"
+                        "temp": 31,
+                        "wind": 8,
+                        "condition": "Clear Sky",
+                        "icon": "clear"
                     }
                 ],
                 "away": {
@@ -107714,8 +107722,8 @@
                         {
                             "text": "Greg Rousseau \u2014 Out",
                             "name": "Greg Rousseau",
-                            "score": 10.0,
-                            "analysis": "His absence cripples the Bills' pass rush, making them vulnerable to Love's pocket presence."
+                            "score": 8.0,
+                            "analysis": "His absence cripples Buffalo's pass rush, making it easier for Love to operate."
                         },
                         {
                             "text": "Joshua Palmer \u2014 Injured Reserve",
@@ -107732,8 +107740,8 @@
                         {
                             "text": "Dorian Strong \u2014 Out",
                             "name": "Dorian Strong",
-                            "score": 6.0,
-                            "analysis": "His absence is a non-factor; the Bills' defense is already a disaster without him."
+                            "score": 0.0,
+                            "analysis": ""
                         },
                         {
                             "text": "Zane Durant \u2014 Injured Reserve",
@@ -108167,7 +108175,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 84.0,
+                    "inj_metric": 92.0,
                     "color": "#00338d"
                 },
                 "home": {
@@ -108176,6 +108184,12 @@
                     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
                     "record": "7-5",
                     "injuries": [
+                        {
+                            "text": "Josh Jacobs \u2014 Questionable",
+                            "name": "Josh Jacobs",
+                            "score": 7.5,
+                            "analysis": "His questionable status weakens Packers' run game and opens up passing lanes for Allen."
+                        },
                         {
                             "text": "Jacob Monk \u2014 Questionable",
                             "name": "Jacob Monk",
@@ -108191,18 +108205,12 @@
                         {
                             "text": "Sean Rhyan \u2014 Questionable",
                             "name": "Sean Rhyan",
-                            "score": 8.5,
-                            "analysis": "His questionable status weakens the Packers' offensive line, but the depth at guard should mitigate it."
+                            "score": 6.5,
+                            "analysis": "His injury disrupts Packers' center protection, hurting Love's mobility and accuracy."
                         },
                         {
                             "text": "Aaron Banks \u2014 Questionable",
                             "name": "Aaron Banks",
-                            "score": 0.0,
-                            "analysis": ""
-                        },
-                        {
-                            "text": "Collin Oliver \u2014 Injured Reserve",
-                            "name": "Collin Oliver",
                             "score": 0.0,
                             "analysis": ""
                         }
@@ -108269,7 +108277,7 @@
                                     },
                                     {
                                         "name": "Collin Oliver",
-                                        "badge": "IR"
+                                        "badge": ""
                                     }
                                 ]
                             },
@@ -108646,7 +108654,7 @@
                                 "players": [
                                     {
                                         "name": "Josh Jacobs",
-                                        "badge": ""
+                                        "badge": "Q"
                                     },
                                     {
                                         "name": "Kaleb Johnson",
@@ -108664,7 +108672,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 91.5,
+                    "inj_metric": 86.0,
                     "color": "#204e32"
                 },
                 "is_live": false,
@@ -108678,7 +108686,7 @@
                 "id": "401873123",
                 "matchup_label": "Pittsburgh Steelers at Jacksonville Jaguars",
                 "utc_date": "2026-12-15T01:15Z",
-                "last_updated": "2026-12-13T10:37:13.105731+00:00",
+                "last_updated": "2026-12-13T21:05:03.800470+00:00",
                 "market_line": "JAX -6.5 | O/U: 37.5",
                 "ou_line": "O/U 37.5",
                 "est_away_pts": 15.5,
@@ -108690,39 +108698,39 @@
                 "nfelo_away": 39.9,
                 "nfelo_home": 60.1,
                 "ai_insights": {
-                    "away_off": 55,
+                    "away_off": 65,
                     "away_def": 85,
-                    "away_st": 60,
-                    "home_off": 70,
+                    "away_st": 70,
+                    "home_off": 75,
                     "home_def": 80,
-                    "home_st": 65,
+                    "home_st": 75,
                     "predicted_winner": "Jacksonville Jaguars",
                     "confidence": 8,
-                    "analysis": "The Jaguars have the superior QB in Trevor Lawrence, who's a game-changer even with a shaky WR corps (Washington out, Tuten questionable). The Steelers' offense is a disaster with Rudolph at QB and no real WR threat beyond Metcalf, who's surrounded by garbage. Jacksonville's D-line (Walker, Davis) will dominate Pittsburgh's O-line, and their LBs (Oluokun, Miller) will stuff Warren. Steelers' only hope is Watt and the front four blowing up Lawrence, but that's a tall order. Jaguars' special teams are solid, and their defense will limit Pittsburgh's explosive plays. Steelers might score 17, Jaguars 27. Steelers might pull off an upset if Watt absolutely destroys the pocket and Rudolph avoids turnovers, but that's a stretch.",
+                    "analysis": "The Jaguars have the superior offensive weapons with Trevor Lawrence and a WR corps that's still functional despite Parker Washington being out. The Steelers' defense, led by T.J. Watt and Jalen Ramsey, will pressure Lawrence, but the Jaguars' offensive line has to protect him. The Steelers' offense is a mess without a reliable RB and with DK Metcalf being a one-man show. The Jaguars' defense, while solid, can't stop the Steelers' pass rush if the Steelers get after Lawrence. Weather won't impact much. Jaguars win by a nose, 24-20.",
                     "keys_to_win": {
                         "away": [
-                            "T.J. Watt must absolutely dominate the Jaguars' offensive line and force Lawrence into mistakes.",
-                            "Rudolph needs to avoid turnovers and find open WRs (Metcalf, Pittman) for big plays.",
-                            "Steelers' defense must limit Jacksonville's RBs (Tuten, if healthy) and prevent big gains."
+                            "Stop the run to limit Jaylen Warren's impact.",
+                            "Pressure Trevor Lawrence into mistakes.",
+                            "Get DK Metcalf open for big plays."
                         ],
                         "home": [
-                            "Trevor Lawrence must avoid turnovers and trust his WRs (Meyers, Cameron) despite Washington's absence.",
-                            "Jaguars' D-line (Walker, Davis) must overwhelm Pittsburgh's O-line and pressure Rudolph.",
-                            "Special teams (Little, Cooke) need to pin Steelers deep and limit field position advantages."
+                            "Protect Trevor Lawrence with the O-line.",
+                            "Get Jakobi Meyers and Josh Cameron involved.",
+                            "Contain T.J. Watt and the Steelers' pass rush."
                         ]
                     },
                     "injury_impact": {
                         "Parker Washington": {
                             "score": 8.0,
-                            "analysis": "His absence gut-punches Jaguars' WR depth, forcing Meyers and Cameron to carry the load."
+                            "analysis": "His absence weakens the Jaguars' WR depth, but Meyers and Cameron can step up."
                         },
                         "Rico Dowdle": {
-                            "score": 6.5,
-                            "analysis": "Steelers' RB depth is shaky without him; Warren and Nowakowski are liabilities."
+                            "score": 7.0,
+                            "analysis": "His questionable status hurts the Steelers' RB depth, forcing Warren to carry more."
                         },
                         "Bhayshul Tuten": {
-                            "score": 7.0,
-                            "analysis": "Jaguars' RB corps is crippled without him; Tuten's health is a huge X-factor."
+                            "score": 9.0,
+                            "analysis": "His questionable status is a huge blow to the Jaguars' RB corps."
                         }
                     }
                 },
@@ -108730,37 +108738,37 @@
                 "loser_side": "away",
                 "confidence": 8,
                 "is_upset": false,
-                "weather_summary": "62\u00b0F, Drizzle (Wind: 3 mph)",
+                "weather_summary": "65\u00b0F, Drizzle (Wind: 4 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-15T01:15:00+00:00",
-                        "temp": 62,
-                        "wind": 3,
+                        "temp": 65,
+                        "wind": 4,
                         "condition": "Drizzle",
                         "icon": "drizzle"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-15T01:53:00+00:00",
-                        "temp": 62,
-                        "wind": 9,
-                        "condition": "Heavy Rain",
-                        "icon": "heavy_rain"
+                        "temp": 65,
+                        "wind": 3,
+                        "condition": "Drizzle",
+                        "icon": "drizzle"
                     },
                     {
                         "quarter": "Q3",
                         "utc_time": "2026-12-15T02:46:00+00:00",
-                        "temp": 62,
-                        "wind": 8,
+                        "temp": 65,
+                        "wind": 3,
                         "condition": "Drizzle",
                         "icon": "drizzle"
                     },
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-15T03:21:00+00:00",
-                        "temp": 62,
-                        "wind": 8,
+                        "temp": 65,
+                        "wind": 3,
                         "condition": "Drizzle",
                         "icon": "drizzle"
                     }
@@ -108792,8 +108800,8 @@
                         {
                             "text": "Rico Dowdle \u2014 Questionable",
                             "name": "Rico Dowdle",
-                            "score": 6.5,
-                            "analysis": "Steelers' RB depth is shaky without him; Warren and Nowakowski are liabilities."
+                            "score": 7.0,
+                            "analysis": "His questionable status hurts the Steelers' RB depth, forcing Warren to carry more."
                         },
                         {
                             "text": "Mason McCormick \u2014 Injured Reserve",
@@ -108932,10 +108940,6 @@
                                         "badge": ""
                                     },
                                     {
-                                        "name": "Sebastian Castro",
-                                        "badge": ""
-                                    },
-                                    {
                                         "name": "DeShon Elliott",
                                         "badge": ""
                                     }
@@ -108946,6 +108950,10 @@
                                 "players": [
                                     {
                                         "name": "Jaquan Brisker",
+                                        "badge": ""
+                                    },
+                                    {
+                                        "name": "Sebastian Castro",
                                         "badge": ""
                                     }
                                 ]
@@ -109256,7 +109264,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 93.5,
+                    "inj_metric": 93.0,
                     "color": "#000000"
                 },
                 "home": {
@@ -109268,14 +109276,14 @@
                         {
                             "text": "Bhayshul Tuten \u2014 Questionable",
                             "name": "Bhayshul Tuten",
-                            "score": 7.0,
-                            "analysis": "Jaguars' RB corps is crippled without him; Tuten's health is a huge X-factor."
+                            "score": 9.0,
+                            "analysis": "His questionable status is a huge blow to the Jaguars' RB corps."
                         },
                         {
                             "text": "Parker Washington \u2014 Out",
                             "name": "Parker Washington",
                             "score": 8.0,
-                            "analysis": "His absence gut-punches Jaguars' WR depth, forcing Meyers and Cameron to carry the load."
+                            "analysis": "His absence weakens the Jaguars' WR depth, but Meyers and Cameron can step up."
                         },
                         {
                             "text": "Matt Dickerson \u2014 Injured Reserve",
@@ -109753,7 +109761,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 85.0,
+                    "inj_metric": 83.0,
                     "color": "#007487"
                 }
             }
