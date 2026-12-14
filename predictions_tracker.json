@@ -108878,7 +108878,7 @@
                 "id": "401873123",
                 "matchup_label": "Pittsburgh Steelers at Jacksonville Jaguars",
                 "utc_date": "2026-12-15T01:15Z",
-                "last_updated": "2026-12-14T10:28:12.777236+00:00",
+                "last_updated": "2026-12-14T21:01:11.745525+00:00",
                 "market_line": "JAX -6 | O/U: 37.5",
                 "ou_line": "O/U 37.5",
                 "est_away_pts": 15.8,
@@ -108890,79 +108890,79 @@
                 "nfelo_away": 39.5,
                 "nfelo_home": 60.5,
                 "ai_insights": {
-                    "away_off": 60,
-                    "away_def": 85,
+                    "away_off": 65,
+                    "away_def": 90,
                     "away_st": 70,
-                    "home_off": 65,
-                    "home_def": 90,
+                    "home_off": 75,
+                    "home_def": 85,
                     "home_st": 75,
-                    "predicted_winner": "Jacksonville Jaguars",
-                    "confidence": 8,
-                    "analysis": "The Jaguars have the better defense, with Travon Walker and Jordan Davis wrecking the Steelers' offensive line. Steelers' O-line is a disaster, and Mason Rudolph's gonna get shredded. T.J. Watt can't carry this team alone, and the rain is gonna make passing even worse. Jaguars' offense is hurt by Parker Washington being out, but Trevor Lawrence is still a stud. Steelers' WRs are decent, but without a solid O-line, they can't move the ball. Jaguars' defense will dominate, and their special teams are better. Steelers might score a TD or two, but Jaguars will keep it close and win. Jaguars 24, Steelers 20.",
+                    "predicted_winner": "Pittsburgh Steelers",
+                    "confidence": 7,
+                    "analysis": "The Steelers' defense is a beast, especially with Watt and Heyward up front. They'll suffocate Trevor Lawrence and force him into mistakes. The Jaguars' offensive line is missing pieces, and without Parker Washington, their WR corps is weak. The Steelers' WRs (Metcalf, Pittman) can exploit the Jaguars' secondary. Rain will hurt the Jaguars' passing game, but the Steelers' defense will dominate. The Jaguars' only hope is to run the ball and keep the clock moving, but their RBs are inconsistent. Steelers win by a nose, but it's a grind. Pittsburgh 20, Jacksonville 17.",
                     "keys_to_win": {
                         "away": [
-                            "Stop Trevor Lawrence and prevent big plays",
+                            "Stop Trevor Lawrence and limit big plays",
                             "Force Jaguars into 3rd-and-long situations",
-                            "Limit big plays on special teams"
+                            "Use T.J. Watt as a pass rusher to disrupt rhythm"
                         ],
                         "home": [
-                            "Protect Mason Rudolph and keep him upright",
-                            "Use Jaylen Warren's running game to control the clock",
-                            "Make Jaguars' offense one-dimensional"
+                            "Protect Trevor Lawrence with the O-line",
+                            "Get Bhayshul Tuten involved in the run game",
+                            "Exploit Steelers' injury-depleted WR corps"
                         ]
                     },
                     "injury_impact": {
                         "Parker Washington": {
                             "score": 8.0,
-                            "analysis": "His absence hurts Jaguars' WR depth and red zone efficiency"
-                        },
-                        "Mason McCormick": {
-                            "score": 5.0,
-                            "analysis": "His injury doesn't impact Steelers since he's on IR"
+                            "analysis": "His absence weakens Jaguars' WR depth, making it easier for Steelers to cover"
                         },
                         "Rico Dowdle": {
-                            "score": 6.0,
-                            "analysis": "His questionable status could hurt Steelers' RB depth"
+                            "score": 6.5,
+                            "analysis": "Steelers' RB depth is thin without him, but Jaylen Warren can handle it"
+                        },
+                        "Bhayshul Tuten": {
+                            "score": 7.0,
+                            "analysis": "His questionable status hurts Jaguars' run game and time of possession"
                         }
                     }
                 },
-                "winner_side": "home",
-                "loser_side": "away",
-                "confidence": 8,
-                "is_upset": false,
-                "weather_summary": "67\u00b0F, Heavy Rain (Wind: 12 mph)",
+                "winner_side": "away",
+                "loser_side": "home",
+                "confidence": 7,
+                "is_upset": true,
+                "weather_summary": "67\u00b0F, Heavy Rain (Wind: 6 mph)",
                 "quarters_weather": [
                     {
                         "quarter": "Q1",
                         "utc_time": "2026-12-15T01:15:00+00:00",
                         "temp": 67,
-                        "wind": 12,
+                        "wind": 6,
                         "condition": "Heavy Rain",
                         "icon": "heavy_rain"
                     },
                     {
                         "quarter": "Q2",
                         "utc_time": "2026-12-15T01:53:00+00:00",
-                        "temp": 66,
-                        "wind": 5,
-                        "condition": "Overcast",
-                        "icon": "overcast"
+                        "temp": 67,
+                        "wind": 4,
+                        "condition": "Drizzle",
+                        "icon": "drizzle"
                     },
                     {
                         "quarter": "Q3",
                         "utc_time": "2026-12-15T02:46:00+00:00",
-                        "temp": 66,
+                        "temp": 67,
                         "wind": 4,
-                        "condition": "Drizzle",
-                        "icon": "drizzle"
+                        "condition": "Heavy Rain",
+                        "icon": "heavy_rain"
                     },
                     {
                         "quarter": "Q4",
                         "utc_time": "2026-12-15T03:21:00+00:00",
-                        "temp": 66,
+                        "temp": 67,
                         "wind": 4,
-                        "condition": "Drizzle",
-                        "icon": "drizzle"
+                        "condition": "Heavy Rain",
+                        "icon": "heavy_rain"
                     }
                 ],
                 "away": {
@@ -108992,14 +108992,14 @@
                         {
                             "text": "Rico Dowdle \u2014 Questionable",
                             "name": "Rico Dowdle",
-                            "score": 6.0,
-                            "analysis": "His questionable status could hurt Steelers' RB depth"
+                            "score": 6.5,
+                            "analysis": "Steelers' RB depth is thin without him, but Jaylen Warren can handle it"
                         },
                         {
                             "text": "Mason McCormick \u2014 Injured Reserve",
                             "name": "Mason McCormick",
-                            "score": 5.0,
-                            "analysis": "His injury doesn't impact Steelers since he's on IR"
+                            "score": 0.0,
+                            "analysis": ""
                         }
                     ],
                     "depth_chart": {
@@ -109456,7 +109456,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 89.0,
+                    "inj_metric": 93.5,
                     "color": "#000000"
                 },
                 "home": {
@@ -109468,14 +109468,14 @@
                         {
                             "text": "Bhayshul Tuten \u2014 Questionable",
                             "name": "Bhayshul Tuten",
-                            "score": 0.0,
-                            "analysis": ""
+                            "score": 7.0,
+                            "analysis": "His questionable status hurts Jaguars' run game and time of possession"
                         },
                         {
                             "text": "Parker Washington \u2014 Out",
                             "name": "Parker Washington",
                             "score": 8.0,
-                            "analysis": "His absence hurts Jaguars' WR depth and red zone efficiency"
+                            "analysis": "His absence weakens Jaguars' WR depth, making it easier for Steelers to cover"
                         },
                         {
                             "text": "Matt Dickerson \u2014 Injured Reserve",
@@ -109953,7 +109953,7 @@
                             }
                         ]
                     },
-                    "inj_metric": 92.0,
+                    "inj_metric": 85.0,
                     "color": "#007487"
                 }
             }
