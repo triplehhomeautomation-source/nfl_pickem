@@ -3,187 +3,152 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NFL AI Matchup Viewer</title>
+<title>NFL AI Matchup Viewer — Week 14</title>
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
     :root {
-        --bg: #f3f4f6; --card: #ffffff; --border: #e5e7eb; --text: #1f2937; --muted: #6b7280; 
-        --primary: #2563eb; --primary-hover: #1d4ed8; --success: #10b981; --toggle-bg: #f3f4f6; 
-        --ai: #8b5cf6; --ai-light: #f5f3ff; --q-badge: #f59e0b; --o-badge: #ef4444; --ir-badge: #991b1b;
-        --table-header: #f8fafc; --row-hover: #f1f5f9; --subtle-bg: #f8fafc;
+        --bg: #f3f4f6; --card: #ffffff; --border: #e5e7eb; --text: #1f2937; --muted: #6b7280;
+        --primary: #2563eb; --primary-hover: #1d4ed8; --success: #10b981; --toggle-bg: #f3f4f6;
+        --ai: #7c3aed; --ai-light: #f5f3ff; --q-badge: #f59e0b; --o-badge: #ef4444; --ir-badge: #991b1b;
+        --table-header: #f8fafc;
     }
+
     [data-theme="dark"] {
         --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8;
         --primary: #3b82f6; --primary-hover: #60a5fa; --toggle-bg: #0f172a; --table-header: #0f172a;
-        --ai-light: #1e1b4b; --row-hover: #26334d; --subtle-bg: #0f172a;
+        --ai-light: #1e1b4b;
     }
-    body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text); padding: 20px; margin: 0; transition: background-color 0.3s, color 0.3s; }
-    .container { max-width: 1400px; margin: 0 auto; }
-    .top-nav-bar { background: var(--card); padding: 14px 22px; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; box-shadow: 0 2px 4px -1px rgba(0,0,0,0.05); position: sticky; top: 10px; z-index: 100; }
-    .nav-left-group { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-    .week-badge { background: var(--primary); color: white; padding: 10px 16px; border-radius: 8px; font-weight: 900; font-size: 15px; letter-spacing: 0.5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
-    select { font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 700; padding: 9px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); min-width: 350px; cursor: pointer; }
-    .timestamp-badge { font-size: 11px; color: var(--muted); font-weight: 500; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .header-controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-    .view-toggle-container { display: flex; background: var(--toggle-bg); padding: 3px; border-radius: 8px; border: 1px solid var(--border); }
-    .toggle-btn { border: none; background: transparent; padding: 6px 12px; font-size: 13px; font-weight: 700; color: var(--muted); border-radius: 6px; cursor: pointer; }
-    .toggle-btn.active { background: var(--card); color: var(--primary); box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
-    .btn-action { background: var(--toggle-bg); color: var(--text); border: 1px solid var(--border); padding: 7px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 6px; text-decoration: none; transition: background 0.2s; }
+
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text); padding: 18px; margin: 0; transition: background-color 0.25s, color 0.25s; }
+    .container { max-width: 1420px; margin: 0 auto; }
+
+    .sticky-nav { position: sticky; top: 10px; z-index: 50; background: var(--card); padding: 14px 20px; border-radius: 14px; box-shadow: 0 8px 20px -4px rgba(0,0,0,0.08); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 20px; border: 1px solid var(--border); }
+    .nav-left { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    select { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 700; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); min-width: 320px; cursor: pointer; }
+    .sub-meta { font-size: 11px; color: var(--muted); font-weight: 600; }
+
+    .nav-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .view-toggle { display: flex; background: var(--toggle-bg); padding: 3px; border-radius: 8px; border: 1px solid var(--border); }
+    .toggle-btn { border: none; background: transparent; padding: 6px 11px; font-size: 12px; font-weight: 700; color: var(--muted); border-radius: 6px; cursor: pointer; }
+    .toggle-btn.active { background: var(--card); color: var(--primary); box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
+
+    .btn-action { background: var(--toggle-bg); color: var(--text); border: 1px solid var(--border); padding: 7px 11px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; }
     .btn-action:hover { background: var(--border); }
-    .game-pane-card { background: var(--card); padding: 20px 24px; border-radius: 16px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border: 1px solid var(--border); margin-bottom: 24px; }
-    .game-pane-header-row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 16px; position: relative; min-height: 48px; }
-    .header-time-info { display: flex; flex-direction: column; gap: 4px; flex: 1; }
-    .header-center-logos { position: absolute; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; font-weight: 800; font-size: 16px; white-space: nowrap; }
-    .header-center-logos img { width: 36px; height: 36px; object-fit: contain; }
-    .record-txt { color: var(--muted); font-size: 13px; font-weight: 700; }
-    .header-market-box { flex: 1; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
-    .market-badge { background: var(--toggle-bg); color: var(--primary); font-weight: 800; font-size: 14px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); }
-    .implied-pts { font-size: 12px; font-weight: 700; display: flex; gap: 10px; }
-    .live-badge { background: #ef4444; color: white; padding: 4px 8px; border-radius: 6px; font-weight: 900; font-size: 12px; animation: pulse 2s infinite; display: inline-flex; align-items: center; gap: 4px; }
+    .btn-recap { background: var(--ai); color: #fff; border-color: var(--ai); }
+    .btn-recap:hover { opacity: 0.9; background: var(--ai); }
+
+    .game-card { background: var(--card); border-radius: 16px; border: 1px solid var(--border); padding: 18px 22px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
+    .card-scoreboard { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+    .teams-centerpiece { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .team-pill { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 16px; }
+    .team-pill img { width: 30px; height: 30px; object-fit: contain; }
+    .record-tag { font-size: 12px; font-weight: 700; color: var(--muted); }
+    .at-divider { font-weight: 800; color: var(--muted); font-size: 13px; }
+
+    .meta-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .chip { background: var(--toggle-bg); border: 1px solid var(--border); padding: 5px 10px; border-radius: 8px; font-size: 12px; font-weight: 700; }
+    .chip-market { color: var(--primary); }
+
+    .overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+    .comp-bars { display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .bar-row { display: flex; flex-direction: column; gap: 4px; }
+    .bar-header { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 800; text-transform: uppercase; }
+    .bar-side { display: flex; align-items: center; gap: 6px; }
+    .bar-side img { width: 17px; height: 17px; object-fit: contain; }
+    .bar-track { height: 9px; border-radius: 5px; overflow: hidden; display: flex; position: relative; }
+    .bar-fill { height: 100%; transition: width 0.35s ease; }
+    .bar-mid { position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: rgba(255,255,255,0.9); z-index: 2; }
+
+    .tooltip-wrap { position: relative; cursor: help; border-bottom: 1px dotted var(--muted); color: var(--muted); }
+    .tooltip-box { visibility: hidden; width: 230px; background: #111827; color: #fff; text-align: center; border-radius: 6px; padding: 8px; position: absolute; z-index: 20; bottom: 130%; left: 50%; transform: translateX(-50%); opacity: 0; transition: opacity 0.2s; font-size: 11px; font-weight: 500; text-transform: none; line-height: 1.4; }
+    .tooltip-wrap:hover .tooltip-box { visibility: visible; opacity: 1; }
+
+    .ai-box { background: var(--ai-light); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .winner-row { display: flex; justify-content: space-between; align-items: center; background: var(--card); padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); gap: 8px; flex-wrap: wrap; }
+    .winner-left { display: flex; align-items: center; gap: 10px; }
+    .winner-left img { width: 30px; height: 30px; object-fit: contain; }
+    .winner-label { font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--muted); }
+    .winner-team { font-size: 15px; font-weight: 900; }
+    .winner-badges { display: flex; align-items: center; gap: 6px; }
+    .conf-pill { font-size: 11px; font-weight: 800; padding: 4px 8px; border-radius: 6px; background: var(--toggle-bg); border: 1px solid var(--border); }
+    .upset-pill { background: linear-gradient(135deg, #ef4444, #b91c1c); color: #fff; font-size: 11px; font-weight: 900; padding: 4px 9px; border-radius: 6px; animation: pulse 2s infinite; }
     @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
 
-    /* Compact Quarterly Weather Container */
-    .quarterly-weather-container { background: var(--subtle-bg); border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; }
-    .weather-section-title { font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--muted); letter-spacing: 0.05em; margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between; }
-    .quarterly-weather-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
-    .quarter-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 6px 4px; display: flex; flex-direction: column; gap: 2px; align-items: center; text-align: center; box-shadow: 0 1px 2px rgba(0,0,0,0.02); }
-    .quarter-header-badge { display: flex; justify-content: space-between; width: 100%; font-size: 10px; font-weight: 800; padding: 0 2px 2px 2px; border-bottom: 1px solid var(--border); color: var(--text); }
-    .quarter-time-label { color: var(--primary); font-weight: 700; font-size: 9px; }
-    .quarter-icon-wrap { display: flex; align-items: center; justify-content: center; height: 22px; width: 22px; margin: 1px 0; }
-    .quarter-icon-wrap svg { width: 20px; height: 20px; }
-    .quarter-temp { font-size: 12px; font-weight: 900; line-height: 1.1; }
-    .quarter-condition { font-size: 9px; font-weight: 600; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
-    .quarter-wind { font-size: 9px; font-weight: 700; background: var(--toggle-bg); padding: 1px 4px; border-radius: 3px; border: 1px solid var(--border); margin-top: 2px; }
+    .script-body { margin: 0; font-size: 13.5px; line-height: 1.55; white-space: pre-line; max-height: 185px; overflow-y: auto; padding-right: 4px; }
 
-    .matchup-overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
-    .comp-bars-container { display: flex; flex-direction: column; justify-content: flex-start; gap: 10px; }
-    .comp-group-title { font-size: 11px; font-weight: 800; color: var(--muted); text-transform: uppercase; margin-bottom: 2px; margin-top: 6px; border-bottom: 1px solid var(--border); padding-bottom: 3px; }
-    .comp-bar-row { display: flex; flex-direction: column; gap: 5px; margin-bottom: 2px; }
-    .comp-bar-header { display: flex; justify-content: space-between; font-size: 11px; font-weight: 800; text-transform: uppercase; align-items: center; }
-    .comp-bar-track { height: 10px; border-radius: 5px; overflow: hidden; display: flex; position: relative; box-shadow: inset 0 1px 2px rgba(0,0,0,0.1); }
-    .comp-bar-fill { height: 100%; transition: width 0.4s; }
-    .comp-centerline { position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: rgba(255,255,255,0.9); z-index: 2; }
-    .fpi-logo-wrap { display: flex; align-items: center; gap: 6px; font-weight: 800; }
-    .fpi-logo-wrap img { width: 18px; height: 18px; object-fit: contain; }
+    .keys-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+    .keys-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+    .keys-header { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    .keys-header img { width: 24px; height: 24px; object-fit: contain; }
+    .keys-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; line-height: 1.45; }
 
-    .ai-script-card { background: var(--ai-light); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
-    .winner-banner { display: flex; align-items: center; justify-content: space-between; background: var(--card); padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); }
-    .winner-info { display: flex; align-items: center; gap: 10px; }
-    .winner-info img { width: 32px; height: 32px; object-fit: contain; }
-    .winner-title { font-size: 10px; font-weight: 800; color: var(--muted); text-transform: uppercase; }
-    .winner-name { font-size: 16px; font-weight: 800; }
-    .winner-meta { display: flex; align-items: center; gap: 8px; }
-    .confidence-badge { font-size: 12px; font-weight: 800; padding: 4px 8px; border-radius: 6px; background: var(--toggle-bg); color: var(--text); border: 1px solid var(--border); }
-    .upset-badge { background: linear-gradient(135deg, #ef4444, #b91c1c); color: #fff; font-size: 11px; font-weight: 900; padding: 4px 10px; border-radius: 6px; display: inline-flex; animation: pulse 2s infinite; }
+    .qp-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th { text-align: left; background: var(--table-header); color: var(--muted); font-size: 11px; text-transform: uppercase; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    .pos-cell { font-weight: 800; color: var(--muted); width: 48px; }
 
-    .ai-script-text { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text); max-height: 250px; overflow-y: auto; padding-right: 6px; }
-    
-    /* Depth Charts & Injuries Styles */
-    .injury-section, .side-by-side-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
-    .card { background: var(--card); border-radius: 16px; border: 1px solid var(--border); padding: 20px; box-shadow: 0 2px 4px -1px rgba(0,0,0,0.03); }
-    .card h3 { margin-top: 0; display: flex; align-items: center; justify-content: space-between; font-size: 17px; border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 14px; }
-    .card-title-left { display: flex; align-items: center; gap: 10px; }
-    .card h3 img { width: 28px; height: 28px; object-fit: contain; }
-    .phase-title { font-weight: 800; font-size: 12px; text-transform: uppercase; color: var(--muted); margin: 12px 0 6px 0; border-bottom: 1px solid var(--border); padding-bottom: 3px; }
-    table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; margin-bottom: 14px; }
-    th { text-align: left; background: var(--table-header); color: var(--muted); font-size: 11px; padding: 10px 12px; font-weight: 700; text-transform: uppercase; }
-    td { padding: 10px 12px; border-bottom: 1px solid var(--border); color: var(--text); }
-    .pos-cell { font-weight: 700; color: var(--muted); width: 50px; }
-    .badge { font-size: 11px; font-weight: 800; padding: 2px 5px; border-radius: 4px; color: #fff; margin-left: 6px; display: inline-block; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+    .phase-head { font-size: 12px; font-weight: 800; text-transform: uppercase; color: var(--primary); margin: 14px 0 6px 0; display: flex; justify-content: space-between; }
+    .tactical-banner { background: #0f172a; color: #f8fafc; padding: 10px 16px; border-radius: 10px; font-weight: 800; font-size: 14px; margin: 22px 0 12px 0; }
+    .badge { font-size: 10px; font-weight: 800; padding: 2px 5px; border-radius: 4px; color: #fff; margin-left: 5px; }
     .badge-Q { background: var(--q-badge); }
+    .badge-D { background: #ea580c; }
     .badge-O { background: var(--o-badge); }
     .badge-IR { background: var(--ir-badge); }
-    .injury-item { border-bottom: 1px solid var(--border); padding: 8px 0; }
-    .injury-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 13px; }
-    .injury-score { color: var(--primary); font-weight: 800; }
-    .injury-analysis { font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
 
-    /* Quick Picks */
-    .quick-picks-table tr:hover td { background: var(--row-hover); }
-    .team-cell { display: flex; align-items: center; gap: 8px; font-weight: 600; }
-    .team-cell img { width: 22px; height: 22px; object-fit: contain; }
-    .check-mark { color: var(--success); font-size: 16px; font-weight: 900; margin-right: 4px; }
-    .score-badge { background: var(--toggle-bg); padding: 4px 8px; border-radius: 6px; font-weight: 700; border: 1px solid var(--border); white-space: nowrap; }
-    .qp-weather-inline { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; color: var(--text); margin-left: 6px; }
-    .qp-weather-inline svg { width: 16px; height: 16px; }
+    .inj-row { border-bottom: 1px solid var(--border); padding: 8px 0; }
+    .inj-top { display: flex; justify-content: space-between; font-weight: 700; font-size: 13px; }
+    .inj-pill { background: var(--ai); color: #fff; padding: 2px 6px; border-radius: 4px; font-size: 11px; }
+    .inj-desc { font-size: 12px; color: var(--muted); margin-top: 3px; }
 
-    @media(max-width: 1024px) {
-        .matchup-overview-grid, .injury-section, .side-by-side-grid { grid-template-columns: 1fr; }
-        .header-center-logos { position: static; transform: none; margin: 10px 0; justify-content: center; }
-        .game-pane-header-row { flex-direction: column; align-items: stretch; text-align: center; }
-        .header-market-box { align-items: center; }
+    @media (max-width: 1024px) {
+        .overview-grid, .keys-grid, .two-col { grid-template-columns: 1fr; }
     }
 </style>
 </head>
 <body>
 <div class="container">
-    <div class="top-nav-bar">
-        <div class="nav-left-group">
-            <div class="week-badge">WEEK 14</div>
-            <div class="select-wrapper">
-                <select id="matchup-select" onchange="renderView()"></select>
-                <div class="timestamp-badge">
-                    <span>⏱ Live Data: <span id="global-pull-timestamp"></span></span>
-                    <span style="opacity: 0.4;">|</span>
-                    <span>🧠 Model: <strong style="color: var(--primary);">qwen3.8:27b</strong></span>
-                </div>
+    <div class="sticky-nav">
+        <div class="nav-left">
+            <div>
+                <select id="view-select" onchange="renderDashboard()">
+                    <option value="ALL">🏈 ALL GAMES — Week 14 Overview (2026)</option>
+                    <option value="QUICK">⚡ QUICK PICKS — Compact Cheat Sheet</option>
+                </select>
+                <div class="sub-meta" id="nav-meta">Season 2026 • Week 14 Slate</div>
+            </div>
+            <div id="detail-controls" class="view-toggle" style="display:none;">
+                <button id="btn-phase" class="toggle-btn active" onclick="setDetailMode('phase')">Phase</button>
+                <button id="btn-tactical" class="toggle-btn" onclick="setDetailMode('tactical')">Tactical</button>
             </div>
         </div>
-        <div class="header-controls">
-            <div id="view-toggles" class="view-toggle-container" style="display: none;">
-                <button id="mode-phase-btn" class="toggle-btn active" onclick="setComparisonMode('phase')">Phase</button>
-                <button id="mode-tactical-btn" class="toggle-btn" onclick="setComparisonMode('tactical')">Tactical</button>
-            </div>
-            <a href="recap.html" class="btn-action" title="View Completed Game Autopsies">🎓 Autopsies & Grades</a>
-            <a href="/backups/" target="_blank" class="btn-action" title="Browse Saved HTML Snapshots">📂 Backups</a>
-            <button class="btn-action" onclick="triggerRefresh()">🔄 Refresh</button>
-            <button class="btn-action" onclick="copyGeminiPrompt()">📋 Prompt</button>
-            <button class="btn-action" onclick="toggleTheme()">🌓 Theme</button>
+
+        <div class="nav-right">
+            <a href="recap.html" class="btn-action btn-recap">🎓 Post-Game Autopsies & History</a>
+            <button class="btn-action" id="refresh-btn" onclick="triggerRefresh()">🔄 Refresh</button>
+            <button class="btn-action" id="prompt-btn" style="display:none;" onclick="copyGeminiPrompt()">📋 Prompt</button>
+            <button class="btn-action" onclick="toggleTheme()">🌓</button>
         </div>
     </div>
-    <div id="main-content-area"></div>
+
+    <div id="main-content"></div>
 </div>
 
 <script>
     const GAMES_DATA = [];
     const NOTEBOOK_URL = "https://gemini.google.com/notebook/36a98b1d-314f-42e5-9445-ecfc19f1026b";
-    let currentComparisonMode = "phase";
-
-    function getWeatherSvg(iconKey) {
-        switch(iconKey) {
-            case 'clear':
-                return `<svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>`;
-            case 'partly_cloudy':
-                return `<svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2" stroke="#f59e0b" stroke-width="2"/><path d="m4.93 4.93 1.41 1.41" stroke="#f59e0b" stroke-width="2"/><path d="M20 12h2" stroke="#f59e0b" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="#f59e0b" stroke-width="2"/><path d="M17.5 19H9a5 5 0 0 1-1-9.9 5.5 5.5 0 0 1 10.5 1.9A3.5 3.5 0 0 1 17.5 19z" fill="#94a3b8" stroke="#64748b" stroke-width="1.8"/></svg>`;
-            case 'overcast':
-                return `<svg viewBox="0 0 24 24" fill="#94a3b8" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`;
-            case 'drizzle':
-                return `<svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 15H9a5 5 0 1 1 4.8-6.6A3.5 3.5 0 0 1 17.5 15Z" fill="#94a3b8" stroke="#64748b" stroke-width="1.8"/><path d="m8 19-1 2" stroke="#38bdf8" stroke-width="2"/><path d="m12 19-1 2" stroke="#38bdf8" stroke-width="2"/><path d="m16 19-1 2" stroke="#38bdf8" stroke-width="2"/></svg>`;
-            case 'heavy_rain':
-                return `<svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 14H9a5 5 0 1 1 4.8-6.6A3.5 3.5 0 0 1 17.5 14Z" fill="#64748b" stroke="#475569" stroke-width="1.8"/><path d="m7 17-2 4" stroke="#0284c7" stroke-width="2.2"/><path d="m12 17-2 4" stroke="#0284c7" stroke-width="2.2"/><path d="m17 17-2 4" stroke="#0284c7" stroke-width="2.2"/></svg>`;
-            case 'thunderstorm':
-                return `<svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 13H9a5 5 0 1 1 4.8-6.6A3.5 3.5 0 0 1 17.5 13Z" fill="#475569" stroke="#334155" stroke-width="1.8"/><polygon points="13 13 9 19 13 19 11 23 17 16 13 16 15 13" fill="#eab308" stroke="#ca8a04" stroke-width="1.2"/></svg>`;
-            case 'snow':
-                return `<svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 14H9a5 5 0 1 1 4.8-6.6A3.5 3.5 0 0 1 17.5 14Z" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.5"/><circle cx="8" cy="19" r="1" fill="#38bdf8"/><circle cx="12" cy="19" r="1" fill="#38bdf8"/><circle cx="16" cy="19" r="1" fill="#38bdf8"/><circle cx="10" cy="22" r="1" fill="#38bdf8"/><circle cx="14" cy="22" r="1" fill="#38bdf8"/></svg>`;
-            case 'fog':
-                return `<svg viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h16"/><path d="M6 18h12"/><path d="M4 10h16"/></svg>`;
-            case 'dome':
-                return `<svg viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="16" rx="9" ry="4"/><path d="M3 16C3 9 7 4 12 4s9 5 9 12"/><path d="M12 4v8"/></svg>`;
-            default:
-                return `<svg viewBox="0 0 24 24" fill="#94a3b8" stroke="#64748b" stroke-width="2"><circle cx="12" cy="12" r="8"/></svg>`;
-        }
-    }
+    let detailMode = "phase";
+    let pollInterval = null;
 
     function formatLocalTime(isoString) {
         if (!isoString) return "Time TBA";
         const d = new Date(isoString);
-        return d.toLocaleString([], { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
-    }
-
-    function formatQuarterHour(isoString) {
-        if (!isoString) return "--:--";
-        const d = new Date(isoString);
-        return d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+        return d.toLocaleString([], {
+            weekday: 'short', month: 'short', day: 'numeric',
+            hour: 'numeric', minute: '2-digit', timeZoneName: 'short'
+        });
     }
 
     function toggleTheme() {
@@ -191,322 +156,157 @@
         html.setAttribute('data-theme', html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
     }
 
-    function triggerRefresh() {
-        const btn = document.querySelector('button[onclick="triggerRefresh()"]');
-        if (!confirm("Re-pull live ESPN rosters, odds, and run Ollama analysis for all matchups? This takes 1-2 minutes.")) return;
-        btn.disabled = true; btn.innerHTML = "⏳ Starting..."; btn.style.opacity = "0.6";
-
-        fetch("/api/refresh", { method: "POST" })
-            .then(res => res.json())
-            .then(data => { btn.innerHTML = "⏳ Processing..."; pollStatus(btn); })
-            .catch(err => { alert("Error triggering refresh: " + err); btn.disabled = false; btn.innerHTML = "🔄 Refresh"; btn.style.opacity = "1"; });
-    }
-
-    let pollInterval = null;
-    function pollStatus(btn) {
-        if (pollInterval) clearInterval(pollInterval);
-        pollInterval = setInterval(() => {
-            fetch("/api/status").then(res => res.json()).then(data => {
-                if (data.state === "completed") { clearInterval(pollInterval); btn.innerHTML = "✅ Done!"; setTimeout(() => window.location.reload(), 1500); } 
-                else if (data.state === "error") { clearInterval(pollInterval); alert("Pipeline error: " + data.message); btn.disabled = false; btn.innerHTML = "🔄 Refresh"; btn.style.opacity = "1"; } 
-                else if (data.state === "running") { btn.innerHTML = "⏳ Analyzing Games..."; }
-            }).catch(() => {});
-        }, 4000);
+    function setDetailMode(mode) {
+        detailMode = mode;
+        document.getElementById("btn-phase").classList.toggle("active", mode === "phase");
+        document.getElementById("btn-tactical").classList.toggle("active", mode === "tactical");
+        renderDashboard();
     }
 
     function init() {
-        const select = document.getElementById("matchup-select");
-        
-        const optAll = document.createElement("option");
-        optAll.value = "all"; optAll.textContent = "🏈 ALL UPCOMING / LIVE GAMES";
-        select.appendChild(optAll);
-
-        const optPicks = document.createElement("option");
-        optPicks.value = "picks"; optPicks.textContent = "📋 QUICK PICKS (Winners & Scores)";
-        select.appendChild(optPicks);
-
+        const select = document.getElementById("view-select");
         GAMES_DATA.forEach((g, idx) => {
-            g.local_time_display = formatLocalTime(g.utc_date);
-            let away_abbr = g.away ? g.away.abbr : (g.away_abbr || "AWY");
-            let home_abbr = g.home ? g.home.abbr : (g.home_abbr || "HOM");
-            let away_name = g.away ? g.away.name : (g.away_name || "Away");
-            let home_name = g.home ? g.home.name : (g.home_name || "Home");
-
+            g.local_time = formatLocalTime(g.utc_date);
             const opt = document.createElement("option");
-            opt.value = idx; 
-            const liveTag = g.is_live ? " [🔴 LIVE]" : "";
-            opt.textContent = `[${away_abbr} @ ${home_abbr}] ${away_name} at ${home_name}${liveTag}`;
+            opt.value = String(idx);
+            const lockTag = g.is_locked ? "🔒 " : "";
+            opt.textContent = `${lockTag}[${g.away.abbr} @ ${g.home.abbr}] ${g.away.name} at ${g.home.name}`;
             select.appendChild(opt);
         });
-        if (GAMES_DATA.length > 0) { 
-            document.getElementById("global-pull-timestamp").textContent = formatLocalTime(GAMES_DATA[0].last_updated); 
-            renderView(); 
-        } else {
-            document.getElementById("main-content-area").innerHTML = "<div class='game-pane-card' style='text-align:center; padding:50px;'><h2>All games for this week are final! Check the Post-Game Autopsies page above.</h2></div>";
-        }
+        renderDashboard();
     }
 
-    function setComparisonMode(mode) {
-        currentComparisonMode = mode;
-        document.getElementById("mode-phase-btn").classList.toggle("active", mode === "phase");
-        document.getElementById("mode-tactical-btn").classList.toggle("active", mode === "tactical");
-        renderView();
-    }
-
-    function buildCompBar(label, g, awayVal, homeVal, tooltip = "", isProb = false) {
-        awayVal = parseFloat(awayVal) || 0; homeVal = parseFloat(homeVal) || 0;
+    function buildSliderBar(label, g, awayVal, homeVal, tooltip = "", isPct = false) {
+        awayVal = parseFloat(awayVal) || 0;
+        homeVal = parseFloat(homeVal) || 0;
         let awayPct = 50.0, homePct = 50.0;
-        if (isProb) { 
-            awayPct = awayVal; homePct = homeVal; 
-        } else if (awayVal + homeVal > 0) { 
-            awayPct = (awayVal / (awayVal + homeVal)) * 100; 
-            homePct = 100 - awayPct; 
+
+        if (isPct) {
+            awayPct = awayVal;
+            homePct = homeVal;
+        } else if (awayVal + homeVal > 0) {
+            awayPct = (awayVal / (awayVal + homeVal)) * 100;
+            homePct = 100 - awayPct;
         }
 
-        let awayDisp = isProb ? `${awayPct.toFixed(1)}%` : `${awayVal}`;
-        let homeDisp = isProb ? `${homePct.toFixed(1)}%` : `${homeVal}`;
-        
-        let away_abbr = g.away ? g.away.abbr : (g.away_abbr || "AWY");
-        let home_abbr = g.home ? g.home.abbr : (g.home_abbr || "HOM");
-        let away_logo = g.away ? g.away.logo : (g.away_logo || "");
-        let home_logo = g.home ? g.home.logo : (g.home_logo || "");
-        let away_color = g.away ? g.away.color : (g.away_color || "#3b82f6");
-        let home_color = g.home ? g.home.color : (g.home_color || "#14b8a6");
+        const centerHtml = tooltip
+            ? `<div class="tooltip-wrap"><span>${label}</span><div class="tooltip-box">${tooltip}</div></div>`
+            : `<span>${label}</span>`;
+
+        const awayTxt = isPct ? `${awayPct.toFixed(1)}%` : `${awayVal} (${awayPct.toFixed(0)}%)`;
+        const homeTxt = isPct ? `${homePct.toFixed(1)}%` : `${homeVal} (${homePct.toFixed(0)}%)`;
 
         return `
-            <div class="comp-bar-row">
-                <div class="comp-bar-header">
-                    <div class="fpi-logo-wrap" style="color: ${away_color};">
-                        <img src="${away_logo}" alt="">
-                        <span>${away_abbr} ${awayDisp}</span>
+            <div class="bar-row">
+                <div class="bar-header">
+                    <div class="bar-side" style="color:${g.away.color};">
+                        <img src="${g.away.logo}" alt=""> ${g.away.abbr} ${awayTxt}
                     </div>
-                    <span>${label}</span>
-                    <div class="fpi-logo-wrap" style="color: ${home_color};">
-                        <span>${homeDisp} ${home_abbr}</span>
-                        <img src="${home_logo}" alt="">
+                    ${centerHtml}
+                    <div class="bar-side" style="color:${g.home.color};">
+                        ${homeTxt} ${g.home.abbr} <img src="${g.home.logo}" alt="">
                     </div>
                 </div>
-                <div class="comp-bar-track" style="background: ${home_color};">
-                    <div class="comp-centerline"></div>
-                    <div class="comp-bar-fill" style="width: ${awayPct}%; background: ${away_color};"></div>
+                <div class="bar-track" style="background:${g.home.color};">
+                    <div class="bar-mid"></div>
+                    <div class="bar-fill" style="width:${awayPct}%; background:${g.away.color};"></div>
                 </div>
-            </div>`;
+            </div>
+        `;
     }
 
-    function renderQuarterlyWeatherHtml(g) {
-        if (!g.quarters_weather || g.quarters_weather.length === 0) return "";
-        let cardsHtml = g.quarters_weather.map(q => `
-            <div class="quarter-card">
-                <div class="quarter-header-badge">
-                    <span>${q.quarter}</span>
-                    <span class="quarter-time-label">${formatQuarterHour(q.utc_time)}</span>
-                </div>
-                <div class="quarter-icon-wrap">${getWeatherSvg(q.icon)}</div>
-                <div class="quarter-temp">${q.temp}${q.temp !== '--' ? '°F' : ''}</div>
-                <div class="quarter-condition" title="${q.condition}">${q.condition}</div>
-                <div class="quarter-wind">💨 ${q.wind}${q.wind !== '--' && q.wind !== 0 ? 'm' : ''}</div>
-            </div>
-        `).join("");
+    function buildMatchupOverviewCard(g) {
+        const winner = g[g.winner_side] || g.home;
+        const ins = g.ai_insights || {};
         return `
-        <div class="quarterly-weather-container">
-            <div class="weather-section-title">
-                <span>⏱ Hourly Forecast</span>
-                <span style="font-weight:600; font-size:9px;">Estimated Pacing</span>
-            </div>
-            <div class="quarterly-weather-grid">${cardsHtml}</div>
-        </div>`;
-    }
-
-    function renderQuickPicksView() {
-        let rowsHtml = "";
-        GAMES_DATA.forEach(g => {
-            const winTeam = g[g.winner_side];
-            const loseTeam = g[g.loser_side];
-            const upsetBadge = g.is_upset ? `<span class="upset-badge" style="font-size:10px; padding:2px 6px;">🚨 UPSET</span>` : "";
-            let away_abbr = g.away ? g.away.abbr : (g.away_abbr || "AWY");
-            let home_abbr = g.home ? g.home.abbr : (g.home_abbr || "HOM");
-            let away_name = g.away ? g.away.name : (g.away_name || "Away");
-            let home_name = g.home ? g.home.name : (g.home_name || "Home");
-            let away_color = g.away ? g.away.color : (g.away_color || "#3b82f6");
-            let home_color = g.home ? g.home.color : (g.home_color || "#14b8a6");
-            const liveBadge = g.is_live ? `<span class="live-badge" style="font-size:10px; padding:2px 6px;">🔴 ${g.live_away_score} - ${g.live_home_score}</span>` : "";
-            const kickoffWeather = (g.quarters_weather && g.quarters_weather[0]) ? g.quarters_weather[0] : null;
-            let weatherVisualHtml = "";
-            if (kickoffWeather) {
-                weatherVisualHtml = `
-                    <span class="qp-weather-inline" title="${kickoffWeather.condition} • ${kickoffWeather.wind} mph wind">
-                        ${getWeatherSvg(kickoffWeather.icon)}
-                        <span>${kickoffWeather.temp}°F</span>
-                        <span style="font-size:10px; color:var(--muted);">(${kickoffWeather.wind}m)</span>
-                    </span>
-                `;
-            }
-            
-            rowsHtml += `
-            <tr>
-                <td>
-                    <div style="font-weight:700;">${away_name} <span style="color:var(--muted);">@</span> ${home_name} ${liveBadge}</div>
-                    <div style="font-size:11px; color:var(--muted); display:flex; align-items:center;">
-                        ${g.local_time_display} • ${weatherVisualHtml}
+            <div class="game-card">
+                <div class="card-scoreboard">
+                    <div class="teams-centerpiece">
+                        <div class="team-pill" style="color:${g.away.color};">
+                            <img src="${g.away.logo}" alt=""> ${g.away.name} <span class="record-tag">(${g.away.record})</span>
+                        </div>
+                        <span class="at-divider">@</span>
+                        <div class="team-pill" style="color:${g.home.color};">
+                            <img src="${g.home.logo}" alt=""> ${g.home.name} <span class="record-tag">(${g.home.record})</span>
+                        </div>
                     </div>
-                </td>
-                <td>
-                    <div class="team-cell">
-                        <span class="check-mark">✅</span>
-                        <img src="${winTeam ? winTeam.logo : ''}">
-                        <span style="font-weight:800; color:${winTeam ? winTeam.color : ''};">${winTeam ? winTeam.name : g.ai_insights.predicted_winner}</span>${upsetBadge}
-                    </div>
-                </td>
-                <td>
-                    <div class="team-cell" style="opacity: 0.7;">
-                        <img src="${loseTeam ? loseTeam.logo : ''}">
-                        <span>${loseTeam ? loseTeam.name : ''}</span>
-                    </div>
-                </td>
-                <td>
-                    <div class="score-badge">
-                        <span style="color:${away_color}">${away_abbr} ${g.est_away_pts}</span> - 
-                        <span style="color:${home_color}">${home_abbr} ${g.est_home_pts}</span>
-                    </div>
-                </td>
-                <td><span style="font-weight:700; color:var(--primary);">${g.ou_line}</span></td>
-                <td><span style="font-size:12px; color:var(--muted); font-weight:600;">${g.market_line ? g.market_line.split(" | ")[0] : "N/A"}</span></td>
-                <td><span class="confidence-badge">${g.confidence}/10</span></td>
-            </tr>
-            `;
-        });
 
-        return `
-        <div class="game-pane-card">
-            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 16px;">
-                <h2 style="margin:0; font-size:18px; display:flex; align-items:center; gap:8px;">📋 Quick Picks & Score Projections</h2>
-                <span class="timestamp-badge">Instant Straight-Up Picks & Over/Under Totals</span>
-            </div>
-            <div style="overflow-x: auto;">
-                <table class="quick-picks-table">
-                    <thead><tr><th>Matchup</th><th>Projected Winner</th><th>Projected Loser</th><th>Projected Points</th><th>Total (O/U)</th><th>Market Line</th><th>Conf</th></tr></thead>
-                    <tbody>${rowsHtml}</tbody>
-                </table>
-            </div>
-        </div>`;
-    }
-
-    function renderGameCard(g) {
-        const winnerTeam = g[g.winner_side] || {logo: "", color: "", name: g.ai_insights.predicted_winner};
-        const upsetHtml = g.is_upset ? `<div class="upset-badge">🚨 UPSET ALERT</div>` : ``;
-        let away_abbr = g.away ? g.away.abbr : (g.away_abbr || "AWY");
-        let home_abbr = g.home ? g.home.abbr : (g.home_abbr || "HOM");
-        let away_logo = g.away ? g.away.logo : (g.away_logo || "");
-        let home_logo = g.home ? g.home.logo : (g.home_logo || "");
-        let away_color = g.away ? g.away.color : (g.away_color || "#3b82f6");
-        let home_color = g.home ? g.home.color : (g.home_color || "#14b8a6");
-        let away_record = g.away ? g.away.record : "0-0";
-        let home_record = g.home ? g.home.record : "0-0";
-        let inj_away = g.away ? g.away.inj_metric : 100;
-        let inj_home = g.home ? g.home.inj_metric : 100;
-        const liveHtml = g.is_live ? `<div class="live-badge">🔴 LIVE: ${away_abbr} ${g.live_away_score} - ${home_abbr} ${g.live_home_score}</div>` : ``;
-
-        return `
-        <div class="game-pane-card">
-            <div class="game-pane-header-row">
-                <div class="header-time-info">
-                    <span class="timestamp-badge">🗓 ${g.local_time_display}</span>
-                    ${liveHtml}
-                </div>
-                <div class="header-center-logos">
-                    <span class="record-txt">(${away_record})</span>
-                    <img src="${away_logo}">
-                    <span style="color: var(--muted); font-size: 14px;">@</span>
-                    <img src="${home_logo}">
-                    <span class="record-txt">(${home_record})</span>
-                </div>
-                <div class="header-market-box">
-                    <span class="market-badge">${g.market_line}</span>
-                    <div class="implied-pts">
-                        <span style="color:${away_color}">${away_abbr} ${g.est_away_pts}</span> | 
-                        <span style="color:${home_color}">${home_abbr} ${g.est_home_pts}</span>
+                    <div class="meta-chips">
+                        <span class="chip">🗓 ${g.local_time}</span>
+                        <span class="chip">🌤 ${g.weather_short}</span>
+                        <span class="chip chip-market">${g.market_line}</span>
+                        <span class="chip">Implied: <span style="color:${g.away.color}">${g.away.abbr} ${g.est_away_pts}</span> – <span style="color:${g.home.color}">${g.home.abbr} ${g.est_home_pts}</span></span>
                     </div>
                 </div>
-            </div>
-            <div class="matchup-overview-grid">
-                <div class="comp-bars-container">
-                    ${renderQuarterlyWeatherHtml(g)}
-                    <div class="comp-group-title">The Models (Win Probability)</div>
-                    ${buildCompBar("ESPN FPI", g, g.fpi_away, g.fpi_home, "", true)}
-                    ${buildCompBar("Nfelo Rating", g, g.nfelo_away, g.nfelo_home, "", true)}
-                    ${buildCompBar("Vegas True Odds", g, g.vegas_away, g.vegas_home, "", true)}
-                    <div class="comp-group-title" style="margin-top: 8px;">The Roster (AI PR)</div>
-                    ${buildCompBar("Offense", g, g.ai_insights.away_off, g.ai_insights.home_off)}
-                    ${buildCompBar("Defense", g, g.ai_insights.away_def, g.ai_insights.home_def)}
-                    ${buildCompBar("Special Teams", g, g.ai_insights.away_st, g.ai_insights.home_st)}
-                    ${buildCompBar("Team Health", g, inj_away, inj_home, "Higher = Healthier")}
-                </div>
-                <div class="ai-script-card">
-                    <div class="winner-banner">
-                        <div class="winner-info">
-                            <img src="${winnerTeam.logo}">
-                            <div>
-                                <div class="winner-title">Projected Winner</div>
-                                <div class="winner-name" style="color: ${winnerTeam.color}">${winnerTeam.name}</div>
+
+                <div class="overview-grid">
+                    <div class="comp-bars">
+                        ${buildSliderBar("ESPN FPI", g, g.fpi_away, g.fpi_home, "", true)}
+                        ${buildSliderBar("Vegas Implied", g, g.vegas_away_prob, g.vegas_home_prob, "", true)}
+                        ${buildSliderBar("NFELO Model", g, g.nfelo_away, g.nfelo_home, "", true)}
+                        ${buildSliderBar("Offense (AI)", g, ins.away_off, ins.home_off)}
+                        ${buildSliderBar("Defense (AI)", g, ins.away_def, ins.home_def)}
+                        ${buildSliderBar("Special Teams", g, ins.away_st, ins.home_st)}
+                        ${buildSliderBar("Team Health", g, g.away.inj_metric, g.home.inj_metric, "100 minus sum of AI injury impact scores (0-10 scale). Higher = Healthier.")}
+                    </div>
+
+                    <div class="ai-box">
+                        <div class="winner-row">
+                            <div class="winner-left">
+                                <img src="${winner.logo}" alt="">
+                                <div>
+                                    <div class="winner-label">Projected Winner ${g.is_locked ? "🔒" : ""}</div>
+                                    <div class="winner-team" style="color:${winner.color};">${winner.name}</div>
+                                </div>
+                            </div>
+                            <div class="winner-badges">
+                                ${g.is_upset ? '<span class="upset-pill">🚨 UPSET ALERT</span>' : ''}
+                                <span class="conf-pill">Conf: ${g.confidence}/10</span>
                             </div>
                         </div>
-                        <div class="winner-meta">
-                            ${upsetHtml}
-                            <div class="confidence-badge">Conf: ${g.confidence}/10</div>
-                        </div>
+                        <p class="script-body">${ins.analysis || "Analysis unavailable."}</p>
+                        <div class="sub-meta">⏱ Pulled: ${g.last_updated}</div>
                     </div>
-                    <p class="ai-script-text">${g.ai_insights.analysis || "AI generation error."}</p>
                 </div>
             </div>
-        </div>`;
+        `;
     }
 
-    function buildKeysToVictoryHTML(g) {
-        if (!g.ai_insights || !g.ai_insights.keys_to_win) return "";
-        const awayKeys = g.ai_insights.keys_to_win.away || [];
-        const homeKeys = g.ai_insights.keys_to_win.home || [];
-        
-        let awayHtml = awayKeys.map((k, i) => `<div style="margin-bottom: 8px;"><strong>${i+1}.</strong> ${k}</div>`).join("");
-        let homeHtml = homeKeys.map((k, i) => `<div style="margin-bottom: 8px;"><strong>${i+1}.</strong> ${k}</div>`).join("");
-        
-        let awayColor = g.away ? g.away.color : (g.away_color || "#3b82f6");
-        let homeColor = g.home ? g.home.color : (g.home_color || "#14b8a6");
-        let awayLogo = g.away ? g.away.logo : (g.away_logo || "");
-        let homeLogo = g.home ? g.home.logo : (g.home_logo || "");
-        let awayName = g.away ? g.away.name : (g.away_name || "Away");
-        let homeName = g.home ? g.home.name : (g.home_name || "Home");
+    function renderQuickPicks(container) {
+        let rows = GAMES_DATA.map((g, idx) => {
+            const w = g[g.winner_side] || g.home;
+            return `
+                <tr style="cursor:pointer;" onclick="document.getElementById('view-select').value='${idx}'; renderDashboard();">
+                    <td><strong>${g.away.abbr} (${g.away.record})</strong> @ <strong>${g.home.abbr} (${g.home.record})</strong></td>
+                    <td>${g.local_time}</td>
+                    <td style="color:var(--primary); font-weight:700;">${g.market_line}</td>
+                    <td>${g.away.abbr} ${g.est_away_pts} – ${g.home.abbr} ${g.est_home_pts}</td>
+                    <td style="font-weight:800; color:${w.color};">${w.name}</td>
+                    <td><strong>${g.confidence}/10</strong></td>
+                    <td>${g.is_upset ? '<span class="upset-pill">🚨 UPSET</span>' : '—'}</td>
+                </tr>
+            `;
+        }).join("");
 
-        return `
-        <div class="game-pane-card" style="margin-bottom: 24px;">
-            <div style="text-align: center; margin-bottom: 16px;">
-                <h3 style="margin: 0; font-size: 16px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.05em;">🗝️ Keys to Victory</h3>
+        container.innerHTML = `
+            <div class="qp-card">
+                <h2 style="margin-top:0;">⚡ Quick Picks Cheat Sheet (Click any row for Deep Dive)</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Matchup</th>
+                            <th>Kickoff</th>
+                            <th>Vegas Line</th>
+                            <th>Implied Score</th>
+                            <th>AI Pick</th>
+                            <th>Conf</th>
+                            <th>Alert</th>
+                        </tr>
+                    </thead>
+                    <tbody>${rows}</tbody>
+                </table>
             </div>
-            <div class="side-by-side-grid">
-                <div style="padding: 16px; background: var(--toggle-bg); border-radius: 10px; border-left: 5px solid ${awayColor};">
-                    <div style="font-weight: 900; font-size: 15px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; color: ${awayColor};">
-                        <img src="${awayLogo}" style="width: 26px;"> ${awayName}
-                    </div>
-                    <div style="font-size: 13.5px; line-height: 1.5;">${awayHtml}</div>
-                </div>
-                <div style="padding: 16px; background: var(--toggle-bg); border-radius: 10px; border-left: 5px solid ${homeColor};">
-                    <div style="font-weight: 900; font-size: 15px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; color: ${homeColor};">
-                        <img src="${homeLogo}" style="width: 26px;"> ${homeName}
-                    </div>
-                    <div style="font-size: 13.5px; line-height: 1.5;">${homeHtml}</div>
-                </div>
-            </div>
-        </div>`;
-    }
-
-    function buildInjuriesHTML(g) {
-        if (!g.away || !g.home) return ""; 
-        function buildList(team, side) {
-            let html = `<div class="card"><h3 id="${side}-inj-title"><div class="card-title-left"><img src="${team.logo}"> ${team.name} Injuries</div></h3><div class="injury-list">`;
-            if (!team.injuries || team.injuries.length === 0) html += "<div style='color: var(--muted); font-style: italic;'>No notable injuries reported.</div>";
-            else team.injuries.forEach(inj => { html += `<div class="injury-item"><div class="injury-header"><span>${inj.text}</span>${inj.score > 0 ? `<span class="injury-score">Impact: ${inj.score}/10</span>` : ''}</div>${inj.analysis ? `<div class="injury-analysis">${inj.analysis}</div>` : ''}</div>`; });
-            return html + `</div></div>`;
-        }
-        return `<div class="injury-section">${buildList(g.away, 'away')} ${buildList(g.home, 'home')}</div>`;
+        `;
     }
 
     function renderTableRows(rows) {
@@ -515,117 +315,172 @@
             html += `<tr><td class="pos-cell">${row.pos}</td>`;
             for (let i = 0; i < 3; i++) {
                 const p = row.players[i];
-                if (p && p.name !== "Unknown") html += `<td style="font-weight: ${i===0 ? '600' : '400'};">${p.name} ${p.badge ? `<span class="badge badge-${p.badge}">${p.badge}</span>` : ""}</td>`;
-                else html += `<td style="color: var(--border);">-</td>`;
+                if (p && p.name !== "Unknown") {
+                    const b = p.badge ? `<span class="badge badge-${p.badge}">${p.badge}</span>` : "";
+                    html += `<td style="font-weight:${i === 0 ? '700' : '400'};">${p.name}${b}</td>`;
+                } else {
+                    html += `<td style="color:var(--border);">-</td>`;
+                }
             }
             html += `</tr>`;
         });
-        return html + `</tbody></table>`;
+        html += `</tbody></table>`;
+        return html;
     }
 
-    function buildDepthChartsHTML(g) {
-        if (!g.away || !g.home) return ""; 
-        if (currentComparisonMode === "phase") {
-            let html = `<div class="side-by-side-grid"><div class="card"><h3><div class="card-title-left"><img src="${g.away.logo}"> <span style="color: ${g.away.color}">${g.away.name}</span></div></h3><div>`;
-            for (const phase in g.away.depth_chart) html += `<div class="phase-title"><span>${phase}</span></div>` + renderTableRows(g.away.depth_chart[phase]);
-            html += `</div></div><div class="card"><h3><div class="card-title-left"><img src="${g.home.logo}"> <span style="color: ${g.home.color}">${g.home.name}</span></div></h3><div>`;
-            for (const phase in g.home.depth_chart) html += `<div class="phase-title"><span>${phase}</span></div>` + renderTableRows(g.home.depth_chart[phase]);
-            return `<div id="comparison-display-area">${html}</div></div></div>`;
+    function renderSingleGameDeepDive(container, g) {
+        const ins = g.ai_insights || {};
+        const keys = ins.keys_to_win || { away: [], home: [] };
+        const awayKeysHtml = (keys.away || []).map(k => `<li>${k}</li>`).join("") || "<li>Protect the football and win third downs.</li>";
+        const homeKeysHtml = (keys.home || []).map(k => `<li>${k}</li>`).join("") || "<li>Control line of scrimmage and finish red-zone drives.</li>";
+
+        let html = buildMatchupOverviewCard(g);
+
+        html += `
+            <div class="keys-grid">
+                <div class="keys-card">
+                    <div class="keys-header" style="color:${g.away.color};">
+                        <img src="${g.away.logo}" alt=""> Keys to Victory: ${g.away.name}
+                    </div>
+                    <ul class="keys-list">${awayKeysHtml}</ul>
+                </div>
+                <div class="keys-card">
+                    <div class="keys-header" style="color:${g.home.color};">
+                        <img src="${g.home.logo}" alt=""> Keys to Victory: ${g.home.name}
+                    </div>
+                    <ul class="keys-list">${homeKeysHtml}</ul>
+                </div>
+            </div>
+        `;
+
+        if (detailMode === "phase") {
+            let awayPhases = "", homePhases = "";
+            for (const phase in g.away.depth_chart) {
+                awayPhases += `<div class="phase-head"><span>${phase}</span></div>` + renderTableRows(g.away.depth_chart[phase]);
+            }
+            for (const phase in g.home.depth_chart) {
+                homePhases += `<div class="phase-head"><span>${phase}</span></div>` + renderTableRows(g.home.depth_chart[phase]);
+            }
+            html += `
+                <div class="two-col">
+                    <div class="game-card"><h3 style="margin-top:0; color:${g.away.color};">${g.away.name} Depth Chart</h3>${awayPhases}</div>
+                    <div class="game-card"><h3 style="margin-top:0; color:${g.home.color};">${g.home.name} Depth Chart</h3>${homePhases}</div>
+                </div>
+            `;
         } else {
-            function extractPosGroups(dc) {
-                const oline = [], dline = [], skillOff = [], secondary = [], qbRb = [], st = [];
+            function splitGroups(dc) {
+                const oline = [], dline = [], skill = [], sec = [], backfield = [];
                 for (const phase in dc) {
-                    dc[phase].forEach(row => {
-                        const p = row.pos.toUpperCase();
-                        if (['LT','LG','C','RG','RT','OT','OG'].includes(p)) oline.push(row);
-                        else if (['DE','LDE','RDE','DT','LDT','RDT','NT','EDGE','WLB','SLB','MLB','ILB','LILB','RILB'].includes(p)) dline.push(row);
-                        else if (['WR','TE'].includes(p)) skillOff.push(row);
-                        else if (['CB','LCB','RCB','SS','FS','S','NB','DB'].includes(p)) secondary.push(row);
-                        else if (['QB','RB','FB'].includes(p)) qbRb.push(row);
-                        else st.push(row);
+                    dc[phase].forEach(r => {
+                        const p = r.pos.toUpperCase();
+                        if (['LT','LG','C','RG','RT','OT','OG'].includes(p)) oline.push(r);
+                        else if (['DE','LDE','RDE','DT','LDT','RDT','NT','EDGE','WLB','SLB','MLB','ILB','LILB','RILB'].includes(p)) dline.push(r);
+                        else if (['WR','TE'].includes(p)) skill.push(r);
+                        else if (['CB','LCB','RCB','SS','FS','S','NB','DB'].includes(p)) sec.push(r);
+                        else if (['QB','RB','FB'].includes(p)) backfield.push(r);
                     });
                 }
-                return { oline, dline, skillOff, secondary, qbRb, st };
+                return { oline, dline, skill, sec, backfield };
             }
-            const aGrp = extractPosGroups(g.away.depth_chart);
-            const hGrp = extractPosGroups(g.home.depth_chart);
-
-            return `<div id="comparison-display-area">
-                <div class="side-by-side-grid">
-                    <div class="card"><h3><img src="${g.away.logo}" style="width:24px;"> Trenches & Backfield</h3>${renderTableRows(aGrp.oline)}${renderTableRows(aGrp.qbRb)}</div>
-                    <div class="card"><h3><img src="${g.home.logo}" style="width:24px;"> D-Line & Pass Rush</h3>${renderTableRows(hGrp.dline)}</div>
+            const aG = splitGroups(g.away.depth_chart);
+            const hG = splitGroups(g.home.depth_chart);
+            html += `
+                <div class="tactical-banner">⚔️ ${g.away.name} Offense (PR ${ins.away_off}) vs. ${g.home.name} Defense (PR ${ins.home_def})</div>
+                <div class="two-col">
+                    <div class="game-card"><h4>Trenches & Backfield</h4>${renderTableRows(aG.oline)}${renderTableRows(aG.backfield)}</div>
+                    <div class="game-card"><h4>Front Seven & Pass Rush</h4>${renderTableRows(hG.dline)}</div>
                 </div>
-                <div class="side-by-side-grid" style="margin-top: 24px;">
-                    <div class="card"><h3><img src="${g.away.logo}" style="width:24px;"> Aerial Weapons</h3>${renderTableRows(aGrp.skillOff)}</div>
-                    <div class="card"><h3><img src="${g.home.logo}" style="width:24px;"> Coverage (CB & S)</h3>${renderTableRows(hGrp.secondary)}</div>
+                <div class="two-col">
+                    <div class="game-card"><h4>Aerial Weapons</h4>${renderTableRows(aG.skill)}</div>
+                    <div class="game-card"><h4>Coverage Secondary</h4>${renderTableRows(hG.sec)}</div>
                 </div>
-            </div>`;
+                <div class="tactical-banner">⚔️ ${g.home.name} Offense (PR ${ins.home_off}) vs. ${g.away.name} Defense (PR ${ins.away_def})</div>
+                <div class="two-col">
+                    <div class="game-card"><h4>Trenches & Backfield</h4>${renderTableRows(hG.oline)}${renderTableRows(hG.backfield)}</div>
+                    <div class="game-card"><h4>Front Seven & Pass Rush</h4>${renderTableRows(aG.dline)}</div>
+                </div>
+                <div class="two-col">
+                    <div class="game-card"><h4>Aerial Weapons</h4>${renderTableRows(hG.skill)}</div>
+                    <div class="game-card"><h4>Coverage Secondary</h4>${renderTableRows(aG.sec)}</div>
+                </div>
+            `;
         }
+
+        function renderInjCard(team) {
+            const items = (team.injuries || []).map(i => `
+                <div class="inj-row">
+                    <div class="inj-top"><span>${i.text}</span>${i.score > 0 ? `<span class="inj-pill">Impact: ${i.score}/10</span>` : ''}</div>
+                    ${i.analysis ? `<div class="inj-desc">${i.analysis}</div>` : ''}
+                </div>
+            `).join("") || "<div class='sub-meta'>No notable injuries reported.</div>";
+            return `<div class="game-card"><h3 style="margin-top:0; color:${team.color};">${team.name} Official Injury Report</h3>${items}</div>`;
+        }
+
+        html += `<div class="two-col">${renderInjCard(g.away)}${renderInjCard(g.home)}</div>`;
+        container.innerHTML = html;
     }
 
-    function renderView() {
-        const val = document.getElementById("matchup-select").value;
-        const content = document.getElementById("main-content-area");
-        const toggles = document.getElementById("view-toggles");
+    function renderDashboard() {
+        const val = document.getElementById("view-select").value;
+        const container = document.getElementById("main-content");
+        const isSingle = val !== "ALL" && val !== "QUICK";
 
-        if (val === "all") {
-            toggles.style.display = "none";
-            content.innerHTML = GAMES_DATA.map(g => renderGameCard(g)).join("");
-        } else if (val === "picks") {
-            toggles.style.display = "none";
-            content.innerHTML = renderQuickPicksView();
+        document.getElementById("detail-controls").style.display = isSingle ? "flex" : "none";
+        document.getElementById("prompt-btn").style.display = isSingle ? "inline-flex" : "none";
+
+        if (val === "ALL") {
+            if (GAMES_DATA.length === 0) {
+                container.innerHTML = `<div class="game-card">No active or upcoming games on the current NFL scoreboard. Check <strong>Post-Game Autopsies & History</strong> for completed games.</div>`;
+                return;
+            }
+            container.innerHTML = GAMES_DATA.map(g => buildMatchupOverviewCard(g)).join("");
+        } else if (val === "QUICK") {
+            renderQuickPicks(container);
         } else {
-            toggles.style.display = "flex";
-            const g = GAMES_DATA[val];
-            // Render specific deep dive with Keys to Win attached!
-            content.innerHTML = renderGameCard(g) + buildKeysToVictoryHTML(g) + buildDepthChartsHTML(g) + buildInjuriesHTML(g);
+            renderSingleGameDeepDive(container, GAMES_DATA[parseInt(val, 10)]);
         }
     }
 
     function copyGeminiPrompt() {
-        const val = document.getElementById("matchup-select").value;
-        if (val === "all" || val === "picks") {
-            alert("Please select a specific matchup from the dropdown to copy its prompt.");
-            return;
-        }
-        const g = GAMES_DATA[val];
-        function formatStarters(dc) {
-            if (!dc) return "Data missing.";
-            let lines = [];
-            for (const phase in dc) {
-                lines.push(`  [${phase}]`);
-                dc[phase].forEach(row => {
-                    const starter = row.players[0];
-                    if (starter && starter.name !== "Unknown") lines.push(`    - ${row.pos}: ${starter.name}${starter.badge ? ` (${starter.badge})` : ""}`);
-                });
-            }
-            return lines.join("\n");
-        }
-
-        const rawText = `Act as an expert NFL analyst and straight-up game predictor. Perform a Single-Game Deep Dive analysis for this matchup using the exact criteria below.
-
-MATCHUP: ${g.matchup_label}
-SCHEDULE: ${g.local_time_display}
-ENVIRONMENT: ${g.weather_summary}
-MARKET BASELINE: ${g.market_line}
-
---- OFFICIAL INJURY REPORT ---
-Away Team (${g.away ? g.away.name : g.away_name}):
-${g.away && g.away.injuries.length > 0 ? g.away.injuries.map(i => `  - ${i.text}`).join("\n") : "  - None notable reported."}
-
-Home Team (${g.home ? g.home.name : g.home_name}):
-${g.home && g.home.injuries.length > 0 ? g.home.injuries.map(i => `  - ${i.text}`).join("\n") : "  - None notable reported."}
-
---- STARTING DEPTH CHARTS ---
-${g.away ? g.away.name : g.away_name} Starters:
-${formatStarters(g.away ? g.away.depth_chart : null)}
-
-${g.home ? g.home.name : g.home_name} Starters:
-${formatStarters(g.home ? g.home.depth_chart : null)}`;
-
-        navigator.clipboard.writeText(rawText).then(() => {
+        const val = document.getElementById("view-select").value;
+        if (val === "ALL" || val === "QUICK") return;
+        const g = GAMES_DATA[parseInt(val, 10)];
+        const text = `MATCHUP: ${g.matchup_label} (${g.local_time})\nMARKET: ${g.market_line}\nWEATHER: ${g.weather_full}\n\nAWAY (${g.away.name}):\n${g.away.form}\n\nHOME (${g.home.name}):\n${g.home.form}`;
+        navigator.clipboard.writeText(text).then(() => {
             if (NOTEBOOK_URL) window.open(NOTEBOOK_URL, "_blank");
         });
+    }
+
+    function triggerRefresh() {
+        const btn = document.getElementById("refresh-btn");
+        if (!confirm("Re-pull live ESPN data and run Ollama AI analysis for unlocked games?")) return;
+        btn.disabled = true;
+        btn.textContent = "⏳ Starting...";
+        fetch("/api/refresh", { method: "POST" })
+            .then(r => r.json())
+            .then(() => {
+                btn.textContent = "⏳ Analyzing...";
+                if (pollInterval) clearInterval(pollInterval);
+                pollInterval = setInterval(() => {
+                    fetch("/api/status").then(r => r.json()).then(d => {
+                        if (d.state === "completed") {
+                            clearInterval(pollInterval);
+                            btn.textContent = "✅ Done!";
+                            setTimeout(() => window.location.reload(), 1200);
+                        } else if (d.state === "error") {
+                            clearInterval(pollInterval);
+                            alert("Pipeline error: " + d.message);
+                            btn.disabled = false;
+                            btn.textContent = "🔄 Refresh";
+                        }
+                    }).catch(() => {});
+                }, 4000);
+            })
+            .catch(err => {
+                alert("API endpoint unreachable: " + err);
+                btn.disabled = false;
+                btn.textContent = "🔄 Refresh";
+            });
     }
 
     window.onload = init;
